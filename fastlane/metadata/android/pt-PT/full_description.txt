@@ -1,20 +1,34 @@
-Controlo de despesas e orçamento pessoal simples com o Trinkow! Esqueça as folhas de cálculo: calcule o limite de gastos diário seguro com base no ordenado e contas.
+Assuma o controlo das suas finanças pessoais com o Trinkow — a aplicação de orçamento diário, controlo de despesas e gestão de dinheiro que lhe mostra em 10 segundos quanto pode gastar hoje com segurança.
 
-Gaste com tranquilidade hoje sabendo que a renda, faturas e poupanças futuras estão salvaguardadas. A forma mais prática de pôr as contas de casa a bater certo!
+Enquanto outras aplicações de finanças apenas mostram o que já gastou, o Trinkow ajuda-o a decidir hoje. Introduza o seu rendimento mensal, despesas fixas (renda, contas da casa, subscrições, prestações) e objetivo de poupança — o Trinkow calcula automaticamente o seu limite diário seguro de gastos até ao próximo ordenado.
 
-🌟 PRINCIPAIS FUNCIONALIDADES:
+Sem folhas de cálculo complicadas. Sem ligar contas bancárias. Gestão financeira pessoal simples, calma e 100% privada.
 
-• Limite diário seguro em tempo real: Saiba exatamente quanto pode gastar a cada dia sem comprometer o seu orçamento do mês.
-• Registo de despesas por voz e instantâneo: Diga "Café 1,20 euros" e o Trinkow regista de imediato com categorização automática.
-• Poupança de rotinas e hábitos: Poupou ao não pedir comida fora ou ao evitar uma compra por impulso? Registe e veja as pequenas poupanças crescerem.
-• Gestor inteligente de subscrições e faturas: Mantenha sob controlo Netflix, Spotify, ginásio e contas antes de ser surpreendido por débitos automáticos.
-• Gráficos financeiros claros e visuais: Descubra para onde vai o seu dinheiro com relatórios semanais e mensais por categorias.
-• Metas de poupança motivadoras: Crie objetivos para férias, fundo de emergência ou compras e acompanhe o progresso passo a passo.
+FUNCIONALIDADES PRINCIPAIS
 
-⭐ PORQUÊ O TRINKOW?
-• 100% Privado e Seguro: Os seus dados financeiros são confidenciais. Nunca vendemos a sua informação nem a usamos para anúncios.
-• Totalmente sem anúncios: Sem banners incomodativos nem pop-ups. Foco absoluto no seu equilíbrio financeiro.
-• Rápido e intuitivo: Interface moderna criada para registar despesas em meros segundos.
-• Paz de espírito financeira: Elimine o aperto de fim do mês sabendo sempre o seu saldo diário disponível.
+• Limite Diário Seguro em Tempo Real
+Diga adeus ao stress do fim do mês. Sempre que regista uma despesa, o orçamento disponível para o dia atualiza-se de imediato para manter as suas contas equilibradas.
 
-👉 Descarregue o Trinkow grátis hoje mesmo e ponha as contas de casa a bater certo!
+• Registo de Despesas por Voz e Widget Rápido
+Registe gastos em segundos sem formulários longos. Toque no microfone na app ou utilize o widget de despesa por voz no ecrã inicial e diga «28 euros supermercado com cartão» ou «10 euros almoço». O Trinkow deteta automaticamente o valor, o método de pagamento e a categoria prevista.
+
+• Poupança de Rotinas Diárias
+Pequenos hábitos como café fora, entregas de comida ou compras por impulso acumulam facilmente centenas de euros por mês. Defina as suas rotinas no Trinkow e, nos dias em que optar por não gastar, registe com um toque para ver esse valor somar-se à sua poupança real.
+
+• Gestor de Subscrições e Contas Fixas
+Organize Netflix, Spotify, ginásio, telecomunicações, renda e despesas recorrentes num só ecrã. Conheça o total mensal fixo e as datas de renovação com antecedência.
+
+• Controlo de Prestações e Pagamentos Faseados
+Acompanhe compras a prestações e encargos mensais de cartão para saber antecipadamente que parte do seu rendimento já está comprometida.
+
+• Relatórios por Categoria e Limites Mensais
+Veja exatamente para onde vai o seu dinheiro por categoria — supermercado, restauração, transportes e compras — com limites personalizáveis e resumos claros.
+
+• Sequência Diária de Hábitos Financeiros
+Crie consistência sem pressões nem avisos stressantes. Registe os seus gastos ou marque um dia sem despesas para manter a sua sequência ativa.
+
+100% PRIVADO — SEM ACESSO AO BANCO
+
+O Trinkow nunca pede credenciais bancárias nem números de cartão. Experiência limpa, sem anúncios intrusivos e com total controlo sobre os seus dados.
+
+Descarregue o Trinkow gratuitamente hoje e saiba em 10 segundos quanto pode gastar hoje com tranquilidade!

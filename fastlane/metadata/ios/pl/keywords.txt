@@ -1,1 +1,1 @@
-budzet,wydatki,oszczedzanie,pieniadze,finanse,subskrypcje,rachunki,portfel,dochody,skarbonka
+pieniadze,finanse,kontrola,subskrypcje,rachunki,portfel,dochody,raty,skarbonka,plan,cel,app

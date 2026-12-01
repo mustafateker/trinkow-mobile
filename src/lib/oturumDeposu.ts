@@ -2,6 +2,7 @@
 import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';
 import { posthog } from '@/config/posthog';
+import { siriOturumuSenkronizeEt, siriOturumuTemizle } from '@/lib/siriKopru';
 
 export type Oturum = {
   erisimTokeni: string;
@@ -22,7 +23,14 @@ async function baslat(): Promise<void> {
   if (!hazir) hazir = (async () => {
     const ham = Platform.OS === 'web' ? null : await SecureStore.getItemAsync(ANAHTAR);
     if (ham) {
-      try { bellek = JSON.parse(ham) as Oturum; kalici = true; }
+      try {
+        bellek = JSON.parse(ham) as Oturum;
+        kalici = true;
+        void siriOturumuSenkronizeEt({
+          erisimTokeni: bellek.erisimTokeni,
+          yenilemeTokeni: bellek.yenilemeTokeni,
+        });
+      }
       catch { await SecureStore.deleteItemAsync(ANAHTAR); }
     }
   })().catch((hata) => { hazir = null; throw hata; });
@@ -36,8 +44,16 @@ function sirala<T>(islem: () => Promise<T>): Promise<T> {
 }
 async function sakla(oturum: Oturum | null, hatirla: boolean): Promise<void> {
   if (Platform.OS !== 'web') {
-    if (oturum && hatirla) await SecureStore.setItemAsync(ANAHTAR, JSON.stringify(oturum));
-    else await SecureStore.deleteItemAsync(ANAHTAR);
+    if (oturum && hatirla) {
+      await SecureStore.setItemAsync(ANAHTAR, JSON.stringify(oturum));
+      void siriOturumuSenkronizeEt({
+        erisimTokeni: oturum.erisimTokeni,
+        yenilemeTokeni: oturum.yenilemeTokeni,
+      });
+    } else {
+      await SecureStore.deleteItemAsync(ANAHTAR);
+      void siriOturumuTemizle();
+    }
   }
   bellek = oturum;
   kalici = hatirla && Platform.OS !== 'web';

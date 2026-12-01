@@ -1,20 +1,40 @@
-Haushaltsbuch und Ausgaben-Tracker leicht gemacht mit Trinkow! Berechne dein sicheres tägliches Ausgabenlimit aus Einnahmen, Fixkosten und persönlichen Sparzielen.
+Behalte deine Finanzen entspannt im Griff mit Trinkow — dem smarten Haushaltsbuch, Ausgaben-Tracker und Budgetplaner, der dir in 10 Sekunden genau zeigt, wie viel Geld du heute sicher ausgeben kannst.
 
-Schluss mit unübersichtlichen Tabellen und stressigem Haushaltsbuchführen. So weißt du jeden Tag genau, was du ausgeben kannst, ohne am Monatsende böse Überraschungen zu erleben.
+Klassische Finanz-Apps schauen nur zurück und zeigen dir, wofür dein Geld bereits weg ist. Trinkow blickt nach vorn. Gib dein monatliches Einkommen, feste Fixkosten (Miete, Strom, Abos, Raten) und dein Sparziel ein — Trinkow berechnet automatisch dein klares Tagesbudget bis zum nächsten Gehaltstag.
 
-🌟 WICHTIGSTE FUNKTIONEN:
+Kein Tabellen-Chaos. Kein Bank-Login. Keine Kontoverbindung nötig. Einfach ruhige, private Geldverwaltung für jeden Tag.
 
-• Sicheres tägliches Ausgabenlimit: Sieh nach jeder Ausgabe sofort, wie viel Budget dir für den restlichen Tag noch zur Verfügung steht.
-• Schnelle & sprachgesteuerte Ausgabenerfassung: Sag einfach "Kaffee 3,50 Euro" und Trinkow erfasst es sofort mit intelligenter Kategoriezuordnung.
-• Routinen- und Gewohnheitssparen: Auf den Coffee-to-go oder Lieferdienst verzichtet? Halte es fest und sieh, wie kleine Gewohnheiten zu echtem Ersparten werden.
-• Intelligenter Abo- und Fixkosten-Manager: Behalte Netflix, Spotify, Fitnessstudio und Rechnungen im Blick, bevor automatische Abbuchungen erfolgen.
-• Anschauliche Ausgabendiagramme & Berichte: Erkenne auf einen Blick anhand farbenfroher Wochen- und Monatsanalysen, wohin dein Geld fließt.
-• Motivierende Sparziele: Setze dir Ziele für den Urlaub, Notgroschen oder Wünsche und verfolge deinen Fortschritt Schritt für Schritt.
+DIE WICHTIGSTEN FUNKTIONEN IM ÜBERBLICK
 
-⭐ WARUM TRINKOW?
-• 100 % Privat & Sicher: Deine Finanzdaten gehören dir. Wir verkaufen deine Daten niemals und nutzen sie nicht für Werbung.
-• Komplett Werbefrei: Keine störenden Werbebanner oder Pop-ups. Voller Fokus auf deine Finanzen.
-• Schnell & Mühelos: Modernes, minimalistisches Design für sekundenschnelle Einträge im Alltag.
-• Finanzielle Gelassenheit: Starte jeden Tag mit einem klaren Budget und beende den Monat entspannt.
+• Sicheres Tagesbudget in Echtzeit
+Schluss mit der Unsicherheit am Monatsende. Mit jeder erfassten Ausgabe aktualisiert sich dein verfügbares Tageslimit sofort. Gibst du weniger aus, bleibt mehr Spielraum für die kommenden Tage oder für dein Sparziel.
 
-👉 Lade Trinkow jetzt kostenlos herunter und bring Ordnung in deine Finanzen!
+• Ausgaben per Sprache & Startbildschirm-Widget
+Ausgaben erfassen in zwei Sekunden ohne lange Formulare. Tippe auf das Mikrofon in der App oder direkt über das Sprach-Widget auf deinem Startbildschirm und sag einfach „14 Euro Mittagessen mit Karte“ oder „42 Euro Supermarkt“. Betrag, Zahlungsart und Kategorie werden automatisch erkannt.
+
+• Routine-Ersparnis & Sparziele
+Kleine Alltagsgewohnheiten wie Coffee-to-go, Lieferessen oder Snacks kosten oft hunderte Euro im Monat. Lege deine Routinen in Trinkow an. Wenn du heute darauf verzichtest, tippe einmal auf „Übersprungen“ und sieh sofort, wie aus kleinen Entscheidungen echte Ersparnisse werden.
+
+• Abo-Manager & Fixkosten-Übersicht
+Verwalte Netflix, Spotify, Fitnessstudio, Miete, Versicherungen und alle wiederkehrenden Rechnungen übersichtlich an einem Ort. Behalte deine monatlichen Fixkosten und Fälligkeitstermine immer rechtzeitig im Blick.
+
+• Ratenzahlungen & Kreditkarten-Überblick
+Plane laufende Ratenzahlungen und monatliche Verpflichtungen voraus, damit du genau weißt, welcher Teil deines Einkommens bereits verplant ist.
+
+• Klare Ausgabenanalyse & Kategorielimits
+Entdecke auf einen Blick, wohin dein Geld fließt — nach Kategorien wie Supermarkt, Restaurant, Café, Mobilität und Shopping. Lege individuelle Monatslimits pro Kategorie fest.
+
+• Tägliche Serie für gesunde Finanzgewohnheiten
+Stärke dein Geldbewusstsein ohne Druck und ohne schlechtes Gewissen. Halte deine tägliche Tracking-Serie aktiv, indem du deine Ausgaben einträgst oder einen ausgabenfreien Tag markierst.
+
+100 % PRIVAT — HAUSHALTSBUCH OHNE BANKVERBINDUNG
+
+Deine Finanzen gehören nur dir. Trinkow fragt niemals nach Bankpasswörtern, IBAN oder Kreditkartendaten. Die Spracheingabe nutzt die lokale Spracherkennung deines Geräts. Keine Werbung, kein Datenverkauf — nur ein schnelles, aufgeräumtes Haushaltsbuch für deine persönlichen Finanzen.
+
+FÜR WEN IST TRINKOW GEMACHT?
+• Für alle, die ein einfaches Haushaltsbuch und einen schnellen Ausgaben-Tracker suchen
+• Für Sparer, die Impulskäufe reduzieren und monatlich mehr Geld zurücklegen möchten
+• Für datenschutzbewusste Nutzer, die ihre Ausgaben ohne Bank-Login verwalten wollen
+• Für alle, die Fixkosten, Abos und Tagesbudget klar auf einem Bildschirm sehen möchten
+
+Lade Trinkow jetzt kostenlos herunter und erfahre in 10 Sekunden dein sicheres Tagesbudget!

@@ -46,6 +46,7 @@ import {
 import { varsayilanOdemeOku } from '@/db/ayarTercihleri';
 import { tumOgrenilenKategoriler } from '@/db/urunKategori';
 import { aileRenkleri, kategori as kategoriGetir, type KategoriKodu } from '@/lib/kategoriler';
+import { harcamaSonrasiGecisReklamiDene } from '@/lib/reklamlar';
 import { TUTAR_BUYUK_ESIK_KURUS, paraYaz, tutarGirisindenKurus, tutarGosterimi, kurustanTutarGirisi } from '@/lib/para';
 import { gunAnahtari, gunEkle, kisaTarih, uzunTarih } from '@/lib/tarih';
 import { katalogAra, turkceNormalize } from '@/lib/urunArama';
@@ -359,6 +360,7 @@ export default function HarcamaEkleEkrani() {
             : toastKaydedildi(paraYaz(tutarKurus)),
       });
       router.back();
+      void harcamaSonrasiGecisReklamiDene();
     } catch {
       setYazmaHata(t['ekle.hata.yazilamadi']);
     } finally {

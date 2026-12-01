@@ -1,1 +1,1 @@
-presupuesto,gastos,dinero,ahorro,finanzas,suscripciones,facturas,cuenta,ingresos,cartera,plan
+gestor,dinero,finanzas,suscripciones,facturas,ingresos,cartera,cuotas,limite,metas,mensual,tracker

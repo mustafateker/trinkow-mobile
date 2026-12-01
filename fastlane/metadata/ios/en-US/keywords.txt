@@ -1,1 +1,1 @@
-budget,expense,tracker,spending,money,finance,savings,daily,wallet,bills,subscription,income,planner
+spending,savings,finance,planner,bills,wallet,income,payday,limit,subscription,habit,voice,cash,goal

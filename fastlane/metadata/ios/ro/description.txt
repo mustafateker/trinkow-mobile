@@ -1,30 +1,27 @@
-Preia controlul banilor tăi fără stres! Trinkow este asistentul inteligent pentru buget zilnic, evidența cheltuielilor și economii care îți arată în 10 secunde exact cât poți cheltui astăzi în siguranță, fără tabele complicate și fără conectarea conturilor bancare.
+Preia controlul banilor tăi fără stres! Trinkow este asistentul pentru buget zilnic, evidența cheltuielilor și economii care îți arată în 10 secunde cât poți cheltui astăzi în siguranță, fără tabele complicate și fără să îți conectezi banca.
 
-Introdu venitul lunar, cheltuielile fixe (chirie, facturi, rate) și obiectivul de economisire; Trinkow îți calculează automat limita zilnică sigură până la următorul salariu.
+Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și obiectivul de economii, iar Trinkow calculează automat limita ta zilnică sigură până la salariu.
 
 FUNCȚIONALITĂȚI PRINCIPALE
 
-• Limită zilnică de cheltuieli în timp real:
-Scapă de grija sfârșitului de lună. Urmărește bugetul rămas pe un indicator circular intuitiv la fiecare cheltuială adăugată.
+• Limită zilnică sigură în timp real
+De fiecare dată când adaugi o cheltuială, bugetul rămas pentru azi se actualizează instant.
 
-• Înregistrare vocală rapidă:
-Nu mai pierde timpul completând formulare! Apasă microfonul și spune simplu: „65 lei la supermarket cu cardul” – Trinkow completează suma, categoria și metoda de plată instantaneu.
+• Adăugare prin voce și widget rapid
+Apasă microfonul în aplicație sau folosește widgetul vocal pe ecranul principal ori blocat și spune «45 lei supermarket cu cardul»: suma, metoda de plată și categoria se completează automat.
 
-• Economii din rutine și economisire reală:
-Setează-ți obiceiurile zilnice (cafea în oraș, comenzi de mâncare). Când renunți la o cheltuială, vezi direct cum banii necheltuiți se transformă în economii reale.
+• Economii din rutine zilnice
+Definește obiceiuri precum cafeaua zilnică sau mâncarea comandată. În zilele în care renunți la ele, marchează cu o atingere și transformă suma în economii reale.
 
-• Gestionarea abonamentelor și plăților recurente:
-Adună Netflix, Spotify, iCloud și toate plățile lunare într-o singură listă. Vezi din timp datele de reînnoire și evită surprizele neplăcute.
+• Abonamente, facturi și rate
+Adună toate plățile recurente și ratele într-un singur ecran pentru a evita surprizele.
 
-• Statistici inteligente și grafice detaliate:
-Consultă graficele săptămânale, lunare și anuale pentru a afla ce categorii consumă cea mai mare parte din venitul tău.
+• Rapoarte pe categorii și serie zilnică
+Vezi exact unde se duc banii tăi, setează limite pe categorii și păstrează-ți seria zilnică activă.
 
-• Monitorizare rate și serie zilnică de conștientizare:
-Ține evidența ratelor la card și creează-ți obiceiuri financiare sănătoase înregistrând tranzacțiile în fiecare zi.
-
-• Confidențialitate și securitate înainte de toate:
-Trinkow nu solicită niciodată parole bancare sau datele cardurilor tale. Informațiile tale rămân protejate și pot fi descărcate sau șterse oricând dorești.
+• 100% privat — fără parole bancare
+Trinkow nu cere niciodată date bancare sau numere de card.
 
 Termeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Politica de confidențialitate: https://trinkow-backend.triworkster.com/gizlilik
-Asistență: https://trinkow-backend.triworkster.com/destek
+Politica de confidențialitate: https://trinkow.app/privacy
+Asistență: https://trinkow.app/support

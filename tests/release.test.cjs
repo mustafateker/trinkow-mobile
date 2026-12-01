@@ -36,15 +36,26 @@ test('Android release R8 ile kodu ve kaynakları optimize eder', () => {
   assert.match(gradle, /proguard-android-optimize\.txt/);
 });
 
-test('Android release reklam kimliği istemez', () => {
+test('Android ve iOS AdMob App ID ve AD_ID izni yapılandırılmıştır', () => {
   const app = oku('app.json');
   const manifest = readFileSync(join(kok, 'android/app/src/main/AndroidManifest.xml'), 'utf8');
+  const infoPlist = readFileSync(join(kok, 'ios/Trinkow/Info.plist'), 'utf8');
 
-  assert.ok(app.expo.android.blockedPermissions.includes('com.google.android.gms.permission.AD_ID'));
+  const admobPlugin = app.expo.plugins.find(
+    (p) => Array.isArray(p) && p[0] === 'react-native-google-mobile-ads',
+  );
+  assert.ok(admobPlugin);
+  assert.equal(admobPlugin[1].androidAppId, 'ca-app-pub-4455914992803909~7109274067');
+  assert.equal(admobPlugin[1].iosAppId, 'ca-app-pub-4455914992803909~5779172686');
+  assert.match(manifest, /android:name="com\.google\.android\.gms\.permission\.AD_ID"\/>/);
   assert.match(
     manifest,
-    /android:name="com\.google\.android\.gms\.permission\.AD_ID" tools:node="remove"/,
+    /android:name="com\.google\.android\.gms\.ads\.APPLICATION_ID" android:value="ca-app-pub-4455914992803909~7109274067"/,
   );
+  assert.match(infoPlist, /ca-app-pub-4455914992803909~5779172686/);
+  assert.match(manifest, /android:name="android\.permission\.POST_NOTIFICATIONS"\/>/);
+  assert.match(manifest, /android:name="android\.permission\.RECEIVE_BOOT_COMPLETED"\/>/);
+  assert.match(manifest, /expo\.modules\.notifications\.default_notification_icon/);
 });
 
 test('internal ve kapalı test release komutları doğru Google Play kanallarını kullanır', () => {

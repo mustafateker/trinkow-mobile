@@ -344,6 +344,11 @@ function anlikDurum(): UyelikDurumu {
   return durum;
 }
 
+/** Senkron Premium kontrolü (bildirim planlayıcı gibi hook dışı modüller için). */
+export function uyelikPremiumMu(): boolean {
+  return durum === 'premium';
+}
+
 /**
  * Ekranlar için Premium durumu.
  * - `kilitli`: Premium özelliği gösterilmemeli (ücretsiz ya da henüz bilinmiyor).

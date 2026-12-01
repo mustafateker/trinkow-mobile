@@ -1,30 +1,27 @@
-Měj své peníze pevně pod kontrolou! Trinkow je chytrý asistent pro denní rozpočet, sledování výdajů a úspory, který ti za 10 sekund ukáže, kolik můžeš dnes bezpečně utratit – bez tabulek a připojování bankovních účtů.
+Mějte své peníze pod klidnou kontrolou! Trinkow je aplikace pro denní rozpočet, sledování výdajů a spoření, která vám za 10 sekund ukáže, kolik můžete dnes bezpečně utratit — bez složitých tabulek a propojování bankovního účtu.
 
-Zadej svůj měsíční příjem, fixní výdaje (nájem, účty, splátky) a cíl úspor; Trinkow automaticky spočítá tvůj bezpečný denní limit až do další výplaty.
+Zadejte měsíční příjem, pravidelné platby (nájem, účty, předplatná, splátky) a cíl spoření; Trinkow automaticky vypočítá váš bezpečný denní limit až do výplaty.
 
 HLAVNÍ FUNKCE
 
-• Denní limit výdajů v reálném čase:
-Konec stresu na konci měsíce. Sleduj zbývající denní rozpočet na přehledném kruhovém ukazateli s každou zaznamenanou platbou.
+• Denní limit útrat v reálném čase
+S každým zapsaným výdajem se zbývající částka pro dnešek okamžitě přepočítá.
 
-• Rychlé hlasové zadávání výdajů:
-Neztrácej čas formuláři! Klepni na mikrofon a řekni: „350 Kč v obchodě kartou“ – Trinkow okamžitě rozpozná částku, kategorii i platební metodu.
+• Hlasový zápis a widget na ploše
+Klepněte na mikrofon v aplikaci nebo na hlasový widget na ploše či zamčené obrazovce a řekněte „190 korun oběd kartou“ — částka, platba i kategorie se vyplní samy.
 
-• Úspory z rutin a reálné šetření:
-Nastav si každodenní návyky, jako je káva s sebou nebo obědy venku. Když rutinu vynecháš, uvidíš, jak neutracené peníze okamžitě rostou ve tvých úsporách.
+• Úspory z každodenních rutin
+Nastavte si zvyky jako káva s sebou nebo dovoz jídla. Když je vynecháte, jedním klepnutím je přeměníte ve skutečné úspory.
 
-• Přehled předplatných a stálých plateb:
-Měj Netflix, Spotify, iCloud i všechny pravidelné platby na jednom místě. Předejdi nečekaným platbám díky přehlednému kalendáři obnovení.
+• Předplatná, účty a splátky
+Mějte všechny pravidelné platby a splátky přehledně na jednom místě bez nečekaných stržení.
 
-• Chytré analýzy a přehledné grafy:
-Prohlížej si týdenní, měsíční a roční statistiky. Zjisti, které kategorie odčerpávají největší podíl z tvých příjmów.
+• Přehled kategorií a denní série
+Zjistěte, kam jdou vaše výdaje, nastavte limity kategorií a budujte zdravý návyk díky denní sérii.
 
-• Splátky a denní série finančního přehledu:
-Sleduj nákupy na splátky a posiluj své finanční návyky díky pravidelným denním záznamům.
-
-• Důraz na soukromí a bezpečí:
-Trinkow nikdy nevyžaduje hesla k bankovním účtům ani čísla karet. Tvá data jsou v bezpečí a můžeš je kdykoli exportovat nebo smazat.
+• 100% soukromí — bez bankovního přihlášení
+Trinkow nikdy nevyžaduje hesla do banky ani čísla karet.
 
 Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Zásady ochrany osobních údajů: https://trinkow-backend.triworkster.com/gizlilik
-Podpora: https://trinkow-backend.triworkster.com/destek
+Zásady ochrany soukromí: https://trinkow.app/privacy
+Podpora: https://trinkow.app/support

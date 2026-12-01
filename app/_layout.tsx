@@ -11,7 +11,7 @@ import { router, Stack, useRootNavigationState } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect, useState } from 'react';
-import { Platform, View } from 'react-native';
+import { AppState, Platform, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import * as SplashScreen from 'expo-splash-screen';
@@ -20,14 +20,23 @@ import { PostHogProvider } from 'posthog-react-native';
 
 import { posthog } from '@/config/posthog';
 import { onboardingTamamlandiMi } from '@/db/profil';
-import { gunSiniriOku, kurulumGunuBaslat, yerellestirmeOku } from '@/db/ayarTercihleri';
+import { gunSiniriOku, kurulumGunuBaslat, varsayilanOdemeOku, yerellestirmeOku } from '@/db/ayarTercihleri';
 import { katalogTazele } from '@/db/katalog';
 import { ProfilingHost } from '@/components/ProfilingHost';
 import { LaunchScreen } from '@/components/LaunchScreen';
 import { InAppUpdateHost } from '@/components/InAppUpdateHost';
 import { ToastHost } from '@/components/ToastHost';
 import { ApiHatasi } from '@/lib/api';
-import { oturumDegisimineAbone, oturumOku, oturumSil } from '@/lib/oturumDeposu';
+import {
+  bildirimleriSenkronizeEt,
+  bildirimleriTemizle,
+  bildirimSisteminiBaslat,
+  bildirimTiklamaDinleyicisiBaslat,
+} from '@/lib/bildirimMotoru';
+import { oturumDegisimineAbone, oturumErisimTokeniGuncelle, oturumOku, oturumSil } from '@/lib/oturumDeposu';
+import { reklamlariBaslat } from '@/lib/reklamlar';
+import { siriDegisiklikDurumunuAl, siriOturumuSenkronizeEt } from '@/lib/siriKopru';
+import { veriDegisimineAbone, veriDegisti } from '@/lib/veriBus';
 import { gunSiniriSaatiniAyarla } from '@/lib/tarih';
 import { t } from '@/content/metinler';
 import { dilBaslat } from '@/i18n/dilDeposu';
@@ -86,27 +95,40 @@ function OturumGezgini() {
         if (kalan > 0) await new Promise((tamamla) => setTimeout(tamamla, kalan));
       }
       try {
-        const kayit = await oturumOku();
+        let kayit = await oturumOku();
         if (iptal) return;
         if (!kayit) {
           void uyelikKapat();
+          void bildirimleriTemizle();
           gunSiniriSaatiniAyarla(0);
           await acilisSuresiniTamamla();
           if (iptal) return;
           setDurum('kapali');
           return;
         }
+        const siriDurum = await siriDegisiklikDurumunuAl();
+        if (siriDurum?.tokenRefreshed && siriDurum.accessToken && siriDurum.refreshToken) {
+          await oturumErisimTokeniGuncelle(siriDurum.accessToken, kayit.yenilemeTokeni, siriDurum.refreshToken);
+          kayit = (await oturumOku()) ?? kayit;
+        }
         // Premium durumu arka planda yüklenir; yalnız kurulumu bitmemiş
         // kullanıcıda (paywall kararı için) en fazla 3 sn beklenir.
         const uyelik = uyelikBaslatBekle(kayit.kullaniciId, 3000);
-        const [saat, tamam, yerellestirme] = await Promise.all([
+        const [saat, tamam, yerellestirme, odeme] = await Promise.all([
           gunSiniriOku(),
           onboardingTamamlandiMi(),
           yerellestirmeOku(),
+          varsayilanOdemeOku().catch(() => 'kart' as const),
         ]);
         if (iptal) return;
         gunSiniriSaatiniAyarla(saat);
         await sunucuYerellestirmesiniUygula(yerellestirme.dil, yerellestirme.paraBirimi);
+        void siriOturumuSenkronizeEt({
+          erisimTokeni: kayit.erisimTokeni,
+          yenilemeTokeni: kayit.yenilemeTokeni,
+          odeme,
+          gunSiniri: saat,
+        });
         await kurulumGunuBaslat();
         if (!tamam) await uyelik;
         if (iptal) return;
@@ -115,6 +137,8 @@ function OturumGezgini() {
         setIlkEkran(tamam ? '(tabs)' : standartPaywallGosterilsinMi(kayit.kullaniciId) ? 'premium' : 'onboarding');
         setDurum('acik');
         void katalogTazele().catch(() => {});
+        void bildirimleriSenkronizeEt();
+        void reklamlariBaslat();
       } catch (hata) {
         if (iptal) return;
         if (hata instanceof ApiHatasi && [401, 403, 404].includes(hata.durum)) {
@@ -202,6 +226,52 @@ export default function RootLayout() {
 
   useEffect(() => {
     initializeVoiceExpenseWidget();
+    bildirimSisteminiBaslat();
+  }, []);
+
+  useEffect(() => {
+    return bildirimTiklamaDinleyicisiBaslat((hedef) => {
+      router.push(hedef as never);
+    });
+  }, []);
+
+  useEffect(() => {
+    let zamanlayici: ReturnType<typeof setTimeout> | null = null;
+    const temizle = veriDegisimineAbone(() => {
+      if (zamanlayici) clearTimeout(zamanlayici);
+      zamanlayici = setTimeout(() => {
+        void bildirimleriSenkronizeEt();
+      }, 1500);
+    });
+    return () => {
+      temizle();
+      if (zamanlayici) clearTimeout(zamanlayici);
+    };
+  }, []);
+
+  useEffect(() => {
+    const abonelik = AppState.addEventListener('change', (yeniDurum) => {
+      if (yeniDurum !== 'active') return;
+      void (async () => {
+        if (Platform.OS === 'ios') {
+          const siriDurum = await siriDegisiklikDurumunuAl();
+          if (siriDurum) {
+            if (siriDurum.tokenRefreshed && siriDurum.accessToken && siriDurum.refreshToken) {
+              const mevcut = await oturumOku();
+              if (mevcut) {
+                await oturumErisimTokeniGuncelle(siriDurum.accessToken, mevcut.yenilemeTokeni, siriDurum.refreshToken);
+              }
+            }
+            if (siriDurum.dirty) {
+              await queryClient.invalidateQueries();
+              veriDegisti();
+            }
+          }
+        }
+        void bildirimleriSenkronizeEt();
+      })();
+    });
+    return () => abonelik.remove();
   }, []);
 
   if ((!fontHazir && !fontHatasi) || !yerellestirmeHazir) return null;

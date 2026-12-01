@@ -1,30 +1,30 @@
-Take control of your money with confidence! Trinkow is the smart daily budget, expense tracker, and savings assistant that tells you in 10 seconds exactly how much you can spend today—without tedious spreadsheets or connecting your bank accounts.
+Take control of your money with Trinkow — the daily budget tracker, expense manager, and personal money planner that shows in 10 seconds how much you can safely spend today, without messy spreadsheets or linking your bank account.
 
-Enter your monthly income, fixed expenses (rent, bills, utilities, loan installments), and savings goal; Trinkow automatically calculates your safe daily spending limit until next payday.
+Enter your monthly income, fixed bills (rent, utilities, subscriptions, loan installments), and savings target. Trinkow automatically calculates your clear safe daily spending limit until your next payday.
 
 KEY FEATURES
 
-• Real-Time Daily Spending Limit:
-End the end-of-month stress. Watch your daily limit adjust in real time on an intuitive circular gauge with every expense you log.
+• Real-Time Safe Daily Spending Limit
+End end-of-month budget stress. Watch your remaining daily allowance update instantly with every expense you add, so you always know what fits your plan.
 
-• Voice-Powered & One-Tap Expense Logging:
-No more manual forms! Tap the microphone and say “$35 groceries by card” or “$12 lunch”—Trinkow instantly identifies the amount, category, item, and payment method.
+• Voice Expense Logging & Home/Lock Screen Widget
+Skip slow forms. Tap the microphone in Trinkow or use the Voice Expense widget right from your Home or Lock Screen and say "$35 groceries by card" or "$12 lunch". Trinkow detects the amount, payment method, and predicts the category automatically.
 
-• Routine Savings Routine Savings & Real Accumulationa: Real Accumulation:
-Set up recurring daily habits like coffee, takeout, or snacks. When you skip a habit, see your unspent money turn into real savings right away.
+• Routine Savings & Habit Money Tracker
+Track everyday habits like takeaway coffee, delivery food, or snacks. On days you skip a routine, tap once to turn that unspent money into real measurable savings toward your goals.
 
-• Subscription & Bill Management:
-Keep track of Netflix, Spotify, iCloud, YouTube, and all recurring payments. Avoid surprise renewals with clear payment schedules and monthly totals.
+• Subscription & Fixed Bill Organizer
+Keep Netflix, Spotify, iCloud, gym memberships, rent, and recurring bills in one clean overview. See your total monthly commitments and renewal dates ahead of time.
 
-• Smart Analytics & Visual Breakdown:
-Explore interactive weekly, monthly, and annual charts. See which categories take the biggest share of your income with beautiful breakdown graphs.
+• Smart Spending Breakdown & Category Limits
+Understand where your money goes with clear category breakdowns and monthly summaries. Set optional category limits for groceries, dining, coffee, transport, and shopping.
 
-• Installments & Daily Streak Tracking:
-Plan future credit card payments and build lifelong healthy financial habits with daily awareness streaks.
+• Installments & Daily Awareness Streaks
+Plan future credit card installments and build lasting financial habits with stress-free daily tracking streaks.
 
-• Privacy & Security First:
-Trinkow never asks for your bank credentials or card numbers. Your financial data is securely protected, never sold, and easily exportable or deletable anytime.
+• 100% Private — No Bank Connection Required
+Trinkow never asks for bank passwords, account credentials, or credit card numbers. Voice input uses native on-device speech recognition, and your financial records are never sold. Go ad-free anytime with Trinkow Premium.
 
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy Policy: https://trinkow-backend.triworkster.com/gizlilik
-Support: https://trinkow-backend.triworkster.com/destek
+Privacy Policy: https://trinkow.app/privacy
+Support: https://trinkow.app/support

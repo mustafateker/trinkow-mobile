@@ -1,20 +1,34 @@
-Sledování výdajů a rodinný rozpočet jednoduše s Trinkow! Zapomeňte na složité tabulky: Trinkow spočítá váš bezpečný denní limit útrat z příjmů a pravidelných plateb.
+Mějte své osobní finance pod klidnou kontrolou s aplikací Trinkow — chytrým plánovačem denního rozpočtu, sledováním výdajů a spoření, který vám za 10 sekund ukáže, kolik můžete dnes bezpečně utratit.
 
-Utrácejte každý den s klidem a bez obav z nečekaných překvapení na konci měsíce. Nejjednodušší způsob, jak udržet rodinný rozpočet v rovnováze!
+Většina aplikací pro rodinný rozpočet se dívá jen do minulosti. Trinkow vám pomáhá rozhodovat se dnes. Zadejte měsíční příjem, pravidelné výdaje (nájem, účty, předplatná, splátky) a cíl spoření — Trinkow automaticky spočítá váš jasný denní limit útrat až do další výplaty.
 
-🌟 HLAVNÍ FUNKCE:
+Bez složitých tabulek. Bez propojování bankovního účtu. Jednoduchá a soukromá správa peněz pro každý den.
 
-• Bezpečný denní limit útrat: Mějte neustále přehled o tom, kolik peněz můžete ještě dnes bez obav utratit.
-• Hlasové a okamžité zadávání výdajů: Řekněte „Káva 70 Kč“ a Trinkow výdaj ihned uloží s inteligentním přiřazením kategorie.
-• Úspory z návyků a rutin: Vzdali jste se jídla s dovozem nebo nákupu z rozmaru? Zaznamenejte to a sledujte, jak malé úspory rostou v reálné peníze.
-• Chytrá správa předplatných a účtů: Mějte Netflix, Spotify, posilovnu i nájem pod kontrolou dříve, než vám strhnou platbu z účtu.
-• Přehledné finanční grafy a reporty: Zjistěte, kam odcházejí vaše peníze, díky barevným týdenním a měsíčním přehledům podle kategorií.
-• Motivující cíle spoření: Nastavte si cíle na dovolenou, rezervní fond či přání a sledujte svůj pokrok krok za krokem.
+HLAVNÍ FUNKCE APLIKACE TRINKOW
 
-⭐ PROČ SI VYBRAT TRINKOW?
-• 100% Soukromí a Zabezpečení: Vaše finanční záznamy jsou důvěrné. Data nikdy neprodáváme ani nepoužíváme k reklamním účelům.
-• Zcela bez reklam: Žádné otravné bannery ani vyskakovací okna. Pouze čistá správa vašich peněz.
-• Rychlé a intuitivní: Moderní rozhraní navržené pro zadávání plateb během několika málo sekund.
-• Finanční klid v duši: Zbavte se stresu z konce měsíce díky jasnému povědomí o svém denním rozpočtu.
+• Bezpečný Denní Limit Útrat v Reálném Čase
+Konec nejistoty před výplatou. S každým zapsaným výdajem se okamžitě přepočítá, kolik vám na dnešek zbývá. Utrácíte s klidem, protože víte, že účty i spoření jsou pokryté.
 
-👉 Stáhněte si Trinkow zdarma ještě dnes a získejte kontrolu nad svými financemi!
+• Hlasový Zápis Výdajů a Widget na Ploše
+Zapište útratu za 2 sekundy bez zdlouhavých formulářů. Klepněte na mikrofon v aplikaci nebo použijte hlasový widget na domovské obrazovce a řekněte například „Oběd 190 korun kartou“ nebo „Nákup 650“. Trinkow automaticky rozpozná částku, způsob platby i kategorii.
+
+• Úspory z Každodenních Rutin
+Káva s sebou, dovoz jídla nebo drobné impulzivní nákupy dokážou za měsíc stát tisíce korun. Nastavte si své rutiny v Trinkow — kdykoli se rozhodnete výdaj vynechat, potvrďte to jedním klepnutím a sledujte, jak se ušetřené peníze mění ve skutečné úspory.
+
+• Přehled Předplatných a Pravidelných Plateb
+Sledujte Netflix, Spotify, fitko, nájem, energie a všechny opakované platby na jednom místě. Překvapivé stržení z karty už vás nezaskočí.
+
+• Kontrola Splátek a Měsíčních Závazků
+Mějte jasný přehled o splátkách a budoucích závazcích, abyste vždy věděli, jaká část příští výplaty je už vázaná.
+
+• Přehledné Kategorie a Rozpočtové Limity
+Zjistěte na první pohled, kam vaše peníze mizí — potraviny, restaurace, doprava, nákupy — a nastavte si vlastní limity pro jednotlivé kategorie.
+
+• Denní Série pro Dobrý Finanční Návyk
+Budujte finanční přehled bez stresu a výčitek. Zaznamenejte dnešní výdaje nebo označte den bez útrat a udržujte svou denní sérii.
+
+100% SOUKROMÍ — BEZ PŘIHLÁŠENÍ DO BANKY
+
+Trinkow nikdy nevyžaduje bankovní hesla ani čísla platebních karet. Čisté prostředí bez rušivých reklam a plná kontrola nad vašimi daty.
+
+Stáhněte si Trinkow zdarma ještě dnes a zjistěte za 10 sekund, kolik můžete dnes bezpečně utratit!

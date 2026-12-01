@@ -1,20 +1,38 @@
-Trinkow ile bütçe ve harcama takibi artık çok kolay! Karmaşık tabloları unutun: Gelir ve giderlerinizi analiz eden Trinkow, her güne özel güvenli harcama limitinizi belirler.
+Trinkow ile günlük bütçe takibi, harcama yönetimi ve para kontrolü artık çok kolay! Banka şifresi vermeden ve karmaşık Excel tablolarıyla uğraşmadan, bugün güvenle ne kadar harcayabileceğini 10 saniyede gör.
 
-Böylece ay sonunda sürpriz faturalarla karşılaşmaz, bütçenizi aşmadan tasarruf hedeflerinize ve hayallerinize adım adım yaklaşırsınız. Evdeki hesabı çarşıya uydurmanın en pratik yolu!
+Klasik gelir gider takibi uygulamaları sadece geçmişte ne harcadığını gösterir. Trinkow ise bugüne odaklanır. Aylık gelirini, sabit giderlerini (kira, fatura, abonelik, kredi taksitleri) ve birikim hedefini gir; Trinkow maaş gününe kadar her gün güvenle harcayabileceğin net günlük bütçe limitini otomatik hesaplasın.
 
-🌟 ÖNE ÇIKAN ÖZELLİKLER:
+ÖNE ÇIKAN ÖZELLİKLER
 
-• Günlük Güvenli Harcama Limiti: Her harcama eklediğinizde günün kalan kullanılabilir bütçesini anında görün; bütçe aşımını önleyin.
-• Sesli & Hızlı Harcama Kaydı: "Kahve 90 TL" deyin, Trinkow anında kaydetsin. Sesli komut ve akıllı kategori tahminleriyle saniyeler içinde gider ekleyin.
-• Rutin Tasarruf Takibi: Vazgeçtiğiniz dışarıdan yemek, kahve veya günlük alışkanlıklardan ne kadar tasarruf ettiğinizi tek ekranda takip edin ve birikime dönüştürün.
-• Akıllı Abonelik & Fatura Yönetimi: Netflix, Spotify, spor salonu gibi tüm yinelenen ödemelerinizi takvimde görün; sürpriz çekimlerden önce bildirim alın.
-• Görsel Harcama Grafikleri ve Raporlar: Paranızın nereye gittiğini kategori bazlı haftalık ve aylık renkli analizlerle tek bakışta keşfedin.
-• Birikim ve Tasarruf Hedefleri: Geleceğiniz, acil durum fonu veya tatil planınız için bütçe hedefleri belirleyin, ilerlemenizi motive edici arayüzle izleyin.
+• Anlık Günlük Harcama Limiti
+"Ay sonu nasıl gelecek?" stresine son ver. Her harcama eklediğinde günün kalan bütçesi anında güncellenir. Bugün limitinin altında kalırsan bütçen rahatlar, aşarsan kalan günler dengelenir ve ay sonunda sürpriz açıklarla karşılaşmazsın.
 
-⭐ NEDEN TRINKOW?
-• %100 Güvenli & Gizlilik Odaklı: Finansal verileriniz ve bütçe kayıtlarınız tamamen gizlidir; asla üçüncü taraflarla paylaşılmaz veya reklam için satılmaz.
-• Reklamsız & Sade Deneyim: Dikkat dağıtıcı reklamlar olmadan, sadece kişisel para yönetiminize odaklanın.
-• Hızlı & Zahmetsiz: Kullanıcı dostu modern arayüz ve saniyeler içinde sesle işlem kolaylığı.
-• Finansal Disiplin: Her gün ne kadar harcayabileceğinizi bilerek ay sonu stresinden kurtulun.
+• Sesli Harcama Takibi ve Ana Ekran Widget'ı
+Uzun harcama formlarıyla zaman kaybetme. Uygulama içinden veya ana ekranındaki Sesli Harcama widget'ından mikrofona dokunup "Markette kartla 450 TL" ya da "Kahve 110 TL" demen yeterli. Akıllı kategori tahmini sayesinde tutar, kategori ve ödeme yöntemi saniyeler içinde otomatik kaydedilir.
 
-👉 Siz de paranızı kontrol altına almak ve tasarruf hedeflerinize ulaşmak için Trinkow'u hemen ücretsiz indirin, evdeki hesabı çarşıya uydurun!
+• Rutin Tasarrufu ile Gerçek Birikim
+Dışarıdan kahve, yemek siparişi, atıştırmalık veya taksi gibi küçük günlük alışkanlıklar ay sonunda binlerce liraya ulaşır. Rutinlerini Trinkow'a tanımla; o gün harcamadan vazgeçtiğinde tek dokunuşla "Almadım" de ve harcamadığın paranın somut birikime nasıl dönüştüğünü anında gör.
+
+• Abonelik ve Sabit Gider Takibi
+Netflix, Spotify, YouTube, spor salonu, internet ve tüm faturalarını tek listede topla. Aylık toplam sabit gider yükünü ve yaklaşan ödeme günlerini önceden görerek sürpriz çekimlerin önüne geç.
+
+• Kredi Kartı Taksit ve Borç Planlama
+Taksitli alışverişlerini ve aylık ödeme yükünü kolayca takip et. Önümüzdeki aylarda gelirinin ne kadarının taksitlere ayrıldığını önceden bilerek bilinçli harca.
+
+• Kategori Bazlı Bütçe ve Harcama Analizi
+Market, restoran, kafe, ulaşım ve alışveriş harcamalarının dağılımını net raporlarla incele. Kategorilere özel aylık harcama limitleri koy ve paranı nereye harcadığını tek bakışta keşfet.
+
+• Günlük Kayıt Serisi (Streak) ile Bütçe Alışkanlığı
+Suçluluk hissettirmeyen, sakin ve motive edici bir para yönetimi deneyimi. Günlük harcamalarını düzenli girerek veya harcamasız gün işaretleyerek serini koru ve finansal farkındalık kazan.
+
+%100 GİZLİ VE BANKASIZ BÜTÇE UYGULAMASI
+
+Trinkow asla banka şifresi, internet bankacılığı erişimi veya kredi kartı numarası istemez. Sesli giriş cihaz içi konuşma tanıma ile çalışır. Finansal kayıtların asla satılmaz; Trinkow Premium ile tamamen reklamsız, sade ve hızlı bir kişisel finans deneyiminin tadını çıkarabilirsin.
+
+TRINKOW KİMLER İÇİN İDEAL?
+• Günlük bütçe ve gelir gider takibi yapmak isteyenler
+• Banka hesabı bağlamadan güvenli harcama takip uygulaması arayanlar
+• Küçük alışkanlıklardan tasarruf edip birikim hedefini büyütmek isteyenler
+• Abonelik, fatura ve kredi kartı taksitlerini tek ekranda yönetmek isteyenler
+
+Paranı kontrol altına almak ve ay sonu stresinden kurtulmak için Trinkow'u hemen ücretsiz indir, bugünün net harcama limitini 10 saniyede öğren!

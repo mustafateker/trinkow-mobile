@@ -1,30 +1,30 @@
-¡Lleva el control de tu dinero sin complicaciones! Trinkow es el asistente inteligente de presupuesto diario, registro de gastos y ahorro personal que te dice en 10 segundos cuánto puedes gastar hoy con seguridad, sin tablas complejas ni conectar tu banco.
+¡Lleva el control de tu dinero sin complicaciones! Trinkow es tu app de presupuesto diario, control de gastos y ahorro personal que te dice en 10 segundos cuánto puedes gastar hoy con seguridad, sin tablas complejas ni conectar tu banco.
 
-Introduce tus ingresos mensuales, gastos fijos (alquiler, facturas, préstamos) y meta de ahorro; Trinkow calcula al instante tu límite diario disponible hasta el próximo cobro.
+Introduce tus ingresos mensuales, gastos fijos (alquiler, facturas, suscripciones, cuotas) y tu meta de ahorro; Trinkow calcula al instante tu límite diario disponible hasta el próximo cobro.
 
 CARACTERÍSTICAS DESTACADAS
 
-• Límite de gasto diario en tiempo real:
-Olvídate del estrés de final de mes. Observa cómo se ajusta tu límite en un indicador circular claro con cada compra que registres.
+• Límite de gasto diario en tiempo real
+Olvídate del estrés de final de mes. Con cada gasto registrado, tu saldo disponible para hoy se actualiza al momento.
 
-• Registro por voz y en un toque:
-¡Ahorra tiempo! Toca el micrófono y di frases naturales como «45 euros en el súper con tarjeta» o «12 euros almuerzo»: Trinkow completa el importe, categoría y método de pago al instante.
+• Registro por voz y widget en pantalla
+¡Ahorra tiempo! Toca el micrófono en la app o usa el widget de gasto por voz en tu pantalla de inicio o bloqueo y di «45 euros en el súper con tarjeta»: Trinkow detecta el importe, método de pago y categoría al instante.
 
-• Ahorro en rutinas y metas reales:
-Define tus hábitos diarios como café o comida fuera. Cuando decidas no gastar, comprueba de forma tangible cómo ese dinero se suma directamente a tus ahorros.
+• Ahorro en rutinas y metas reales
+Define hábitos diarios como café o comida a domicilio. Cuando decidas evitarlos, márcalo con un toque y mira cómo ese dinero se suma directamente a tu ahorro real.
 
-• Control de suscripciones y pagos fijos:
-Reúne Netflix, Spotify, iCloud y todos tus pagos periódicos en una sola lista. Conoce tus fechas de renovación y evita cobros inesperados.
+• Control de suscripciones y pagos fijos
+Reúne Netflix, Spotify, iCloud, gimnasio y todos tus pagos periódicos en un solo panel para evitar cargos sorpresa.
 
-• Análisis inteligentes de gastos:
-Explora gráficos semanales, mensuales y anuales interactivos. Descubre qué categorías consumen mayor porcentaje de tus ingresos.
+• Informes claros y límites por categoría
+Descubre en qué categorías se va tu dinero y establece límites mensuales para supermercado, restaurantes, transporte y compras.
 
-• Seguimiento de cuotas y rachas de control:
-Controla compras a plazos con tarjeta y consolida buenos hábitos financieros manteniendo tu racha diaria activa.
+• Seguimiento de cuotas y rachas diarias
+Controla compras a plazos con tarjeta y consolida buenos hábitos financieros manteniendo activa tu racha diaria.
 
-• Privacidad y seguridad garantizadas:
-Trinkow nunca te pedirá contraseñas bancarias ni números de tarjeta. Tu información financiera está protegida y bajo tu control total.
+• 100 % privado — sin conectar tu banco
+Trinkow nunca pide contraseñas bancarias ni números de tarjeta. Tu información financiera permanece privada y bajo tu control total.
 
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Política de privacidad: https://trinkow-backend.triworkster.com/gizlilik
-Soporte: https://trinkow-backend.triworkster.com/destek
+Política de privacidad: https://trinkow.app/privacy
+Soporte: https://trinkow.app/support

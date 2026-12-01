@@ -1,1 +1,1 @@
-https://trinkow-backend.triworkster.com/destek
+https://trinkow.app/?lang=tr

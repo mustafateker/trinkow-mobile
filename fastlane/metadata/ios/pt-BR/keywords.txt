@@ -1,1 +1,1 @@
-orcamento,gastos,poupanca,dinheiro,financas,assinaturas,contas,salario,despesas,carteira,plano
+dinheiro,financas,poupanca,despesas,assinaturas,contas,salario,parcelas,carteira,limite,meta,app

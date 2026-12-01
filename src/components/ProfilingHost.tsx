@@ -6,6 +6,8 @@ import { ClayPressable } from '@/components/ClayPressable';
 import { ProfilingSheet } from '@/components/ProfilingSheet';
 import { Txt } from '@/components/Txt';
 import { t } from '@/content/metinler';
+import { bildirimIzniIste } from '@/lib/bildirimIzni';
+import { bildirimleriSenkronizeEt } from '@/lib/bildirimMotoru';
 import type { TaksitSiklik } from '@/db/profil';
 import {
   aktifProfillemeSorusu,
@@ -67,7 +69,7 @@ export function ProfilingHost() {
 
   useEffect(() => veriDegisimineAbone(kontrolEt), [kontrolEt]);
 
-  if (!soruId || soruId === 'bildirim') return null;
+  if (!soruId) return null;
 
   async function reddet(id: ProfillemeSoruId) {
     try {
@@ -143,9 +145,11 @@ export function ProfilingHost() {
           ilk={i === 0}
           etiket={t[s.etiket]}
           onPress={async () => {
+            if (s.v) await bildirimIzniIste();
             await profillemeBildirimCevapla(s.v);
             setSoruId(null);
             veriDegisti();
+            void bildirimleriSenkronizeEt();
           }}
         />
       ))}

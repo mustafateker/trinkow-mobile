@@ -1,30 +1,27 @@
-Gestisci il tuo denaro con serenità! Trinkow è l'assistente smart per il budget giornaliero, il tracciamento delle spese e il risparmio che ti mostra in 10 secondi quanto puoi spendere oggi, senza fogli di calcolo né connessione al conto bancario.
+Tieni i tuoi soldi sotto controllo senza stress! Trinkow è l'assistente di budget giornaliero, gestione spese e risparmio che ti dice in 10 secondi quanto puoi spendere oggi in sicurezza, senza fogli di calcolo né collegamento alla banca.
 
-Inserisci stipendio, spese fisse (affitto, bollette, finanziamenti) e obiettivo di risparmio; Trinkow calcola in automatico il tuo limite sicuro per ogni giorno fino al prossimo stipendio.
+Inserisci entrate mensili, spese fisse (affitto, bollette, abbonamenti, rate) e obiettivo di risparmio: Trinkow calcola subito il tuo limite giornaliero fino al prossimo stipendio.
 
-CARATTERISTICHE PRINCIPALI
+FUNZIONALITÀ PRINCIPALI
 
-• Limite di spesa giornaliero in tempo reale:
-Dì addio all'ansia di fine mese. Tieni d'occhio il budget rimanente grazie a un indicatore ad anello chiaro e immediato.
+• Limite di spesa giornaliero in tempo reale
+Basta ansia a fine mese. Con ogni spesa aggiunta il budget rimanente di oggi si aggiorna all'istante.
 
-• Registrazione vocale rapida:
-Basta moduli infiniti! Tocca il microfono e dì semplicemente «45 euro al supermercato con carta»: Trinkow compila importo, categoria e metodo di pagamento in pochi istanti.
+• Inserimento vocale e widget rapido
+Tocca il microfono nell'app o usa il widget vocale dalla schermata Home o di blocco e pronuncia «35 euro spesa con carta»: importo, metodo di pagamento e categoria vengono riconosciuti automaticamente.
 
-• Risparmio da routine e accumulo reale:
-Imposta le tue abitudini quotidiane (caffè al bar, pranzi fuori). Quando vi rinunci, osserva il denaro non speso trasformarsi subito in risparmio concreto.
+• Risparmio sulle routine quotidiane
+Imposta abitudini come caffè fuori o cibo d'asporto. Nei giorni in cui le salti, conferma con un tocco e trasforma quei soldi in risparmio reale.
 
-• Gestione abbonamenti e costi ricorrenti:
-Raggruppa Netflix, Spotify, iCloud e tutte le tue scadenze mensili in un'unica schermata ed evita rinnovi imprevisti.
+• Gestione abbonamenti, bollette e rate
+Tieni insieme Netflix, Spotify, iCloud, bollette e pagamenti a rate per evitare addebiti inattesi.
 
-• Statistiche e analisi dettagliate:
-Grafici settimanali, mensili e annuali per capire quali categorie incidono maggiormente sulle tue entrate.
+• Analisi chiare e serie giornaliera
+Scopri le categorie in cui spendi di più, imposta limiti mensili e costruisci buone abitudini con la serie giornaliera.
 
-• Tracciamento rate e serie quotidiane:
-Monitora gli acquisti a rate e costruisci solide abitudini finanziarie registrando le spese ogni giorno.
+• 100% privato — nessun accesso bancario
+Trinkow non richiede mai credenziali bancarie o numeri di carta.
 
-• Privacy e sicurezza al primo posto:
-Trinkow non richiede credenziali bancarie né numeri di carta. I tuoi dati restano sempre al sicuro e completamente sotto il tuo controllo.
-
-Condizioni d'uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Informativa sulla privacy: https://trinkow-backend.triworkster.com/gizlilik
-Assistenza: https://trinkow-backend.triworkster.com/destek
+Termini di utilizzo (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Informativa sulla privacy: https://trinkow.app/privacy
+Supporto: https://trinkow.app/support

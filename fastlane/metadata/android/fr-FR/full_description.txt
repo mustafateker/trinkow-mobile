@@ -1,20 +1,34 @@
-Suivi des dépenses et budget personnel simplifiés avec Trinkow ! Fini les tableurs : calculez votre limite de dépense quotidienne sûre selon vos revenus et factures.
+Reprenez le contrôle de votre argent avec Trinkow — l'application de budget quotidien, de suivi des dépenses et de gestion financière personnelle qui vous indique en 10 secondes combien vous pouvez dépenser aujourd'hui en toute sérénité.
 
-Dépensez en toute sérénité chaque jour sans jamais mettre en péril vos projets d'épargne ni vos fins de mois. Le moyen le plus intuitif de faire coller vos comptes à la réalité !
+La plupart des applications de budget regardent uniquement le passé. Trinkow vous aide à décider aujourd'hui. Saisissez vos revenus mensuels, vos charges fixes (loyer, factures, abonnements, mensualités) et votre objectif d'épargne : Trinkow calcule automatiquement votre limite de dépense quotidienne jusqu'à la prochaine paie.
 
-🌟 FONCTIONNALITÉS CLÉS :
+Sans tableurs complexes. Sans connexion bancaire. Une gestion d'argent simple, rapide et 100 % privée.
 
-• Limite de dépense quotidienne en temps réel : Visualisez instantanément votre solde disponible du jour après chaque achat pour éviter tout dépassement.
-• Enregistrement vocal et ultra-rapide : Dites simplement "Café 3 euros" et Trinkow l'ajoute instantanément grâce à la reconnaissance intelligente.
-• Épargne d'habitudes et routines : Vous avez renoncé à un repas à emporter ou à un achat impulsif ? Notez-le et voyez vos efforts se transformer en économies réelles.
-• Gestionnaire d'abonnements et charges fixes : Suivez Netflix, Spotify, salle de sport et factures récurrentes pour anticiper chaque prélèvement.
-• Graphiques financiers clairs et détaillés : Analysez facilement la répartition de vos dépenses par catégorie grâce à des bilans hebdomadaires et mensuels.
-• Objectifs d'épargne motivants : Définissez vos objectifs pour les vacances, imprévus ou projets, et suivez vos progrès jour après jour.
+FONCTIONNALITÉS PRINCIPALES
 
-⭐ POURQUOI CHOISIR TRINKOW ?
-• 100 % Privé et Sécurisé : Vos données financières restent strictement confidentielles. Nous ne vendons aucune donnée et n'affichons aucun traqueur.
-• Entièrement sans publicité : Zéro bannière intrusive. Restez concentré uniquement sur la maîtrise de votre argent.
-• Rapide et ergonomique : Interface moderne et épurée conçue pour des saisies en moins de 3 secondes.
-• Sérénité financière : Dites adieu à l'angoisse des fins de mois grâce à une vision claire de votre budget au quotidien.
+• Limite de Dépense Quotidienne en Temps Réel
+Fini le stress de fin de mois. À chaque dépense enregistrée, votre budget disponible du jour se met à jour instantanément. Vous savez toujours où vous en êtes avant de payer.
 
-👉 Téléchargez Trinkow gratuitement dès aujourd'hui et reprenez le contrôle de votre budget !
+• Suivi des Dépenses à la Voix et Widget d'Écran d'Accueil
+Ajoutez une dépense en deux secondes sans longs formulaires. Appuyez sur le micro ou utilisez le widget vocal directement sur votre écran d'accueil et dites « 14 euros déjeuner par carte » ou « 42 euros courses ». Trinkow détecte automatiquement le montant, le moyen de paiement et la catégorie.
+
+• Épargne de Routine et Habitudes Quotidiennes
+Les petits achats du quotidien — café à emporter, livraisons, snacks, trajets — pèsent vite des centaines d'euros par mois. Définissez vos routines dans Trinkow : chaque jour où vous faites l'impasse, validez en un geste et regardez cet argent non dépensé devenir une vraie épargne.
+
+• Gestionnaire d'Abonnements et Factures Fixes
+Centralisez Netflix, Spotify, salle de sport, loyer, internet et tous vos prélèvements récurrents. Visualisez votre total fixe mensuel et anticipez chaque échéance sans mauvaise surprise.
+
+• Suivi des Paiements en Plusieurs Fois
+Suivez facilement vos mensualités et paiements échelonnés pour savoir à l'avance quelle part de vos prochains revenus est déjà engagée.
+
+• Analyses Claires et Budgets par Catégorie
+Comprenez où part votre argent grâce aux répartitions par catégorie (courses, restaurants, transports, loisirs) et fixez vos propres plafonds mensuels.
+
+• Séries Quotidiennes Sans Culpabilité
+Construisez une routine budgétaire durable dans une interface calme. Enregistrez vos achats ou validez une journée sans dépense pour entretenir votre série.
+
+100 % PRIVÉ — GESTION DE BUDGET SANS CONNEXION BANCAIRE
+
+Trinkow ne demande jamais vos identifiants bancaires ni vos numéros de carte. Sans publicités intrusives, sans revente de données : vos finances personnelles restent strictement privées.
+
+Téléchargez Trinkow gratuitement aujourd'hui et découvrez votre budget sûr du jour en 10 secondes !

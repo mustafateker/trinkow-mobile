@@ -1,20 +1,34 @@
-Evidența cheltuielilor și bugetul personal simplificate cu Trinkow! Uită de tabele complicate: calculează limita zilnică sigură de cheltuieli din venituri și facturi.
+Preia controlul banilor tăi cu Trinkow — aplicația de buget zilnic, evidența cheltuielilor și finanțe personale care îți arată în 10 secunde exact cât poți cheltui astăzi în siguranță.
 
-Cheltuiește relaxat în fiecare zi știind că toate plățile importante, chiria și economiile tale sunt pe deplin asigurate. Cel mai la îndemână mod de a potrivi socoteala de acasă cu cea din târg!
+Majoritatea aplicațiilor de buget privesc doar în trecut. Trinkow te ajută să decizi astăzi. Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și obiectivul de economii, iar Trinkow calculează automat limita ta zilnică sigură de cheltuieli până la următorul salariu.
 
-🌟 FUNCȚIONALITĂȚI PRINCIPALE:
+Fără tabele complicate. Fără conectare la contul bancar. Administrare simplă, calmă și 100% privată a banilor tăi.
 
-• Limită zilnică sigură în timp real: Vezi imediat cât buget îți mai rămâne pentru restul zilei după fiecare achiziție și previne depășirile.
-• Înregistrare vocală și rapidă a cheltuielilor: Spune doar „Cafea 15 lei” și Trinkow înregistrează instant cheltuiala cu etichetare automată.
-• Economii din rutine și obiceiuri: Ai renunțat la mâncarea comandată sau la o cheltuială impulsivă? Înregistrează gestul și vezi cum se strâng economii reale.
-• Gestionarea inteligentă a abonamentelor și facturilor: Monitorizează Netflix, Spotify, sala de sport și plățile recurente înainte de retragerea de pe card.
-• Grafice financiare clare și sugestive: Descoperă unde se duc banii tăi prin analize săptămânale și lunare colorate pe categorii.
-• Obiective de economisire motivante: Stabilește ținte pentru vacanțe, fondul de urgență sau dorințe și urmărește progresul pas cu pas.
+FUNCȚIONALITĂȚI PRINCIPALE
 
-⭐ DE CE SĂ ALEGI TRINKOW?
-• 100% Confidențial și Sigur: Datele tale financiare îți aparțin. Nu vindem niciodată datele tale și nu le folosim pentru reclame.
-• Fără reclame: Fără reclame agasante sau ferestre pop-up. Te concentrezi exclusiv pe banii tăi.
-• Rapid și fără efort: Interfață modernă concepută pentru adăugarea oricărui bon în câteva secunde.
-• Liniște financiară: Scapă de grija sfârșitului de lună știind permanent limita zilnică pe care o poți cheltui.
+• Limită Zilnică Sigură în Timp Real
+Scapă de stresul de la finalul lunii. De fiecare dată când adaugi o cheltuială, bugetul disponibil pentru azi se actualizează instant, astfel încât să rămâi mereu în grafic.
 
-👉 Descarcă Trinkow gratuit astăzi și potrivește socoteala de acasă cu cea din târg!
+• Adăugare Cheltuieli prin Voce și Widget pe Ecran
+Notează cheltuielile în 2 secunde fără formulare lungi. Apasă microfonul în aplicație sau folosește widgetul vocal de pe ecranul principal și spune natural „45 lei supermarket cu cardul” sau „18 lei cafea”. Trinkow recunoaște suma, metoda de plată și sugerează automat categoria.
+
+• Economii din Rutine Zilnice
+Obiceiurile mici precum cafeaua zilnică, mâncarea comandată sau cumpărăturile impulsive se adună rapid la sume mari în fiecare lună. Definește-ți rutinele în Trinkow: în zilele în care renunți la ele, marchează cu o atingere și vezi cum banii necheltuiți devin economii reale.
+
+• Evidența Abonamentelor și Facturilor Fixe
+Adună Netflix, Spotify, abonamentul la sală, chiria, utilitățile și toate plățile recurente într-un singur loc. Știi din timp totalul cheltuielilor fixe și datele de reînnoire.
+
+• Monitorizare Rate și Plăți Lunare
+Urmărește cumpărăturile în rate și angajamentele lunare ca să știi exact ce parte din venitul lunii viitoare este deja alocată.
+
+• Rapoarte Clare și Limite pe Categorii
+Descoperă unde se duc banii tăi — cumpărături, restaurante, transport, cafenele — și setează limite lunare personalizate pe categorii.
+
+• Serie Zilnică pentru Obiceiuri Financiare Sănătoase
+Construiește disciplină financiară fără vinovăție. Înregistrează cheltuielile sau marchează o zi fără cheltuieli pentru a-ți păstra seria activă.
+
+100% PRIVAT — FĂRĂ CONECTARE LA BANCĂ
+
+Trinkow nu cere niciodată parole bancare sau numere de card. Fără reclame deranjante, fără vânzarea datelor și cu control total asupra contului tău.
+
+Descarcă Trinkow gratuit astăzi și află în 10 secunde cât poți cheltui azi fără griji!

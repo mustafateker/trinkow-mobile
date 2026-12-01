@@ -1,1 +1,1 @@
-Kontrola codziennych wydatków i oszczędzanie. Proste finanse osobiste.
+Dzienny limit wydatków, kontrola finansów i oszczędzanie bez logowania banku.

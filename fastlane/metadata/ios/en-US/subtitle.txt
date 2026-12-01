@@ -1,1 +1,1 @@
-Expense Manager & Savings
+Money Manager & Expense App

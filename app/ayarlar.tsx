@@ -22,6 +22,10 @@ import {
   t,
 } from '@/content/metinler';
 import {
+  bildirimAksamOzetKaydet,
+  bildirimAksamOzetOku,
+  bildirimSaatiKaydet,
+  bildirimSaatiOku,
   gunSiniriKaydet,
   gunSiniriOku,
   dilKaydet,
@@ -31,6 +35,9 @@ import {
   yerellestirmeOku,
   type GunSiniriSaat,
 } from '@/db/ayarTercihleri';
+import { bildirimAyarlariniAc, bildirimIzniIste, bildirimIzniVarMi } from '@/lib/bildirimIzni';
+import { bildirimleriSenkronizeEt } from '@/lib/bildirimMotoru';
+import { ekBildirimTercihleriniKaydet, ekBildirimTercihleriniOku, type EkBildirimTercihleri } from '@/lib/bildirimTercihDeposu';
 import { ilkKayitGunu, tumKayitSayisi, tumSayfalariGetir, tumVeriyiSil, type OdemeTipi } from '@/db/harcama';
 import { budgetGet, favoritesGet, movementsGet, routinesGet, subscriptionsGet } from '@/lib/revApi';
 import { hesabiSil, oturumuKapat } from '@/lib/hesapEylemleri';
@@ -86,6 +93,14 @@ export default function AyarlarEkrani() {
   const [hizliErisimIslemi, setHizliErisimIslemi] = useState<'widget' | 'tile' | null>(null);
   const uyelik = useUyelik();
   const [geriYukleniyor, setGeriYukleniyor] = useState(false);
+  const [bildirimIzni, setBildirimIzni] = useState(true);
+  const [gunlukBildirim, setGunlukBildirim] = useState(true);
+  const [bildirimSaati, setBildirimSaati] = useState('21.00');
+  const [ekBildirim, setEkBildirim] = useState<EkBildirimTercihleri>({
+    seriAcik: true,
+    premiumAcik: true,
+    abonelikAcik: true,
+  });
 
   async function satinAlimlariGeriYukle() {
     if (geriYukleniyor) return;
@@ -115,8 +130,12 @@ export default function AyarlarEkrani() {
         tumKayitSayisi(),
         ilkKayitGunu(),
         oturumOku(),
+        bildirimIzniVarMi(),
+        bildirimAksamOzetOku(),
+        bildirimSaatiOku(),
+        ekBildirimTercihleriniOku(),
       ]);
-      const [sinir, odemeD, yerellestirme, adet, ilkGun, oturumKaydi] = sonuclar;
+      const [sinir, odemeD, yerellestirme, adet, ilkGun, oturumKaydi, izin, gunlukB, saatB, ekB] = sonuclar;
       if (sinir.status === 'fulfilled') setGunSiniri(sinir.value);
       if (odemeD.status === 'fulfilled') setOdeme(odemeD.value);
       // Sunucunun dil alanı yalnız tr/en tutar ve uygulanmaz; buradan yalnız para birimi alınır.
@@ -124,7 +143,11 @@ export default function AyarlarEkrani() {
       if (adet.status === 'fulfilled') setKayitAdedi(adet.value);
       if (ilkGun.status === 'fulfilled') setIlkKayitAyYil(ilkGun.value ? ayBasligi(ayAnahtari(tarihtenGun(ilkGun.value))) : null);
       if (oturumKaydi.status === 'fulfilled') setOturum(oturumKaydi.value);
-      setHata(sonuclar.some((sonuc) => sonuc.status === 'rejected'));
+      if (izin.status === 'fulfilled') setBildirimIzni(izin.value);
+      if (gunlukB.status === 'fulfilled') setGunlukBildirim(gunlukB.value);
+      if (saatB.status === 'fulfilled') setBildirimSaati(saatB.value);
+      if (ekB.status === 'fulfilled') setEkBildirim(ekB.value);
+      setHata(sonuclar.slice(0, 6).some((sonuc) => sonuc.status === 'rejected'));
     } catch {
       setHata(true);
     } finally {
@@ -175,6 +198,34 @@ export default function AyarlarEkrani() {
   async function paraBirimiSec(deger: ParaBirimi) {
     setParaBirimi(deger);
     await paraBirimiKaydet(deger);
+  }
+
+  async function bildirimIzniniGarantile(): Promise<boolean> {
+    const izin = await bildirimIzniIste();
+    setBildirimIzni(izin);
+    return izin;
+  }
+
+  async function gunlukBildirimDegistir() {
+    const hedef = !gunlukBildirim;
+    if (hedef && !(await bildirimIzniniGarantile())) return;
+    setGunlukBildirim(hedef);
+    await bildirimAksamOzetKaydet(hedef);
+    void bildirimleriSenkronizeEt();
+  }
+
+  async function bildirimSaatiSec(saat: string) {
+    setBildirimSaati(saat);
+    await bildirimSaatiKaydet(saat);
+    void bildirimleriSenkronizeEt();
+  }
+
+  async function ekBildirimDegistir(anahtar: keyof EkBildirimTercihleri) {
+    const hedef = !ekBildirim[anahtar];
+    if (hedef && !(await bildirimIzniniGarantile())) return;
+    const guncel = await ekBildirimTercihleriniKaydet({ [anahtar]: hedef });
+    setEkBildirim(guncel);
+    void bildirimleriSenkronizeEt();
   }
 
   async function veriyiSil() {
@@ -342,6 +393,87 @@ export default function AyarlarEkrani() {
             <View style={{ height: rhythm.section }} />
           </>
         ) : null}
+        <Txt role="h2">{t['ayar.bildirim.bolum']}</Txt>
+        <View style={{ height: rhythm.blockInCard }} />
+        {!bildirimIzni ? (
+          <>
+            <InfoStrip variant="warning" icon="bell" metin={t['ayar.bildirim_izni_kapali_not']} />
+            <View style={{ height: rhythm.group }} />
+            <Button
+              label={t['ayar.bildirim.izin_ac']}
+              variant="secondary"
+              auto
+              onPress={() => void bildirimAyarlariniAc()}
+            />
+            <View style={{ height: rhythm.group }} />
+          </>
+        ) : null}
+        <SettingGroup>
+          <SettingRow
+            icon="bell"
+            iconTone="primary"
+            baslik={t['ayar.bildirim.gunluk_baslik']}
+            aciklama={t['ayar.bildirim.gunluk_alt']}
+            anahtarDegeri={bildirimIzni && gunlukBildirim}
+            onAnahtarDegistir={() => void gunlukBildirimDegistir().catch(yazmaBasarisiz)}
+          />
+          <SettingRow
+            icon="sparkles"
+            iconTone="orange"
+            baslik={t['ayar.bildirim.seri_baslik']}
+            aciklama={t['ayar.bildirim.seri_alt']}
+            anahtarDegeri={bildirimIzni && ekBildirim.seriAcik}
+            onAnahtarDegistir={() => void ekBildirimDegistir('seriAcik').catch(yazmaBasarisiz)}
+          />
+          {!uyelikEtkin || uyelik.premium ? (
+            <SettingRow
+              icon="crown"
+              iconTone="green"
+              baslik={t['ayar.bildirim.premium_baslik']}
+              aciklama={t['ayar.bildirim.premium_alt']}
+              anahtarDegeri={bildirimIzni && ekBildirim.premiumAcik}
+              onAnahtarDegistir={() => void ekBildirimDegistir('premiumAcik').catch(yazmaBasarisiz)}
+            />
+          ) : (
+            <SettingRow
+              icon="crown"
+              iconTone="orange"
+              baslik={t['ayar.bildirim.premium_baslik']}
+              aciklama={t['ayar.bildirim.premium_kilit']}
+              onPress={() => router.push({ pathname: '/premium', params: { tur: 'indirim', kaynak: 'ayarlar' } })}
+            />
+          )}
+          <SettingRow
+            icon="repeat"
+            iconTone="blue"
+            baslik={t['ayar.bildirim.abonelik_baslik']}
+            aciklama={t['ayar.bildirim.abonelik_alt']}
+            anahtarDegeri={bildirimIzni && ekBildirim.abonelikAcik}
+            onAnahtarDegistir={() => void ekBildirimDegistir('abonelikAcik').catch(yazmaBasarisiz)}
+          />
+        </SettingGroup>
+        {bildirimIzni && gunlukBildirim ? (
+          <>
+            <View style={{ height: rhythm.group }} />
+            <View style={stil.bolum}>
+              <Txt role="bodyStrong">{t['ayar.bildirim_saat']}</Txt>
+              <View style={{ height: rhythm.blockInCard }} />
+              <SegmentedControl
+                secenekler={[
+                  { value: '19.00', label: '19:00' },
+                  { value: '20.00', label: '20:00' },
+                  { value: '21.00', label: '21:00' },
+                  { value: '22.00', label: '22:00' },
+                ]}
+                deger={(['19.00', '20.00', '21.00', '22.00'].includes(bildirimSaati) ? bildirimSaati : '21.00')}
+                onChange={(v) => void bildirimSaatiSec(v).catch(yazmaBasarisiz)}
+              />
+            </View>
+          </>
+        ) : null}
+
+        <View style={{ height: rhythm.section }} />
+
         <Txt role="h2">{t['ui.settings.defaults']}</Txt>
         <View style={{ height: rhythm.blockInCard }} />
         <View style={stil.bolum}>

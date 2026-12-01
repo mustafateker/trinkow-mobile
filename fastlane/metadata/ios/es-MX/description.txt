@@ -1,0 +1,30 @@
+Toma el control de tu dinero sin estrés. Trinkow es la app de control de gastos, presupuesto diario y ahorro que te muestra en 10 segundos cuánto puedes gastar hoy con seguridad hasta tu próxima quincena o fin de mes, sin hojas de Excel ni conectar tu cuenta bancaria.
+
+Ingresa tus ingresos, gastos fijos (renta, recibos, suscripciones, pagos a meses) y tu meta de ahorro; Trinkow calcula automáticamente tu límite diario disponible.
+
+FUNCIONES PRINCIPALES
+
+• Límite de gasto diario en tiempo real
+Deja de adivinar si te alcanza hasta la quincena. Cada vez que anotas un gasto, tu límite restante del día se actualiza al instante.
+
+• Registro por voz y widget rápido
+Toca el micrófono en la app o usa el widget de gasto por voz en tu pantalla de inicio o bloqueo y di «85 pesos café» o «450 súper con tarjeta». Trinkow identifica monto, método de pago y categoría sugerida automáticamente.
+
+• Ahorro en gastos hormiga y rutinas
+Define tus rutinas diarias como café, comida a domicilio o antojos. Cada día que los evites, márcalo con un toque y mira cómo ese dinero se convierte en ahorro real.
+
+• Control de suscripciones y pagos fijos
+Organiza Netflix, Spotify, gimnasio, renta, internet y todos tus recibos en un solo lugar para evitar cargos sorpresa.
+
+• Seguimiento de meses y cuotas
+Lleva el control de compras a meses o cuotas con tarjeta de crédito para saber cuánto de tus próximos ingresos ya está comprometido.
+
+• Resumen por categorías y rachas diarias
+Descubre a dónde se va tu dinero por categoría y mantén tu racha diaria para construir un hábito financiero sin culpa.
+
+• 100 % privado — sin contraseñas bancarias
+Trinkow nunca te pide accesos bancarios ni números de tarjeta. Tu información financiera es privada y siempre bajo tu control.
+
+Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de privacidad: https://trinkow.app/privacy
+Soporte: https://trinkow.app/support

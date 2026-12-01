@@ -1,10 +1,12 @@
 import { router } from 'expo-router';
+import { useState } from 'react';
 import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { Icon } from '@/components/Icon';
 import { Txt } from '@/components/Txt';
 import { aktifDil } from '@/i18n/cekirdek';
 import { useDil } from '@/i18n/useDil';
+import { bannerReklamId, reklamModuluAl } from '@/lib/reklamlar';
 import { useUyelik } from '@/lib/uyelik';
 import { color, radius, rhythm } from '@/theme/tokens';
 
@@ -81,21 +83,59 @@ const REKLAM_METINLERI: Record<
 };
 
 /**
- * Ücretsiz planda gösterilen, Premium üyelik aktif olduğunda otomatik gizlenen
- * yerel sponsorlu tanıtım/reklam alanı (iOS & Android).
+ * Ücretsiz planda gösterilen, Premium üyelik aktif olduğunda tamamen gizlenen
+ * Google AdMob Anchored Adaptive Banner (doluluk yoksa Premium tanıtım kartına düşer).
  */
 export function ReklamSeridi({ style }: { style?: StyleProp<ViewStyle> } = {}) {
   useDil();
   const uyelik = useUyelik();
-  // Premium kullanıcı reklam görmez
+  const [bannerHatasi, setBannerHatasi] = useState(false);
+
+  // Premium kullanıcı hiçbir reklam görmez
   if (uyelik.premium) return null;
 
   const dil = aktifDil();
   const m = REKLAM_METINLERI[dil] ?? REKLAM_METINLERI.tr;
-
   const premiumAc = () => {
     router.push({ pathname: '/premium', params: { tur: 'indirim', kaynak: 'kilit' } });
   };
+
+  const modul = reklamModuluAl();
+  const unitId = bannerReklamId();
+
+  if (modul && unitId && !bannerHatasi) {
+    const { BannerAd, BannerAdSize } = modul;
+    return (
+      <View style={[stil.bannerKapsayici, style]}>
+        <View style={stil.bannerUstSatir}>
+          <View style={stil.etiketHap}>
+            <Txt role="micro" tone={color.text2} style={stil.etiketYazi}>
+              {m.etiket}
+            </Txt>
+          </View>
+          <Pressable
+            onPress={premiumAc}
+            accessibilityRole="button"
+            accessibilityLabel={m.kaldir}
+            hitSlop={8}
+            style={stil.kaldirBaglanti}>
+            <Icon name="eye-off" size={14} color={color.primaryText} />
+            <Txt role="micro" tone={color.primaryText} style={stil.kaldirYazi}>
+              {m.kaldir}
+            </Txt>
+          </Pressable>
+        </View>
+        <View style={stil.bannerAlan}>
+          <BannerAd
+            unitId={unitId}
+            size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
+            requestOptions={{ requestNonPersonalizedAdsOnly: true }}
+            onAdFailedToLoad={() => setBannerHatasi(true)}
+          />
+        </View>
+      </View>
+    );
+  }
 
   return (
     <Pressable
@@ -129,6 +169,28 @@ export function ReklamSeridi({ style }: { style?: StyleProp<ViewStyle> } = {}) {
 }
 
 const stil = StyleSheet.create({
+  bannerKapsayici: {
+    borderRadius: radius.tile,
+    backgroundColor: color.well,
+    borderWidth: 1,
+    borderColor: color.line,
+    paddingHorizontal: rhythm.blockInCard,
+    paddingTop: 8,
+    paddingBottom: 10,
+    marginBottom: rhythm.group,
+    overflow: 'hidden',
+  },
+  bannerUstSatir: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 8,
+  },
+  bannerAlan: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    minHeight: 50,
+  },
   kutu: {
     padding: rhythm.blockInCard,
     borderRadius: radius.tile,
@@ -155,7 +217,7 @@ const stil = StyleSheet.create({
   },
   etiketYazi: {
     fontWeight: '700',
-    letterSpacing: 0.5,
+    letterSpacing: 0.6,
   },
   kaldirBaglanti: {
     flexDirection: 'row',
@@ -163,6 +225,6 @@ const stil = StyleSheet.create({
     gap: 4,
   },
   kaldirYazi: {
-    fontWeight: '600',
+    fontWeight: '700',
   },
 });

@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const { yukle } = require('./yukle.cjs');
 
 function ortam(depo = new Map()) {
+  const siriCagrilari = [];
   const api = yukle('src/lib/oturumDeposu.ts', {
     'expo-secure-store': {
       getItemAsync: async (k) => depo.get(k) ?? null,
@@ -10,8 +11,12 @@ function ortam(depo = new Map()) {
       deleteItemAsync: async (k) => { depo.delete(k); },
     },
     'react-native': { Platform: { OS: 'ios' } },
+    '@/lib/siriKopru': {
+      siriOturumuSenkronizeEt: async (veri) => { siriCagrilari.push({ tur: 'sync', veri }); },
+      siriOturumuTemizle: async () => { siriCagrilari.push({ tur: 'clear' }); },
+    },
   });
-  return { api, depo };
+  return { api, depo, siriCagrilari };
 }
 
 const kayit = { erisimTokeni:'a', yenilemeTokeni:'r', kullaniciId:'u', email:'u@example.com', kimlikSaglayici:'eposta' };
@@ -36,4 +41,13 @@ test('bozuk güvenli depo kaydı temizlenir ve oturum kapalı açılır', async 
   const state = ortam(depo);
   assert.equal(await state.api.oturumOku(), null);
   assert.equal(state.depo.size, 0);
+});
+
+test('kalıcı oturum Siri köprüsüne senkronize edilir ve çıkışta temizlenir', async () => {
+  const state = ortam();
+  await state.api.oturumYaz(kayit, true);
+  assert.equal(state.siriCagrilari.at(-1).tur, 'sync');
+  assert.equal(state.siriCagrilari.at(-1).veri.erisimTokeni, 'a');
+  await state.api.oturumSil();
+  assert.equal(state.siriCagrilari.at(-1).tur, 'clear');
 });

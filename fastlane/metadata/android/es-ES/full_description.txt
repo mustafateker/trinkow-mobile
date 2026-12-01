@@ -1,20 +1,40 @@
-¡Control de gastos y presupuesto personal fácil con Trinkow! Olvida las hojas de cálculo: calcula tu límite de gasto diario seguro a partir de tus ingresos y facturas.
+Toma el control de tu dinero con Trinkow — la app de control de gastos, presupuesto diario y gestión financiera personal que te muestra en 10 segundos cuánto puedes gastar hoy con total tranquilidad.
 
-Disfruta de tu día a día sabiendo exactamente cuánto puedes gastar sin comprometer tu colchón financiero ni tus metas de ahorro. ¡La forma más práctica de que tus cuentas cuadren!
+La mayoría de las apps de finanzas personales solo miran al pasado y te enseñan lo que ya gastaste. Trinkow mira hacia delante. Introduce tus ingresos mensuales, tus gastos fijos (alquiler, facturas, suscripciones, cuotas) y tu meta de ahorro; Trinkow calcula al instante tu límite de gasto diario seguro hasta el próximo día de cobro.
 
-🌟 CARACTERÍSTICAS PRINCIPALES:
+Sin hojas de cálculo complicadas. Sin conectar tu banco. Sin contraseñas bancarias. Un gestor de gastos claro, privado y pensado para el día a día.
 
-• Límite de gasto diario seguro: Conoce en tiempo real cuánto dinero puedes gastar cada día sin salirte de tu presupuesto mensual.
-• Registro de gastos por voz e instantáneo: Di "Café 2 euros" y Trinkow lo registrará al instante con predicción inteligente de categorías.
-• Ahorro de rutinas y hábitos: ¿Renunciaste a pedir comida a domicilio o a un café? Regístralo y observa cómo tus pequeños sacrificios se convierten en ahorro real.
-• Control de suscripciones y recibos: Gestiona Netflix, Spotify, gimnasio y facturas recurrentes antes de que te cobren por sorpresa.
-• Gráficos financieros claros e intuitivos: Descubre a dónde va tu dinero con análisis visuales semanales y mensuales por categorías.
-• Metas de ahorro motivadoras: Fija objetivos para viajes, fondos de emergencia o compras especiales y sigue tu evolución paso a paso.
+FUNCIONES PRINCIPALES DE TRINKOW
 
-⭐ ¿POR QUÉ ELEGIR TRINKOW?
-• 100 % Privado y Seguro: Tus datos financieros son confidenciales. Nunca vendemos tu información ni la usamos para publicidad.
-• Sin Anuncios: Cero banners molestos o interrupciones. Concéntrate exclusivamente en tus finanzas.
-• Rápido y sin esfuerzo: Interfaz moderna diseñada para añadir registros en cuestión de segundos.
-• Tranquilidad financiera: Elimina el estrés de fin de mes conociendo siempre tu límite diario disponible.
+• Límite de Gasto Diario en Tiempo Real
+Olvídate del estrés a final de mes. Cada vez que registras un gasto, tu presupuesto diario restante se actualiza al momento. Si gastas menos hoy, ganas margen o sumas ahorro; si te pasas, el resto de días se ajusta automáticamente.
 
-👉 ¡Descarga Trinkow gratis hoy mismo y haz que tus cuentas cuadren sin esfuerzo!
+• Registro de Gastos por Voz y Widget Rápido
+Apunta tus compras en dos segundos sin formularios eternos. Pulsa el micrófono en la app o usa el widget de gasto por voz desde tu pantalla de inicio y di algo natural como «35 euros supermercado con tarjeta» o «12 euros comida». Trinkow detecta el importe, el método de pago y predice la categoría automáticamente.
+
+• Ahorro en Rutinas y Hábitos Diarios
+Pequeños gastos diarios como el café para llevar, pedir comida a domicilio o caprichos impulsivos suman cientos de euros al mes. Configura tus rutinas en Trinkow y, cada día que decidas evitarlas, márcalo con un toque para ver cómo ese dinero se convierte en ahorro real.
+
+• Gestor de Suscripciones y Facturas Fijas
+Reúne Netflix, Spotify, gimnasio, alquiler, luz e internet en un solo panel. Conoce tu carga fija mensual y las próximas renovaciones antes de que lleguen los cargos sorpresa.
+
+• Control de Cuotas y Pagos a Plazos
+Lleva el seguimiento de compras financiadas y cuotas mensuales de tarjeta para saber con claridad cuánto de tu próximo sueldo ya está comprometido.
+
+• Informes Claros y Límites por Categoría
+Descubre exactamente en qué se va tu dinero con desgloses claros por supermercado, restaurantes, transporte, ocio y más. Define límites mensuales por categoría y mantén tu economía doméstica equilibrada.
+
+• Rachas Diarias de Control Financiero
+Crea un hábito constante sin culpabilidad ni alertas estresantes. Registra tus movimientos o marca un día sin gastos para mantener activa tu racha diaria.
+
+100 % PRIVADO — GESTOR DE GASTOS SIN CONECTAR EL BANCO
+
+Tu privacidad financiera es lo primero. Trinkow nunca pide contraseñas bancarias, claves de acceso ni números de tarjeta. Sin anuncios intrusivos, sin venta de datos y con control total para eliminar tus registros cuando quieras.
+
+IDEAL SI BUSCAS:
+• Una app rápida de control de gastos y presupuesto diario
+• Un gestor de dinero y ahorro personal sin vincular cuentas bancarias
+• Reducir gastos hormiga y ahorrar dinero cada mes de forma realista
+• Organizar tus facturas fijas, suscripciones y pagos a plazos en un solo lugar
+
+Descarga Trinkow gratis hoy y descubre en 10 segundos cuánto puedes gastar hoy sin descuadrar tu mes.

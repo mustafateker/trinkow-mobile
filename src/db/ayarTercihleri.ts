@@ -1,6 +1,7 @@
 
 import { ODEME_VARSAYILAN, type OdemeTipi } from '@/db/harcama';
 import { tercihleriGetir, tercihleriGuncelle, type TercihlerYaniti } from '@/lib/api';
+import { siriOturumuSenkronizeEt } from '@/lib/siriKopru';
 import { gunAnahtari, gunSiniriSaatiniAyarla } from '@/lib/tarih';
 import { sunucuDili, type Dil, type ParaBirimi, type YerellestirmeTercihi } from '@/lib/yerellestirme';
 
@@ -75,6 +76,7 @@ export async function gunSiniriOku(): Promise<GunSiniriSaat> {
 export async function gunSiniriKaydet(saat: GunSiniriSaat): Promise<void> {
   await tercihleriGuncelle({ gun_siniri: saat });
   gunSiniriSaatiniAyarla(saat);
+  void siriOturumuSenkronizeEt({ gunSiniri: saat });
 }
 
 export async function varsayilanOdemeOku(): Promise<OdemeTipi> {
@@ -85,6 +87,7 @@ export async function varsayilanOdemeOku(): Promise<OdemeTipi> {
 /** NOT: yalnız tercihi saklar; `app/harcama-ekle.tsx` bu turda DEĞİŞMEDİ (bkz. rapor). */
 export async function varsayilanOdemeKaydet(odeme: OdemeTipi): Promise<void> {
   await tercihleriGuncelle({ varsayilan_odeme: odeme });
+  void siriOturumuSenkronizeEt({ odeme });
 }
 
 export async function yerellestirmeOku(): Promise<YerellestirmeTercihi> {
@@ -95,10 +98,12 @@ export async function yerellestirmeOku(): Promise<YerellestirmeTercihi> {
 /** Sunucu yalnız tr/en tutar (e-posta vb. sunucu metinleri): Türkçe dışındaki diller `en` yazılır. */
 export async function dilKaydet(dil: Dil): Promise<void> {
   await tercihleriGuncelle({ dil: sunucuDili(dil) });
+  void siriOturumuSenkronizeEt({});
 }
 
 export async function paraBirimiKaydet(paraBirimi: ParaBirimi): Promise<void> {
   await tercihleriGuncelle({ para_birimi: paraBirimi });
+  void siriOturumuSenkronizeEt({});
 }
 
 /**

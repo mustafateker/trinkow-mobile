@@ -1,1 +1,1 @@
-budget,spese,risparmio,soldi,finanza,abbonamenti,bollette,conto,stipendio,entrate,portafoglio
+giornaliero,finanze,conto,abbonamenti,bollette,stipendio,entrate,portafoglio,rate,limite,piano,app
