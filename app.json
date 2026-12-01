@@ -2,7 +2,7 @@
   "expo": {
     "name": "Trinkow",
     "slug": "trinkow",
-    "version": "0.1.18",
+    "version": "0.1.19",
     "orientation": "default",
     "scheme": "trinkow",
     "userInterfaceStyle": "light",
@@ -16,7 +16,7 @@
       "requireFullScreen": true,
       "appleTeamId": "3RRAH7Q65B",
       "bundleIdentifier": "com.triworkster.trinkow",
-      "buildNumber": "24",
+      "buildNumber": "25",
       "usesAppleSignIn": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
@@ -27,12 +27,14 @@
         "UISupportedInterfaceOrientations~ipad": [
           "UIInterfaceOrientationPortrait",
           "UIInterfaceOrientationPortraitUpsideDown"
-        ]
+        ],
+        "NSPhotoLibraryUsageDescription": "Trinkow'un harcama fişi veya profil görseli seçebilmeniz için fotoğraf arşivinize erişmesine izin verin. / Allow Trinkow to access your photo library to select receipt photos or profile pictures.",
+        "NSPhotoLibraryAddUsageDescription": "Trinkow'un bütçe ve harcama özeti görsellerini fotoğraf arşivinize kaydedebilmesine izin verin. / Allow Trinkow to save budget and expense summary images to your photo library."
       }
     },
     "android": {
       "package": "com.triworkster.trinkow",
-      "versionCode": 24,
+      "versionCode": 25,
       "blockedPermissions": [
         "com.google.android.gms.permission.AD_ID"
       ],
