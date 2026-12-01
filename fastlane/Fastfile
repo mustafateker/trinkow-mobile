@@ -116,9 +116,10 @@ platform :ios do
 
   desc "App Store Connect mağaza metaverilerini (ad, alt başlık, anahtar kelimeler, açıklamalar) günceller"
   lane :metadata do
-    upload_to_app_store(
+    opts = {
       api_key: asc_api_key,
       app_identifier: "com.triworkster.trinkow",
+      metadata_path: "./fastlane/metadata/ios",
       force: true,
       skip_binary_upload: true,
       skip_screenshots: true,
@@ -127,6 +128,8 @@ platform :ios do
       automatic_release: false,
       ignore_language_directory_validation: true,
       run_precheck_before_submit: false
-    )
+    }
+    opts[:app_version] = ENV["IOS_APP_VERSION"] if ENV["IOS_APP_VERSION"] && !ENV["IOS_APP_VERSION"].empty?
+    upload_to_app_store(opts)
   end
 end

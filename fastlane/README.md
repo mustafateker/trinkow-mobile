@@ -68,6 +68,14 @@ Native IPA'yı App Store Connect / TestFlight'a yükler
 
 Native IPA'yı App Store Connect (Production / App Store) kanalına yükler
 
+### ios metadata
+
+```sh
+[bundle exec] fastlane ios metadata
+```
+
+App Store Connect mağaza metaverilerini (ad, alt başlık, anahtar kelimeler, açıklamalar) günceller
+
 ----
 
 This README.md is auto-generated and will be re-generated every time [_fastlane_](https://fastlane.tools) is run.
