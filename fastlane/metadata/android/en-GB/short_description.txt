@@ -1,1 +1,1 @@
-Daily money manager, spending tracker & savings planner. Safe limit, no bank.
+Spending tracker, money manager & automatic saving jar. Safe limit, no bank.

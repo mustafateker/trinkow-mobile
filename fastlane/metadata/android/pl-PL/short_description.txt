@@ -1,1 +1,1 @@
-Dzienny limit wydatków, kontrola finansów i oszczędzanie bez logowania banku.
+Dzienny limit wydatków, kontrola finansów i automatyczna skarbonka bez banku.

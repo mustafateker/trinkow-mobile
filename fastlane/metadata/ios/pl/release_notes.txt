@@ -1,0 +1,3 @@
+• Nowa Automatyczna Skarbonka: Nadwyżka z dziennego limitu następnego ranka sama wpada do słoika z monetami, przybliżając Cię do celu.
+• Dyskretna zakładka po lewej stronie ekranu Dzisiaj otwiera skarbonkę jednym dotknięciem.
+• Swobodny start bez wczesnego paywalla i szybsze działanie aplikacji.

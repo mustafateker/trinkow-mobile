@@ -18,6 +18,8 @@ import { Skeleton } from '@/components/Skeleton';
 import { Txt } from '@/components/Txt';
 import { CategoryQuickAddCard } from '@/components/pano/CategoryQuickAddCard';
 import { HeroCard } from '@/components/pano/HeroCard';
+import { KumbaraCikintisi } from '@/components/kumbara/KumbaraCikintisi';
+import { SabahKavanozAnisi } from '@/components/kumbara/SabahKavanozAnisi';
 import { LimitReviewCard } from '@/components/pano/LimitReviewCard';
 import { RoutineQuickSection } from '@/components/pano/RoutineQuickSection';
 import { ContentPanel, s as kabukStil } from '@/components/RevScreen';
@@ -37,7 +39,9 @@ import { metin } from '@/i18n/cekirdek';
 import { ayarOku, ayarYaz, sikAlinanlar, type SikAlinan } from '@/db/harcama';
 import { gunHarcamasizIsaretle } from '@/db/seri';
 import type { SeriDurumu } from '@/db/seri';
+import { useKumbara } from '@/db/useKumbara';
 import { usePano } from '@/db/usePano';
+import { pozitifKumbaraSonrasiDegerlendirmeDene } from '@/lib/magazaDegerlendirme';
 import { paraYaz } from '@/lib/para';
 import { kategori as kategoriGetir } from '@/lib/kategoriler';
 import { gunAnahtari, gunlukBaslik } from '@/lib/tarih';
@@ -74,6 +78,7 @@ export function GunlukSayfa({
 }) {
   const veri = usePano(gunFarki, aktifMi);
   const bugunMu = gunFarki === 0;
+  const kumbara = useKumbara(aktifMi && bugunMu, veri.limitKurus);
   const bos = veri.harcamalar.length === 0;
 
   const [tumHareketler, setTumHareketler] = useState(false);
@@ -441,11 +446,36 @@ export function GunlukSayfa({
         </ContentPanel>
       </ScrollView>
 
+      {bugunMu && kumbara.hazir && limitKurus !== null ? (
+        <KumbaraCikintisi
+          birikenKurus={kumbara.birikenKurus}
+          hedefKurus={kumbara.hedefKurus}
+          dolulukYuzde={kumbara.dolulukYuzde}
+          bugunKalanKurus={limitKurus - veri.harcananKurus}
+        />
+      ) : null}
+
       {kutlama && seriDurum ? (
         <CelebrationOverlay
           milestone={seriDurum.kutlanacakMilestone!}
           sonrakiDurak={seriDurum.sonrakiDurak}
           onKapat={onKutlamaGosterildi}
+        />
+      ) : null}
+
+      {aktifMi && bugunMu && !kutlama && kumbara.sabahGorunur && kumbara.dunFarkKurus !== null ? (
+        <SabahKavanozAnisi
+          gorunur
+          dunFarkKurus={kumbara.dunFarkKurus}
+          birikenKurus={kumbara.birikenKurus}
+          dolulukYuzde={kumbara.dolulukYuzde}
+          onKapat={() => {
+            const pozitifMi = (kumbara.dunFarkKurus ?? 0) > 0;
+            kumbara.sabahKapat();
+            if (pozitifMi) {
+              void pozitifKumbaraSonrasiDegerlendirmeDene();
+            }
+          }}
         />
       ) : null}
     </View>

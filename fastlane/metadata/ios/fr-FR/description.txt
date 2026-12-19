@@ -1,27 +1,30 @@
-Reprenez le contrôle de votre argent en toute sérénité ! Trinkow est votre assistant de budget quotidien, de suivi des dépenses et d'épargne qui vous montre en 10 secondes combien vous pouvez dépenser aujourd'hui, sans tableur ni connexion bancaire.
+Prenez le contrôle de votre argent avec Trinkow : suivi des dépenses, budget quotidien et tirelire d'épargne automatique qui indique en 10 secondes combien vous pouvez dépenser aujourd'hui sans relier votre banque.
 
-Indiquez vos revenus mensuels, vos charges fixes (loyer, factures, abonnements, mensualités) et votre objectif d'épargne : Trinkow calcule immédiatement votre limite sûre du jour jusqu'à la prochaine paie.
+Contrairement aux apps qui regardent uniquement le passé, Trinkow éclaire votre journée. Indiquez vos revenus, charges fixes (loyer, factures, abonnements, mensualités) et objectif d'épargne : Trinkow calcule votre limite quotidienne sûre jusqu'à la prochaine paie.
 
 FONCTIONNALITÉS PRINCIPALES
 
-• Limite de dépense quotidienne en temps réel
-Fini le stress de fin de mois. Votre budget restant pour aujourd'hui s'ajuste instantanément à chaque dépense enregistrée.
+• Tirelire Automatique à Pièces
+Restez sous votre limite du jour et regardez l'excédent tomber automatiquement dans votre bocal le lendemain matin vers votre objectif. En cas de dépassement, le solde s'ajuste en toute transparence.
 
-• Saisie vocale et widget d'écran d'accueil
-Plus besoin de longs formulaires ! Appuyez sur le micro ou utilisez le widget vocal sur votre écran d'accueil ou verrouillé et dites « 35 euros courses par carte » : montant, moyen de paiement et catégorie sont remplis automatiquement.
+• Limite Quotidienne en Temps Réel
+Chaque dépense met à jour instantanément votre reste à dépenser du jour pour finir le mois sereinement.
 
-• Épargne de routine
-Définissez vos habitudes quotidiennes (café, plats livrés, snacks). Chaque jour où vous les évitez, validez en un geste et regardez cet argent devenir une vraie épargne.
+• Ajout Vocal avec Siri & Widgets
+Dites "Ajouter une dépense dans Trinkow" ou touchez le widget ("15 euros déjeuner carte"). Montant, paiement et catégorie se remplissent en 2 secondes.
 
-• Suivi des abonnements et factures fixes
-Centralisez Netflix, Spotify, iCloud, salle de sport et tous vos prélèvements récurrents pour anticiper chaque échéance.
+• Épargne sur Routines & Série Sans Dépense
+Transformez les cafés ou livraisons évités en économies concrètes en un geste et protégez votre série.
 
-• Analyses par catégorie et mensualités
-Visualisez clairement où part votre argent par catégorie, suivez vos paiements en plusieurs fois et gardez votre série quotidienne active.
+• Analyses Claires, Plafonds & Abonnements
+Suivez vos graphiques hebdomadaires, mensuels et annuels, vos plafonds par catégorie et vos abonnements au même endroit.
 
-• 100 % privé — sans connexion bancaire
-Trinkow ne demande jamais vos identifiants bancaires ni vos numéros de carte.
+• 100 % Privé — Aucune Connexion Bancaire
+Jamais de mot de passe bancaire ni de carte. Voix traitée sur l'appareil, 11 langues, multi-devises et export des données.
 
+Téléchargez Trinkow gratuitement dès maintenant et découvrez votre limite du jour en 10 secondes !
+
+Site : https://trinkow.app
 Conditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Politique de confidentialité : https://trinkow.app/privacy
-Assistance : https://trinkow.app/support
+Confidentialité : https://trinkow.app/privacy
+Support : https://trinkow.app/support

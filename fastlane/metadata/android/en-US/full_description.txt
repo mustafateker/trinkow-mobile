@@ -1,40 +1,28 @@
-Take control of your money with Trinkow — the smart daily budget tracker, expense manager, and personal money planner that shows exactly how much you can safely spend today in 10 seconds.
+Take calm control of your money with Trinkow — the daily budget tracker, expense manager, and automatic savings jar that shows your safe daily limit in 10 seconds!
 
-Most budget apps and spending trackers only look backward and tell you what you already spent. Trinkow looks forward. Enter your monthly income, fixed bills, rent, debt installments, and savings goal — our daily budget calculator automatically turns them into one clear, real-time safe daily spending limit until your next payday.
+Most budget apps and spending trackers only look backward at past receipts. Trinkow looks forward. Enter your monthly income, fixed bills, rent, subscriptions, installments, and savings goal — our daily budget planner turns them into one real-time safe spending limit until payday.
 
-No complicated spreadsheets. No bank logins. No credit card linking. Just calm, private money management that works every day.
+COMPLETE FEATURE SET
 
-WHY TRINKOW IS DIFFERENT FROM OTHER EXPENSE TRACKERS
+• Automatic Coin Jar (Visual Savings)
+Finish the day under budget and watch your leftover money automatically drop into your glass Coin Jar the next morning toward your savings goal. Overspend and Trinkow transparently adjusts your jar so your savings stay honest.
 
 • Real-Time Safe Daily Spending Limit
-Stop guessing if you can afford lunch, groceries, or a weekend plan. Every time you log an expense, your daily budget updates immediately. Spend under your limit and carry extra room forward; overspend and Trinkow gently rebalances the rest of your pay cycle so you never get hit by end-of-month surprises.
+Stop guessing if you can afford lunch or weekend plans. Every expense updates today's remaining budget instantly so month-end surprises disappear.
 
-• Voice Expense Tracker & Home Screen Widget
-Logging expenses should take seconds, not minutes. Tap the microphone or launch the Voice Expense widget right from your home screen and speak naturally — say "$18 lunch by card" or "$45 groceries". Trinkow automatically detects the amount, payment method, and expense category with smart category prediction.
+• Voice Expense Tracker, Home Screen Widget & Quick Settings Tile
+Log spending in 2 seconds without long forms. Tap the microphone, Home Screen widget, or Android Quick Settings Tile and speak naturally ("$18 lunch by card"). Amount, payment method, and category fill automatically.
 
-• Routine Savings & Habit Money Tracker
-Small daily habits like takeaway coffee, delivery food, snacks, or rideshares quietly drain hundreds of dollars every month. Set up your daily routines in Trinkow. Whenever you skip a habit, tap once to record it as Routine Savings and watch skipped expenses grow into real measurable savings toward your goals.
+• Routine Savings & No-Spend Day Streak Protection
+Turn skipped takeaway coffee, delivery, or rideshares into measurable savings with one tap while friendly reminders keep your No-Spend Day streak alive.
 
-• Subscription Tracker & Fixed Bill Organizer
-Keep Netflix, Spotify, gym memberships, utilities, rent, and every recurring bill organized in one clear view. See your total monthly fixed expenses and upcoming payment dates ahead of time so unwanted renewals never catch you off guard.
+• Weekly, Monthly & Yearly Analytics + Category Limits
+Review clear category charts, set custom monthly limits, and keep Netflix, Spotify, rent, utilities, and credit card installments organized in one view.
 
-• Installment & Credit Card Payment Tracker
-Track split payments and monthly credit card installments effortlessly. Know exactly how much of next month's income is already committed before you spend.
+100% PRIVATE MONEY MANAGER — ZERO BANK LOGIN REQUIRED
 
-• Visual Spending Reports & Category Budgets
-Understand where your money goes with clear category breakdowns, weekly spending patterns, and monthly budget summaries. Set custom category limits for groceries, dining, coffee, transport, shopping, and more.
+Trinkow never asks for bank passwords, open-banking logins, or card numbers. Voice input runs on-device, your data is never sold, and you get 11 languages, multi-currency support, custom day rollover (00:00/03:00/06:00), and full data export.
 
-• Daily Streaks for Consistent Money Habits
-Build lasting financial awareness without guilt. Log an expense or mark a no-spend day to keep your daily money tracker streak alive.
+Download Trinkow free today — know your safe daily spending limit in 10 seconds and start filling your Coin Jar!
 
-100% PRIVATE MONEY MANAGER — ZERO BANK CONNECTION REQUIRED
-
-Your financial life belongs to you. Unlike open-banking budget apps, Trinkow never asks for bank passwords, account credentials, or credit card numbers. Voice input is processed via native on-device speech recognition, and your data is never sold. Upgrade to Trinkow Premium anytime for a completely ad-free personal finance experience.
-
-WHO IS TRINKOW FOR?
-• Anyone tired of complex budget spreadsheets and confusing finance dashboards
-• People who want a fast daily expense tracker and spending limit app
-• Savers looking to cut impulse purchases and build an emergency fund or travel budget
-• Privacy-conscious users who want a manual money manager without linking bank accounts
-
-Start your stress-free daily budget today. Download Trinkow for free and know your safe daily spending limit in 10 seconds!
+Website: https://trinkow.app | Support: https://trinkow.app/support

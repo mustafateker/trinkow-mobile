@@ -1,6 +1,6 @@
 import * as Haptics from 'expo-haptics';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, BackHandler, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets, type EdgeInsets } from 'react-native-safe-area-context';
 
@@ -71,6 +71,8 @@ export default function PremiumEkrani() {
   const [deneme, setDeneme] = useState(0);
   const [carkGoster, setCarkGoster] = useState(Platform.OS !== 'ios' && kaynak === 'onboarding');
   const [paketler, setPaketler] = useState<PaywallPaketi[]>([]);
+  const goruntulendiRef = useRef(false);
+  const vazgecildiRef = useRef(false);
 
   useEffect(() => {
     if (Platform.OS !== 'ios' && kaynak === 'onboarding') {
@@ -81,6 +83,8 @@ export default function PremiumEkrani() {
   }, [kaynak]);
 
   useEffect(() => {
+    if (goruntulendiRef.current) return;
+    goruntulendiRef.current = true;
     if (kaynak === 'kayit') standartPaywallGosterildi();
     posthog?.capture('paywall_viewed', {
       paywall_type: tur,
@@ -89,6 +93,8 @@ export default function PremiumEkrani() {
   }, [kaynak, tur]);
 
   const vazgec = useCallback((eylemTuru: 'atla' | 'kapat') => {
+    if (vazgecildiRef.current) return;
+    vazgecildiRef.current = true;
     posthog?.capture('paywall_dismissed', {
       paywall_type: tur,
       paywall_source: kaynak,

@@ -1,1 +1,1 @@
-giornaliero,finanze,conto,abbonamenti,bollette,stipendio,entrate,portafoglio,rate,limite,piano,app
+giornaliero,salvadanaio,finanze,conto,abbonamenti,bollette,stipendio,entrate,portafoglio,rate,limite

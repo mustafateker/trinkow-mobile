@@ -1,0 +1,3 @@
+• Novo Mealheiro Automático de Moedas: O valor que sobra do seu limite diário entra automaticamente no frasco na manhã seguinte rumo ao seu objetivo.
+• Separador discreto à esquerda em Hoje para ver o mealheiro num toque.
+• Experiência inicial sem paywall imediato e melhorias de fluidez.

@@ -37,3 +37,11 @@ export const posthog = projectToken && host
     },
   })
   : undefined;
+
+const appVersion = Constants.expoConfig?.version;
+if (posthog && typeof appVersion === 'string' && appVersion.trim()) {
+  void posthog.register({
+    app_version: appVersion,
+    $app_version: appVersion,
+  });
+}

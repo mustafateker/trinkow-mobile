@@ -1,0 +1,1 @@
+expense,money,manager,bills,wallet,income,payday,limit,subscriptions,cash,finance,coin,piggy,bank,no

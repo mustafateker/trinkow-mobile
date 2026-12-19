@@ -1,0 +1,3 @@
+• Nová Automatická Pokladnička: Co dnes neutratíš z denního limitu, přibude příští ráno samo do tvé sklenice na mince směrem k cíli.
+• Čistá boční záložka vlevo na obrazovce Dnes otevře pokladničku jedním klepnutím.
+• Volný start bez úvodního paywallu a plynulejší chod aplikace.

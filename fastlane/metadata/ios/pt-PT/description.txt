@@ -1,0 +1,30 @@
+Controle as suas finanças com o Trinkow: gestão de despesas, orçamento diário e mealheiro automático de poupança que mostra em 10 segundos quanto pode gastar hoje com tranquilidade, sem ligar a conta bancária.
+
+Introduza o rendimento mensal, despesas fixas (renda, faturas, subscrições, prestações) e objetivo de poupança: o Trinkow calcula automaticamente o seu limite diário seguro até ao próximo salário.
+
+FUNCIONALIDADES PRINCIPAIS
+
+• Mealheiro Automático de Moedas
+Ficou abaixo do limite hoje? Na manhã seguinte a sobra cai automaticamente no seu mealheiro rumo à sua meta. Se exceder, o saldo ajusta-se com transparência.
+
+• Limite Diário em Tempo Real
+Cada despesa atualiza de imediato o orçamento disponível do dia para evitar surpresas no fim do mês.
+
+• Registo por Voz com Siri e Widgets
+Diga "Adicionar despesa no Trinkow" ou use o widget ("12 euros almoço cartão"). Montante, pagamento e categoria ficam prontos em 2 segundos.
+
+• Poupança em Rotinas e Série Sem Gastos
+Transforme cafés ou entregas evitadas em poupança visível num toque e mantenha a sua série.
+
+• Análises, Limites por Categoria e Subscrições
+Consulte gráficos semanais, mensais e anuais e organize subscrições e prestações num só ecrã.
+
+• 100 % Privado — Sem Acesso Bancário
+Nunca pede palavras-passe bancárias nem cartões. Reconhecimento de voz no dispositivo, 11 idiomas, várias moedas e exportação de dados.
+
+Descarregue o Trinkow grátis hoje e conheça o seu limite diário em 10 segundos!
+
+Site: https://trinkow.app
+Termos de Utilização (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacidade: https://trinkow.app/privacy
+Suporte: https://trinkow.app/support

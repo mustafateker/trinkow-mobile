@@ -1,27 +1,30 @@
-Kontroluj swoje finanse bez stresu! Trinkow to aplikacja do budżetu dziennego, kontroli wydatków i oszczędzania, która w 10 sekund pokazuje, ile możesz dziś bezpiecznie wydać — bez arkuszy kalkulacyjnych i podpinania banku.
+Zapanuj nad finansami z Trinkow — aplikacją do budżetu domowego, kontroli wydatków i automatycznego oszczędzania, która w 10 sekund pokazuje, ile możesz dziś bezpiecznie wydać bez łączenia banku.
 
-Wpisz miesięczny dochód, stałe rachunki (czynsz, opłaty, subskrypcje, raty) i cel oszczędnościowy, a Trinkow automatycznie wyliczy Twój bezpieczny dzienny limit aż do kolejnej wypłaty.
+Wpisz miesięczny dochód, stałe rachunki (czynsz, subskrypcje, raty) i cel oszczędnościowy, a Trinkow codziennie obliczy bezpieczny dzienny limit aż do kolejnej wypłaty.
 
 NAJWAŻNIEJSZE FUNKCJE
 
-• Dzienny limit wydatków w czasie rzeczywistym
-Z każdym zapisanym wydatkiem pozostała kwota na dziś odświeża się natychmiast.
+• Automatyczna Skarbonka (Słoik z Monetami)
+Wydasz dziś mniej niż limit? Następnego ranka reszta automatycznie wpada do Twojej skarbonki i przybliża Cię do celu. Przy przekroczeniu limitu saldo koryguje się przejrzyście.
 
-• Dodawanie głosem i widżet na ekranie
-Dotknij mikrofonu w aplikacji lub użyj widżetu głosowego na ekranie głównym lub blokady i powiedz „45 zł zakupy kartą” — kwota, płatność i kategoria uzupełnią się automatycznie.
+• Dzienny Limit Wydatków na Żywo
+Każdy wpis od razu aktualizuje kwotę na dziś, dzięki czemu koniec miesiąca przestaje stresować.
 
-• Oszczędzanie na rutynach
-Zdefiniuj nawyki takie jak kawa na wynos czy jedzenie z dostawą. Gdy z nich zrezygnujesz, kliknij raz i obserwuj, jak rośnie Twoja realna oszczędność.
+• Dodawanie Głosem przez Siri i Widżety
+Powiedz Siri lub stuknij widżet i dodaj wydatek w 2 sekundy ("45 zł zakupy kartą"). Kwota, płatność i kategoria uzupełniają się automatycznie.
 
-• Subskrypcje, rachunki i raty
-Zbierz wszystkie stałe opłaty i raty w jednym widoku, aby uniknąć niespodziewanych obciążeń.
+• Oszczędzanie na Nawykach i Seria Dni bez Wydatków
+Zamieniaj pominiętą kawę czy dostawę w realne oszczędności jednym kliknięciem i chroń swoją serię.
 
-• Przejrzyste analizy i codzienna seria
-Sprawdzaj podział wydatków na kategorie, ustawiaj limity i buduj nawyk dzięki codziennej serii.
+• Wykresy, Limity Kategorii i Subskrypcje
+Przeglądaj podsumowania tygodniowe, miesięczne i roczne oraz pilnuj rachunków i rat w jednym miejscu.
 
-• 100% prywatności — bez haseł do banku
-Trinkow nigdy nie wymaga logowania do banku ani numeru karty.
+• 100% Prywatności — Bez Logowania do Banku
+Nigdy nie podajesz haseł bankowych ani numeru karty. Rozpoznawanie mowy na urządzeniu, 11 języków, wiele walut i eksport danych.
 
-Warunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Polityka prywatności: https://trinkow.app/privacy
-Pomoc: https://trinkow.app/support
+Pobierz Trinkow za darmo i poznaj swój bezpieczny limit na dziś w 10 sekund!
+
+Strona: https://trinkow.app
+Warunki (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Prywatność: https://trinkow.app/privacy
+Wsparcie: https://trinkow.app/support

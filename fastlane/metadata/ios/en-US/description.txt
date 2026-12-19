@@ -1,30 +1,30 @@
-Take control of your money with Trinkow — the daily budget tracker, expense manager, and personal money planner that shows in 10 seconds how much you can safely spend today, without messy spreadsheets or linking your bank account.
+Take calm control of your money with Trinkow — the daily budget planner, expense tracker, and automatic savings jar that shows in 10 seconds how much you can safely spend today, with zero bank logins.
 
-Enter your monthly income, fixed bills (rent, utilities, subscriptions, loan installments), and savings target. Trinkow automatically calculates your clear safe daily spending limit until your next payday.
+Most finance apps only look backward at past receipts. Trinkow looks forward. Enter your monthly income, fixed bills (rent, utilities, subscriptions, installments), and savings goal — Trinkow calculates your real-time safe daily spending limit until payday.
 
 KEY FEATURES
 
+• Automatic Coin Jar (Visual Savings)
+Spend under your daily limit and watch your leftover money automatically drop into your glass Coin Jar the next morning toward your target. Overspend a bit and Trinkow transparently adjusts your jar so your real savings stay honest.
+
 • Real-Time Safe Daily Spending Limit
-End end-of-month budget stress. Watch your remaining daily allowance update instantly with every expense you add, so you always know what fits your plan.
+Stop guessing whether you can afford lunch or weekend plans. Every expense updates today's remaining budget instantly so month-end surprises disappear.
 
-• Voice Expense Logging & Home/Lock Screen Widget
-Skip slow forms. Tap the microphone in Trinkow or use the Voice Expense widget right from your Home or Lock Screen and say "$35 groceries by card" or "$12 lunch". Trinkow detects the amount, payment method, and predicts the category automatically.
+• Hands-Free Siri & Voice Expense Logging + Widgets
+Say "Add expense in Trinkow" with Siri or tap the Home / Lock Screen widget and speak naturally ("$18 lunch by card"). Amount, payment method, and category fill automatically in 2 seconds.
 
-• Routine Savings & Habit Money Tracker
-Track everyday habits like takeaway coffee, delivery food, or snacks. On days you skip a routine, tap once to turn that unspent money into real measurable savings toward your goals.
+• Routine Savings & No-Spend Day Streaks
+Track takeaway coffee, delivery, or rideshare habits. Skip one and tap once to see unspent money grow into measurable savings while keeping your No-Spend Day streak alive.
 
-• Subscription & Fixed Bill Organizer
-Keep Netflix, Spotify, iCloud, gym memberships, rent, and recurring bills in one clean overview. See your total monthly commitments and renewal dates ahead of time.
+• Analytics, Category Limits & Subscription Tracker
+See weekly, monthly, and yearly breakdowns, set optional category budgets, and track Netflix, Spotify, rent, and credit card installments in one clean view.
 
-• Smart Spending Breakdown & Category Limits
-Understand where your money goes with clear category breakdowns and monthly summaries. Set optional category limits for groceries, dining, coffee, transport, and shopping.
+• 100% Private — Zero Bank Connection Required
+No bank passwords, open-banking logins, or card numbers ever. On-device speech recognition, 11 languages, multi-currency support, custom day rollover (00:00/03:00/06:00), and full data export.
 
-• Installments & Daily Awareness Streaks
-Plan future credit card installments and build lasting financial habits with stress-free daily tracking streaks.
+Download Trinkow free today — know your safe daily limit in 10 seconds and watch your Coin Jar fill up!
 
-• 100% Private — No Bank Connection Required
-Trinkow never asks for bank passwords, account credentials, or credit card numbers. Voice input uses native on-device speech recognition, and your financial records are never sold. Go ad-free anytime with Trinkow Premium.
-
+Website: https://trinkow.app
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://trinkow.app/privacy
 Support: https://trinkow.app/support

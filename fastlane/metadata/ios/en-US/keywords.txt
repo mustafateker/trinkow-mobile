@@ -1,1 +1,1 @@
-spending,savings,finance,planner,bills,wallet,income,payday,limit,subscription,habit,voice,cash,goal
+spending,finance,planner,bills,wallet,income,payday,limit,subscription,habit,voice,cash,goal,coin

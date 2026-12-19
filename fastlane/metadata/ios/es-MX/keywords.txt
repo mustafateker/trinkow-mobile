@@ -1,1 +1,1 @@
-diario,gestor,finanzas,quincena,billetera,suscripciones,facturas,ingresos,meses,limite,meta,tracker
+ahorro,diario,gestor,finanzas,quincena,billetera,suscripciones,facturas,ingresos,meses,limite,meta

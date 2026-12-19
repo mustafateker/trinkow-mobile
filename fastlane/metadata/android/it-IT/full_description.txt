@@ -1,34 +1,28 @@
-Prendi il controllo dei tuoi soldi con Trinkow — l'app di gestione spese, budget giornaliero e finanza personale che ti dice in 10 secondi quanto puoi spendere oggi in tutta sicurezza.
+Con Trinkow la gestione spese, il budget giornaliero e il salvadanaio automatico di risparmio sono semplicissimi: scopri in 10 secondi quanto puoi spendere oggi senza banca!
 
-La maggior parte delle app di bilancio guarda solo al passato. Trinkow guarda avanti. Inserisci le tue entrate mensili, le spese fisse (affitto, bollette, abbonamenti, rate) e il tuo obiettivo di risparmio: Trinkow calcola subito il tuo limite di spesa giornaliero fino al prossimo stipendio.
+Inserisci entrate, spese fisse (affitto, bollette, abbonamenti, rate) e obiettivo di risparmio: Trinkow calcola il tuo limite giornaliero sicuro fino al prossimo stipendio.
 
-Niente fogli di calcolo complicati. Nessun collegamento bancario. Gestione del denaro semplice, veloce e 100% privata.
+TUTTE LE FUNZIONI IN UN'UNICA APP
 
-FUNZIONALITÀ PRINCIPALI
+• Salvadanaio Automatico a Monete
+Resti sotto il limite oggi? La mattina seguente il residuo cade automaticamente nel tuo barattolo verso l'obiettivo. Se sfori, il saldo si bilancia con trasparenza.
 
-• Limite di Spesa Giornaliero in Tempo Reale
-Basta ansia a fine mese. Ogni volta che registri una spesa, il budget rimasto per oggi si aggiorna all'istante così sai sempre esattamente quanto puoi spendere senza sforare il budget mensile.
+• Limite Giornaliero in Tempo Reale
+Ogni spesa aggiorna subito il budget residuo di oggi per evitare sorprese a fine mese.
 
-• Registro Spese Vocale e Widget Schermata Home
-Inserisci le uscite in due secondi senza lunghi moduli. Tocca il microfono nell'app o usa il widget vocale dalla schermata Home e pronuncia frasi naturali come "12 euro pranzo con carta" o "38 euro supermercato". Trinkow riconosce importo, metodo di pagamento e categoria suggerita automaticamente.
+• Spese Vocali, Widget e Riquadro Rapido
+Aggiungi spese a voce in 2 secondi ("12 euro pranzo carta") dall'app, dal widget o dai riquadri rapidi Android.
 
-• Risparmio sulle Routine Quotidiane
-Piccole abitudini come caffè fuori, cibo d'asporto o acquisti d'impulso possono costare centinaia di euro al mese. Imposta le tue routine in Trinkow: ogni giorno in cui decidi di saltarle, registralo con un tocco e guarda quel denaro trasformarsi in risparmio reale.
+• Risparmio Routine e Serie Senza Spese
+Trasforma caffè o consegne evitate in risparmi reali con un tocco e mantieni viva la serie.
 
-• Gestione Abbonamenti e Bollette Fisse
-Tieni sotto controllo Netflix, Spotify, palestra, affitto, utenze e pagamenti ricorrenti in un unico elenco chiaro. Conosci in anticipo il totale fisso mensile e le scadenze dei rinnovi.
+• Grafici, Limiti di Categoria e Abbonamenti
+Report settimanali, mensili e annuali, budget per categoria e gestione abbonamenti e rate.
 
-• Monitoraggio Rate e Pagamenti a Rate
-Tieni traccia di acquisti rateizzati e rate mensili per sapere sempre quanta parte del prossimo stipendio è già impegnata.
+100 % PRIVATA — ZERO ACCESSO BANCARIO
 
-• Report Chiari e Limiti per Categoria
-Scopri dove vanno i tuoi soldi con riepiloghi per categoria (spesa, ristoranti, trasporti, shopping) e imposta limiti mensili su misura.
+Nessuna password bancaria o carta di credito. Voce sul dispositivo, 11 lingue, multivaluta ed esportazione dati.
 
-• Serie Giornaliera per Buone Abitudini
-Costruisci consapevolezza finanziaria senza stress. Registra le spese del giorno o segna un giorno senza spese per mantenere attiva la tua serie.
+Scarica Trinkow gratis ora e scopri il tuo limite giornaliero sicuro in 10 secondi!
 
-100% PRIVATO — GESTIONE BUDGET SENZA COLLEGARE LA BANCA
-
-Trinkow non chiede mai credenziali bancarie, PIN o numeri di carta. Esperienza pulita senza pubblicità invasive e pieno controllo sui tuoi dati personali.
-
-Scarica Trinkow gratis oggi e scopri in 10 secondi quanto puoi spendere oggi senza pensieri!
+Sito: https://trinkow.app | Supporto: https://trinkow.app/support

@@ -2,7 +2,7 @@
   "expo": {
     "name": "Trinkow",
     "slug": "trinkow",
-    "version": "0.1.19",
+    "version": "0.1.20",
     "orientation": "default",
     "scheme": "trinkow",
     "userInterfaceStyle": "light",
@@ -16,7 +16,7 @@
       "requireFullScreen": true,
       "appleTeamId": "3RRAH7Q65B",
       "bundleIdentifier": "com.triworkster.trinkow",
-      "buildNumber": "25",
+      "buildNumber": "26",
       "usesAppleSignIn": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
@@ -34,7 +34,7 @@
     },
     "android": {
       "package": "com.triworkster.trinkow",
-      "versionCode": 25,
+      "versionCode": 26,
       "backgroundColor": "#171C42",
       "adaptiveIcon": {
         "backgroundColor": "#E7F2F4",

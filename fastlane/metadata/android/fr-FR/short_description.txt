@@ -1,1 +1,1 @@
-Suivi des dépenses, budget quotidien et épargne. Limite du jour sans banque.
+Suivi des dépenses, budget quotidien et tirelire automatique. Sans banque.

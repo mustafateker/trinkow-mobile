@@ -1,34 +1,28 @@
-Assuma o controlo das suas finanças pessoais com o Trinkow — a aplicação de orçamento diário, controlo de despesas e gestão de dinheiro que lhe mostra em 10 segundos quanto pode gastar hoje com segurança.
+Com o Trinkow, o seu orçamento diário, controlo de despesas e mealheiro automático de poupança ficam claros em 10 segundos — sem ligar a conta bancária!
 
-Enquanto outras aplicações de finanças apenas mostram o que já gastou, o Trinkow ajuda-o a decidir hoje. Introduza o seu rendimento mensal, despesas fixas (renda, contas da casa, subscrições, prestações) e objetivo de poupança — o Trinkow calcula automaticamente o seu limite diário seguro de gastos até ao próximo ordenado.
+Introduza o salário, despesas fixas (renda, faturas, subscrições, prestações) e objetivo de poupança: o Trinkow calcula automaticamente o seu limite diário seguro.
 
-Sem folhas de cálculo complicadas. Sem ligar contas bancárias. Gestão financeira pessoal simples, calma e 100% privada.
+TODAS AS FUNCIONALIDADES NUMA APP
 
-FUNCIONALIDADES PRINCIPAIS
+• Mealheiro Automático de Moedas
+Gastou menos do que o limite hoje? Na manhã seguinte a sobra cai automaticamente no seu mealheiro rumo à sua meta. Se ultrapassar, o equilíbrio é transparente.
 
-• Limite Diário Seguro em Tempo Real
-Diga adeus ao stress do fim do mês. Sempre que regista uma despesa, o orçamento disponível para o dia atualiza-se de imediato para manter as suas contas equilibradas.
+• Limite Diário em Tempo Real
+Cada despesa atualiza de imediato quanto pode gastar hoje sem apertos no fim do mês.
 
-• Registo de Despesas por Voz e Widget Rápido
-Registe gastos em segundos sem formulários longos. Toque no microfone na app ou utilize o widget de despesa por voz no ecrã inicial e diga «28 euros supermercado com cartão» ou «10 euros almoço». O Trinkow deteta automaticamente o valor, o método de pagamento e a categoria prevista.
+• Registo por Voz, Widget e Atalho Rápido
+Registe despesas por voz em 2 segundos ("12 euros almoço cartão") na app, widget ou painel rápido Android.
 
-• Poupança de Rotinas Diárias
-Pequenos hábitos como café fora, entregas de comida ou compras por impulso acumulam facilmente centenas de euros por mês. Defina as suas rotinas no Trinkow e, nos dias em que optar por não gastar, registe com um toque para ver esse valor somar-se à sua poupança real.
+• Poupança em Rotinas e Série Sem Gastos
+Transforme cafés ou entregas evitadas em poupança real num toque e mantenha a série.
 
-• Gestor de Subscrições e Contas Fixas
-Organize Netflix, Spotify, ginásio, telecomunicações, renda e despesas recorrentes num só ecrã. Conheça o total mensal fixo e as datas de renovação com antecedência.
+• Gráficos, Limites e Subscrições
+Consulte análises semanais, mensais e anuais e acompanhe subscrições e prestações.
 
-• Controlo de Prestações e Pagamentos Faseados
-Acompanhe compras a prestações e encargos mensais de cartão para saber antecipadamente que parte do seu rendimento já está comprometida.
+100 % PRIVADO — SEM ACESSO BANCÁRIO
 
-• Relatórios por Categoria e Limites Mensais
-Veja exatamente para onde vai o seu dinheiro por categoria — supermercado, restauração, transportes e compras — com limites personalizáveis e resumos claros.
+Sem palavras-passe bancárias nem cartões. Voz no dispositivo, 11 idiomas, várias moedas e exportação de dados.
 
-• Sequência Diária de Hábitos Financeiros
-Crie consistência sem pressões nem avisos stressantes. Registe os seus gastos ou marque um dia sem despesas para manter a sua sequência ativa.
+Descarregue o Trinkow grátis hoje e saiba o seu limite diário em 10 segundos!
 
-100% PRIVADO — SEM ACESSO AO BANCO
-
-O Trinkow nunca pede credenciais bancárias nem números de cartão. Experiência limpa, sem anúncios intrusivos e com total controlo sobre os seus dados.
-
-Descarregue o Trinkow gratuitamente hoje e saiba em 10 segundos quanto pode gastar hoje com tranquilidade!
+Site: https://trinkow.app | Suporte: https://trinkow.app/support

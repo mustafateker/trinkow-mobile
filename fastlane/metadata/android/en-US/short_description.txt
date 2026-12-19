@@ -1,1 +1,1 @@
-Money manager, expense tracker & spending planner. Safe daily limit, no bank.
+Daily budget tracker, expense manager & automatic savings jar. No bank login.

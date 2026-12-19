@@ -1,1 +1,1 @@
-sledovani,finance,ucet,predplatne,faktury,prijmy,penezenka,splatky,plan,cil,uspory,prehled
+sledovani,pokladnicka,finance,ucet,predplatne,faktury,prijmy,penezenka,splatky,plan,cil,uspory,hlas

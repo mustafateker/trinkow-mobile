@@ -1193,3 +1193,19 @@ export function tasarrufRutinGunDetay(adet: number, birimTutar: string): string 
 export function tasarrufRutinFazlaGun(adet: number): string {
   return metin('cumle.tasarrufRutinFazlaGun', { adet });
 }
+
+export function kumbaraGeceDusecek(tutar: string): string {
+  return metin('cumle.kumbaraGeceDusecek', { tutar });
+}
+
+export function kumbaraBugunAsim(tutar: string): string {
+  return metin('cumle.kumbaraBugunAsim', { tutar });
+}
+
+export function kumbaraHedefOzet(hedef: string, yuzde: number): string {
+  return metin('cumle.kumbaraHedefOzet', { hedef, yuzde });
+}
+
+export function kumbaraSabahToplam(tutar: string, yuzde: number): string {
+  return metin('cumle.kumbaraSabahToplam', { tutar, yuzde });
+}

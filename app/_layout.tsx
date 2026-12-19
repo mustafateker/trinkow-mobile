@@ -45,7 +45,7 @@ import { color } from '@/theme/tokens';
 import { sunucuYerellestirmesiniUygula, yerellestirmeyiBaslat } from '@/lib/yerellestirmeDeposu';
 import { useYerellestirme } from '@/lib/useYerellestirme';
 import { oturumOnbelleginiTemizle, queryClient } from '@/lib/queryClient';
-import { standartPaywallGosterilsinMi, uyelikBaslatBekle, uyelikKapat } from '@/lib/uyelik';
+import { uyelikBaslatBekle, uyelikKapat } from '@/lib/uyelik';
 import { initializeVoiceExpenseWidget } from '@/widgets/VoiceExpenseWidget';
 import { PostHogScreenTracker } from '@/components/PostHogScreenTracker';
 
@@ -57,10 +57,10 @@ if (Platform.OS === 'android') {
 }
 
 /**
- * Kurulumu bitmemiş kullanıcı önce standart fiyatlı paywall'ı (kullanıcı
- * başına bir kez), sonra onboarding'i görür; bitmişse doğrudan sekmeler.
+ * Kurulumu bitmemiş kullanıcı doğrudan onboarding'e gider (değeri görmeden
+ * paywall gösterilmez); kurulumu bitmişse doğrudan sekmeler açılır.
  */
-type IlkEkran = '(tabs)' | 'onboarding' | 'premium';
+type IlkEkran = '(tabs)' | 'onboarding';
 
 function IlkYonlendirme({ ilkEkran }: { ilkEkran: IlkEkran }) {
   const gezinme = useRootNavigationState();
@@ -69,7 +69,6 @@ function IlkYonlendirme({ ilkEkran }: { ilkEkran: IlkEkran }) {
     if (!gezinme?.key || tamam) return;
     setTamam(true);
     if (ilkEkran === 'onboarding') router.replace('/onboarding');
-    else if (ilkEkran === 'premium') router.replace({ pathname: '/premium', params: { tur: 'standart', kaynak: 'kayit' } });
   }, [gezinme?.key, ilkEkran, tamam]);
   return null;
 }
@@ -111,9 +110,8 @@ function OturumGezgini() {
           await oturumErisimTokeniGuncelle(siriDurum.accessToken, kayit.yenilemeTokeni, siriDurum.refreshToken);
           kayit = (await oturumOku()) ?? kayit;
         }
-        // Premium durumu arka planda yüklenir; yalnız kurulumu bitmemiş
-        // kullanıcıda (paywall kararı için) en fazla 3 sn beklenir.
-        const uyelik = uyelikBaslatBekle(kayit.kullaniciId, 3000);
+        // Premium durumu arka planda yüklenir; açılışı ve onboarding'i bloklamaz.
+        void uyelikBaslatBekle(kayit.kullaniciId, 3000);
         const [saat, tamam, yerellestirme, odeme] = await Promise.all([
           gunSiniriOku(),
           onboardingTamamlandiMi(),
@@ -130,11 +128,10 @@ function OturumGezgini() {
           gunSiniri: saat,
         });
         await kurulumGunuBaslat();
-        if (!tamam) await uyelik;
         if (iptal) return;
         await acilisSuresiniTamamla();
         if (iptal) return;
-        setIlkEkran(tamam ? '(tabs)' : standartPaywallGosterilsinMi(kayit.kullaniciId) ? 'premium' : 'onboarding');
+        setIlkEkran(tamam ? '(tabs)' : 'onboarding');
         setDurum('acik');
         void katalogTazele().catch(() => {});
         void bildirimleriSenkronizeEt();

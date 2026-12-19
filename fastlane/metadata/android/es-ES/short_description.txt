@@ -1,1 +1,1 @@
-Presupuesto diario, gestor de dinero y ahorro. Tu límite diario sin bancos.
+Presupuesto diario, gestor de dinero y hucha automática. Sin conectar banco.

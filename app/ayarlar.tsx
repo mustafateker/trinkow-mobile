@@ -200,10 +200,18 @@ export default function AyarlarEkrani() {
     await paraBirimiKaydet(deger);
   }
 
+  const izinIstemeMesgul = useRef(false);
+
   async function bildirimIzniniGarantile(): Promise<boolean> {
-    const izin = await bildirimIzniIste();
-    setBildirimIzni(izin);
-    return izin;
+    if (izinIstemeMesgul.current) return bildirimIzni;
+    izinIstemeMesgul.current = true;
+    try {
+      const izin = await bildirimIzniIste();
+      setBildirimIzni(izin);
+      return izin;
+    } finally {
+      izinIstemeMesgul.current = false;
+    }
   }
 
   async function gunlukBildirimDegistir() {

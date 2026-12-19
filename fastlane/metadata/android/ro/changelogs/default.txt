@@ -1,7 +1,4 @@
-Trinkow face gestionarea bugetului și a cheltuielilor mult mai rapidă și sigură!
-
-Noutăți:
-• Îmbunătățiri ale calculului limitei zilnice de cheltuieli și ale soldului general.
-• Viteză și precizie sporite pentru înregistrarea vocală a cheltuielilor.
-• Sistem actualizat pentru abonamente și alerte de plăți recurente.
-• Remedieri de erori și optimizări ale interfeței de utilizator.
+Noua Pușculiță Automată cu monede a sosit!
+• Ce rămâne din bugetul zilnic intră automat dimineața în borcanul tău de economii.
+• Deschide pușculița dintr-o atingere de pe marginea stângă a ecranului Azi.
+• Start liber fără paywall inițial și îmbunătățiri de performanță.

@@ -1,1 +1,1 @@
-dinheiro,financas,poupanca,despesas,assinaturas,contas,salario,parcelas,carteira,limite,meta,app
+economia,dinheiro,financas,poupanca,despesas,assinaturas,contas,salario,parcelas,carteira,limite,voz

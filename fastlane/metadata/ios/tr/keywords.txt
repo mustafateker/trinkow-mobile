@@ -1,1 +1,1 @@
-gelir,gider,para,birikim,finans,hesap,abonelik,maaş,fatura,taksit,cüzdan,limit,kumbara,rutin,sesli
+tasarruf,para,finans,hesap,abonelik,maaş,fatura,taksit,cüzdan,limit,planlama,rutin,sesli,kontrol,ay

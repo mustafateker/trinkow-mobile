@@ -23,7 +23,6 @@ import { useReduceMotion } from '@/lib/hareket';
 import type { KategoriKodu } from '@/lib/kategoriler';
 import { paraSimgesi, paraYaz, sayiyaCevir, tutarGirisindenKurus } from '@/lib/para';
 import { budgetPut, emptyBudget, routinePut, routinesGet, yeniId, type Routine } from '@/lib/revApi';
-import { indirimPaywallGosterilsinMi } from '@/lib/uyelik';
 import { useYerellestirme } from '@/lib/useYerellestirme';
 import { yerellestirmeAyarla, type ParaBirimi } from '@/lib/yerellestirme';
 import { yerellestirmeyiSakla } from '@/lib/yerellestirmeDeposu';
@@ -231,9 +230,8 @@ export default function Onboarding() {
       });
       posthog?.capture('onboarding_completed', { onboarding_goal: niyet });
       veriDegisti();
-      // Kurulum bitince ücretsiz kullanıcıya %50 indirimli Premium teklifi.
-      if (indirimPaywallGosterilsinMi()) router.replace({ pathname: '/premium', params: { tur: 'indirim', kaynak: 'onboarding' } });
-      else router.replace('/');
+      // Kurulum bitince paywall göstermeden doğrudan ana ekrana geç; önce değeri görsün.
+      router.replace('/');
     } catch {
       setBitirHata(true);
     } finally {

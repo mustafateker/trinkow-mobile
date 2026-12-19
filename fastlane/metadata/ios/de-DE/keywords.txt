@@ -1,1 +1,1 @@
-tracker,manager,finanzen,tagesbudget,limit,fixkosten,abo,rechnungen,einnahmen,sparplan,konto,kasse
+budget,geld,finanzen,spardose,limit,fixkosten,abo,rechnungen,einnahmen,sparplan,konto,kasse,planer

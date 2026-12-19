@@ -1,1 +1,1 @@
-Orçamento diário, controle financeiro e economia. Limite diário sem banco.
+Orçamento diário, controle financeiro e cofrinho automático. Sem banco.

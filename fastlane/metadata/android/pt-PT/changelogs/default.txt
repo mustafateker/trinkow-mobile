@@ -1,7 +1,4 @@
-O Trinkow torna a gestão do seu orçamento e despesas ainda mais rápida e fiável!
-
-Novidades:
-• Otimização do cálculo do limite de despesas diário e balanço do orçamento.
-• Maior rapidez e precisão no registo de despesas por voz.
-• Gestor de subscrições e alertas de cobranças recorrentes atualizados.
-• Correções de erros e melhorias gerais na interface de utilizador.
+Novo Mealheiro Automático de Moedas!
+• O valor poupado do limite diário entra automaticamente no frasco na manhã seguinte.
+• Abra o mealheiro num toque pelo separador discreto à esquerda em Hoje.
+• Arranque livre sem paywall imediato e melhorias de desempenho.

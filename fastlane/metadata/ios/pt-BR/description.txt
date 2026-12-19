@@ -1,27 +1,30 @@
-Tenha controle total do seu dinheiro sem complicação! O Trinkow é o app de controle de gastos, orçamento diário e economia que mostra em 10 segundos quanto você pode gastar hoje com segurança, sem planilhas nem senha de banco.
+Organize sua vida financeira com o Trinkow: controle de gastos, orçamento diário e cofrinho automático de economia que mostra em 10 segundos quanto você pode gastar hoje com segurança, sem conectar banco.
 
-Informe sua renda mensal, contas fixas (aluguel, luz, assinaturas, parcelas) e meta de economia; o Trinkow calcula automaticamente o seu limite diário seguro até o próximo pagamento.
+Informe sua renda mensal, contas fixas (aluguel, luz, assinaturas, parcelas) e meta de economia: o Trinkow calcula automaticamente seu limite diário seguro até o próximo pagamento.
 
 PRINCIPAIS RECURSOS
 
-• Limite diário seguro em tempo real
-Acabe com o aperto no fim do mês. A cada gasto adicionado, seu saldo disponível do dia é atualizado na hora.
+• Cofrinho Automático de Moedas
+Gastou menos que o limite hoje? Na manhã seguinte a sobra cai automaticamente no seu pote de vidro rumo à sua meta. Se passar do limite, o ajuste é transparente.
 
-• Registro por voz e widget na tela inicial
-Toque no microfone no app ou use o widget de gasto por voz na tela inicial ou bloqueada e fale "45 reais mercado no cartão": valor, forma de pagamento e categoria são preenchidos automaticamente.
+• Limite Diário Seguro em Tempo Real
+Cada gasto atualiza na hora quanto ainda resta hoje, evitando apertos no fim do mês.
 
-• Economia de rotinas
-Defina hábitos como café fora ou delivery. Nos dias em que pular esse gasto, marque com um toque e veja esse valor virar reserva real.
+• Registro por Voz com Siri e Widgets
+Diga "Adicionar gasto no Trinkow" ou toque no widget ("35 reais almoço no cartão"). Valor, pagamento e categoria preenchem em 2 segundos.
 
-• Assinaturas, contas fixas e parcelas
-Organize Netflix, Spotify, iCloud, contas recorrentes e compras parceladas em uma só tela para evitar surpresas.
+• Economia em Rotinas e Sequência Sem Gastos
+Transforme cafés ou delivery evitados em economia real com um toque e proteja sua sequência.
 
-• Relatórios por categoria e sequência diária
-Entenda para onde vai seu dinheiro, defina limites por categoria e crie disciplina financeira com sua sequência diária.
+• Gráficos, Limites por Categoria e Parcelas
+Acompanhe análises semanais, mensais e anuais, assinaturas e compras parceladas em um só lugar.
 
-• 100% privado — sem conectar banco
-O Trinkow nunca pede senhas bancárias nem números de cartão.
+• 100 % Privado — Sem Senha Bancária
+Nunca pedimos acesso ao banco ou número do cartão. Voz processada no aparelho, 11 idiomas, várias moedas e exportação de dados.
 
+Baixe o Trinkow grátis agora e descubra seu limite diário seguro em 10 segundos!
+
+Site: https://trinkow.app
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Política de Privacidade: https://trinkow.app/privacy
+Privacidade: https://trinkow.app/privacy
 Suporte: https://trinkow.app/support

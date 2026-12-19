@@ -1,188 +1,396 @@
 Language code,Title,Short description,Full description
-tr-TR,Trinkow: Bütçe ve Harcama,Evdeki hesabı çarşıya uydurur. Günlük net harcama limiti ve tasarruf takibi.,"Trinkow – Evdeki Hesabı Çarşıya Uydurur!
+tr-TR,Trinkow: Harcama & Birikim,"Günlük bütçe planlama, gider takip ve otomatik kumbara. Banka şifresi olmadan.","Trinkow; günlük bütçe planlama, harcama takip, gider takip ve otomatik birikim kumbarası sunan bankasız finans uygulamasıdır. Bugünkü net limitini 10 saniyede gör!
 
-Karmaşık bütçe tablolarını, anlaşılmaz formülleri ve sıkıcı hesaplamaları unutun. Trinkow; aylık gelirinizi, kira ve fatura gibi sabit giderlerinizi ve belirlediğiniz birikim hedefini analiz ederek her gün güvenle harcayabileceğiniz net günlük limiti hesaplar.
+Klasik gelir gider takibi uygulamaları sadece geçmişte ne harcadığını gösterir. Trinkow ise bugüne ve birikimine odaklanır. Aylık gelirini, sabit giderlerini (kira, fatura, abonelik, taksit) ve birikim hedefini gir; Trinkow maaş gününe kadar her gün güvenle harcayabileceğin net günlük bütçe limitini otomatik hesaplasın.
 
-Böylece ay sonunda sürpriz faturalarla karşılaşmaz, bütçenizi aşmadan hayallerinize adım adım yaklaşırsınız.
+TÜM ÖZELLİKLER TEK UYGULAMADA
 
-ÖNE ÇIKAN ÖZELLİKLER:
+• Otomatik Bozuk Para Kavanozu (Kumbara)
+Bugün limitinin altında mı kaldın? Ertesi sabah uygulamayı açtığında harcamadan artan tutar bozuk paralarla kavanozuna otomatik düşer ve hedefine doğru birikir. Limitini aştığında ise fark kavanozdan düşülerek gerçek birikimin şeffafça korunur.
 
-• Günlük Güvenli Harcama Limiti: Her harcama eklediğinizde günün kalan kullanılabilir tutarını anında görün.
-• Sesli & Hızlı Harcama Kaydı: 'Kahve 90 TL' deyin, Trinkow anında kaydetsin. Sesli komut ve akıllı kategori tahminiyle saniyeler içinde ekleyin.
-• Rutin Tasarruf Takibi: Atladığınız kahve, dışarıdan yemek veya günlük alışkanlıklardan ne kadar tasarruf ettiğinizi tek ekranda takip edin ve birikime dönüştürün.
-• Akıllı Abonelik Yönetimi: Netflix, Spotify, spor salonu gibi tüm yinelenen ödemelerinizi takvimde görün, sürpriz çekimlerden önce bildirim alın.
-• Görsel Harcama Grafikleri: Paranızın nereye gittiğini kategori bazlı haftalık ve aylık renkli analizlerle tek bakışta keşfedin.
-• Tasarruf Hedefleri: Geleceğiniz veya tatil planınız için hedefler belirleyin, ilerlemenizi motive edici arayüzle izleyin.
-• Reklamsız & Güvenli: Finansal verileriniz tamamen gizlidir ve üçüncü taraflarla paylaşılmaz.
+• Anlık Günlük Güvenli Harcama Limiti
+""Ay sonu nasıl gelecek?"" stresine son ver. Her harcama eklediğinde günün kalan bütçesi anında güncellenir, ay sonunda sürpriz açıklarla karşılaşmazsın.
 
-Trinkow ile bütçenizi kolayca kontrol altına alın, evdeki hesabı çarşıya uydurun!"
-en-US,Trinkow: Daily Budget Tracker,"Make money work for you. Smart daily budget, expense tracker & routine savings.","Trinkow – Make Your Money Work For You!
+• Sesli Harcama Takibi, Ana Ekran Widget'ı ve Hızlı Ayarlar Kutusu
+Uzun formlarla zaman kaybetme. Uygulama içinden, Ana Ekran widget'ından veya Android Hızlı Ayarlar kutusundan mikrofona dokunup ""Markette kartla 450 TL"" de. Tutar, ödeme yöntemi ve kategori 2 saniyede otomatik kaydedilir.
 
-Forget complicated spreadsheets, messy financial tracking, and stressful budgeting formulas. Trinkow takes your monthly income, fixed bills, and savings goals and converts them into a crystal-clear, daily safe-to-spend limit.
+• Rutin Tasarrufu ve Harcamasız Gün Serisi
+Kahve, yemek siparişi veya taksi gibi günlük alışkanlıklarını tanımla; o gün vazgeçtiğinde tek dokunuşla ""Almadım"" de ve gerçek birikime dönüşmesini izle. Suçluluk hissettirmeyen hatırlatmalarla Harcamasız Gün serini koru.
 
-Spend confidently today knowing your rent, bills, and future goals are completely taken care of.
+• Haftalık, Aylık ve Yıllık Analizler + Kategori Limitleri
+Market, kafe, restoran, ulaşım ve fatura harcamalarını anlaşılır grafiklerle incele, kategorilere özel aylık bütçe limitleri koy.
 
-KEY FEATURES:
+• Abonelik, Sabit Gider ve Kredi Kartı Taksit Yönetimi
+Netflix, Spotify, faturalar ve kredi kartı taksitlerini tek ekranda takip et; önümüzdeki aylardaki ödeme yükünü önceden bil.
 
-• Real-Time Daily Safe Limit: Know exactly how much you can spend every single day without derailing your savings goals.
-• Voice & Instant Expense Logging: Just speak your expense or use one-tap routine shortcuts. Smart category suggestions save you time.
-• Habit & Routine Savings: Skipped a takeaway coffee or an impulse purchase? Log it and watch skipped habits grow into real measurable savings.
-• Smart Subscription Tracker: Keep tabs on Netflix, Spotify, gym memberships, and cloud storage before unexpected renewals hit your card.
-• Crystal Clear Financial Charts: Visualize category breakdowns, weekly spending trends, and habits with beautiful, intuitive graphs.
-• Motivating Savings Targets: Set goals for vacations, emergency funds, or dreams and watch your progress step by step.
-• 100% Private & Ad-Free: Your data stays secure. No ads, no third-party tracking, no hassle.
+%100 GİZLİ VE BANKASIZ BÜTÇE UYGULAMASI
 
-Take control of your personal finances today with Trinkow!"
-de-DE,Trinkow: Haushaltsbuch Budget,Damit deine Rechnung aufgeht. Tägliches Ausgabenlimit & einfache Sparziele.,"Trinkow – Damit deine Rechnung aufgeht!
+Trinkow asla banka şifresi, internet bankacılığı erişimi veya kredi kartı numarası istemez. Sesli giriş cihaz içinde çalışır ve verilerin asla satılmaz. 11 dil, çoklu para birimi, özel gün dönümü (00:00/03:00/06:00) ve veri dışa aktarma desteği sunar.
 
-Schluss mit unübersichtlichen Tabellen und stressigem Haushaltsbuchführen. Trinkow berechnet aus deinen monatlichen Einnahmen, Fixkosten und Sparzielen dein tägliches, sicheres Ausgabenlimit.
+Paranı kontrol altına almak ve kumbaranı doldurmak için Trinkow'u hemen ücretsiz indir, bugünün net harcama limitini 10 saniyede öğren!
 
-So weißt du jeden Tag genau, was du ausgeben kannst, ohne am Monatsende böse Überraschungen zu erleben.
+Web Sitesi: https://trinkow.app | Destek: https://trinkow.app/destek"
+en-US,Trinkow: Budget & Expense Jar,"Daily budget tracker, expense manager & automatic savings jar. No bank login.","Take calm control of your money with Trinkow — the daily budget tracker, expense manager, and automatic savings jar that shows your safe daily limit in 10 seconds!
 
-HAUPTMERKMALE:
+Most budget apps and spending trackers only look backward at past receipts. Trinkow looks forward. Enter your monthly income, fixed bills, rent, subscriptions, installments, and savings goal — our daily budget planner turns them into one real-time safe spending limit until payday.
 
-• Tägliches Ausgabenlimit in Echtzeit: Sieh nach jedem Einkauf sofort, wie viel Budget dir heute noch sorgenfrei zur Verfügung steht.
-• Spracheingabe & Schnellerfassung: Halte Ausgaben per Sprachbefehl oder Schnelltipp in Sekunden fest.
-• Gewohnheiten in Ersparnisse verwandeln: Jeden eingesparten Kaffee oder Verzicht als echten Sparerfolg verbuchen.
-• Abo-Manager: Behalte alle Streaming-Dienste und regelmäßigen Zahlungen im Blick und verhindere unerwünschte Verlängerungen.
-• Detaillierte Finanzanalysen: Übersichtliche Diagramme nach Kategorien und wöchentlichen Trends.
-• Klare Sparziele: Erstelle Sparpläne für Anschaffungen oder Notgroschen und verfolge deinen Fortschritt.
-• Privat & Werbefrei: Deine Finanzdaten bleiben geschützt und werden nicht weitergegeben.
+COMPLETE FEATURE SET
 
-Bring Ordnung in deine Finanzen mit Trinkow!"
-fr-FR,Trinkow: Budget & Dépenses,Le budget qui colle à la réalité. Limite de dépense quotidienne et épargne.,"Trinkow – Le budget qui colle à la réalité !
+• Automatic Coin Jar (Visual Savings)
+Finish the day under budget and watch your leftover money automatically drop into your glass Coin Jar the next morning toward your savings goal. Overspend and Trinkow transparently adjusts your jar so your savings stay honest.
 
-Oubliez les tableaux Excel complexes et le stress des fins de mois. Trinkow analyse vos revenus, vos charges fixes et vos objectifs d'épargne pour calculer votre budget quotidien net disponible.
+• Real-Time Safe Daily Spending Limit
+Stop guessing if you can afford lunch or weekend plans. Every expense updates today's remaining budget instantly so month-end surprises disappear.
 
-Dépensez en toute sérénité chaque jour sans jamais mettre en péril vos projets futurs.
+• Voice Expense Tracker, Home Screen Widget & Quick Settings Tile
+Log spending in 2 seconds without long forms. Tap the microphone, Home Screen widget, or Android Quick Settings Tile and speak naturally (""$18 lunch by card""). Amount, payment method, and category fill automatically.
 
-FONCTIONNALITÉS CLÉS :
+• Routine Savings & No-Spend Day Streak Protection
+Turn skipped takeaway coffee, delivery, or rideshares into measurable savings with one tap while friendly reminders keep your No-Spend Day streak alive.
 
-• Limite quotidienne en direct : Connaissez instantanément le montant exact que vous pouvez dépenser aujourd'hui.
-• Saisie vocale et instantanée : Ajoutez vos dépenses à la voix en quelques secondes grâce à la reconnaissance intelligente.
-• Épargne sur les habitudes : Chaque café ou repas évité à l'extérieur se transforme en véritable tirelire mesurable.
-• Suivi des abonnements : Anticipez les prélèvements de streaming, abonnements sportifs et éliminez les services inutiles.
-• Graphiques financiers clairs : Visualisez la répartition de vos dépenses par catégorie et maîtrisez vos tendances hebdomadaires.
-• Objectifs d'épargne motivants : Suivez l'avancement de vos projets étape par étape.
-• 100 % privé et sans publicité.
+• Weekly, Monthly & Yearly Analytics + Category Limits
+Review clear category charts, set custom monthly limits, and keep Netflix, Spotify, rent, utilities, and credit card installments organized in one view.
 
-Reprenez le contrôle de votre argent dès aujourd'hui avec Trinkow !"
-es-ES,Trinkow: Presupuesto y Gastos,Hace que tus cuentas cuadren. Límite diario de gasto y control de ahorro.,"Trinkow – Hace que tus cuentas cuadren.
+100% PRIVATE MONEY MANAGER — ZERO BANK LOGIN REQUIRED
 
-Olvídate de las hojas de cálculo complicadas y las cuentas imposibles. Trinkow convierte tus ingresos mensuales, gastos fijos y metas de ahorro en un límite de gasto diario claro y seguro.
+Trinkow never asks for bank passwords, open-banking logins, or card numbers. Voice input runs on-device, your data is never sold, and you get 11 languages, multi-currency support, custom day rollover (00:00/03:00/06:00), and full data export.
 
-Disfruta de tu día a día sabiendo exactamente cuánto puedes gastar sin comprometer tu colchón financiero.
+Download Trinkow free today — know your safe daily spending limit in 10 seconds and start filling your Coin Jar!
 
-CARACTERÍSTICAS PRINCIPALES:
+Website: https://trinkow.app | Support: https://trinkow.app/support"
+en-GB,Trinkow: Daily Budget Planner,"Spending tracker, money manager & automatic saving jar. Safe limit, no bank.","Take calm control of your finances with Trinkow — the daily budget planner, spending tracker, and automatic saving jar showing your safe daily limit in 10 seconds!
 
-• Límite diario seguro: Consulta tras cada compra el saldo restante disponible para el resto del día.
-• Registro por voz y atajos rápidos: Dicta tu gasto o usa atajos inteligentes en cuestión de segundos.
-• Ahorro de rutinas: Comprueba cómo renunciar a un café o a compras impulsivas suma dinero real a tus ahorros.
-• Control de suscripciones: Visualiza en el calendario todos tus pagos recurrentes y cancela lo que no uses.
-• Análisis visual de gastos: Descubre adónde va tu dinero mediante gráficos por categorías y tendencias semanales.
-• Metas de ahorro claras: Define objetivos para vacaciones o emergencias y celebra cada avance.
-• Privado y sin anuncios.
+Unlike traditional expense apps that only review past transactions, Trinkow looks forward. Enter your monthly income, fixed bills, rent, subscriptions, instalments, and saving target — Trinkow calculates one clear safe daily allowance until payday.
 
-Toma el control de tu economía personal con Trinkow."
-it-IT,Trinkow: Spese e Budget,"Fa quadrare i conti. Limite di spesa giornaliero, risparmio e abbonamenti.","Trinkow – Fa quadrare i conti.
+COMPLETE FEATURE SET
 
-Dimentica i fogli di calcolo complicati e i calcoli noiosi. Trinkow analizza le tue entrate mensili, le bollette fisse e i tuoi obiettivi per calcolare il limite netto di spesa che puoi concederti ogni giorno.
+• Automatic Coin Jar
+Stay under today's limit and watch your unspent money automatically drop into your glass Coin Jar the next morning toward your target. Overspend and Trinkow adjusts the balance transparently.
 
-Spendi con serenità sapendo che le spese importanti e i tuoi risparmi sono già al sicuro.
+• Real-Time Safe Daily Spending Limit
+Every expense updates today's remaining budget instantly, keeping month-end stress away.
 
-CARATTERISTICHE PRINCIPALI:
+• Voice Spending Tracker, Home Screen Widget & Quick Settings Tile
+Log spending in 2 seconds by voice (""£12 lunch by card"") from the app, Home Screen widget, or Quick Settings Tile.
 
-• Limite giornaliero in tempo reale: Scopri all'istante quanto puoi ancora spendere oggi dopo ogni acquisto.
-• Inserimento vocale immediato: Aggiungi spese pronunciando poche parole o con scorciatoie intelligenti in un attimo.
-• Risparmio sulle abitudini: Guarda come ogni caffè saltato o rinuncia quotidiana si trasforma in un gruzzolo reale.
-• Gestione abbonamenti: Monitora streaming, palestra e pagamenti ricorrenti prima dell'addebito automatico.
-• Grafici e statistiche intuitive: Visualizza con precisione dove finisce il tuo denaro con grafici settimanali e mensili.
-• Obiettivi finanziari dedicati: Crea salvadanai per i tuoi sogni e monitora i progressi passo dopo passo.
-• Sicuro, riservato e senza pubblicità.
+• Routine Savings & No-Spend Day Streaks
+Turn skipped takeaway coffee or delivery into real savings with one tap and keep your streak alive.
 
-Fai quadrare i tuoi conti con facilità grazie a Trinkow!"
-cs-CZ,Trinkow: Rozpočet a Výdaje,"Rozpočet, který vyjde i v obchodě. Denní limit výdajů a sledování úspor.","Trinkow – Rozpočet, který vyjde i v obchodě!
+• Clear Analytics, Category Caps & Subscription Organiser
+Track weekly, monthly, and yearly charts, set category budgets, and manage bills and instalments in one place.
 
-Zapomeňte na nepřehledné tabulky a složité výpočty. Trinkow propojí vaše příjmy, pravidelné platby za nájem či účty a cíl úspor do jednoho jasného a bezpečného denního limitu útrat.
+100% PRIVATE — ZERO BANK LOGIN REQUIRED
 
-Utrácejte každý den s klidem a bez obav z nečekaných překvapení na konci měsíce.
+No bank passwords or card numbers ever. On-device speech recognition, 11 languages, multi-currency support, custom day rollover, and easy data export.
 
-HLAVNÍ FUNKCE:
+Download Trinkow free today and see your safe daily limit in 10 seconds!
 
-• Denní limit výdajů v reálném čase: Hned po nákupu přesně víte, kolik vám na dnešek ještě zbývá.
-• Hlasové a okamžité zadávání: Řekněte svou útratu nahlas nebo použijte rychlé zkratky během pár sekund.
-• Úspory z návyků: Sledujte, kolik skutečně ušetříte, když vynecháte kávu s sebou nebo drobné nákupy.
-• Hlídač předplatných: Mějte přehled o všech streamovacích službách a pravidelných poplatcích na jednom místě.
-• Přehledné grafy a analýzy: Zjistěte v přehledných grafech, za které kategorie utrácíte nejvíce peněz.
-• Spořicí cíle: Stanovte si finanční cíle na dovolenou či rezervu a sledujte svůj pokrok.
-• Bezpečné a zcela bez reklam.
+Website: https://trinkow.app | Support: https://trinkow.app/support"
+de-DE,"Trinkow: Haushaltsbuch, Sparen","Ausgaben Tracker, Tagesbudget & automatisches Sparglas. Geld sparen ohne Bank.","Mit Trinkow wird dein Haushaltsbuch, Ausgaben Tracker, Tagesbudget und automatisches Sparglas ganz leicht: Sieh in 10 Sekunden, wie viel Geld du heute sicher ausgeben kannst!
 
-Získejte kontrolu nad svými financemi s aplikací Trinkow!"
-pt-PT,Trinkow: Orçamento e Gastos,Põe as contas a bater certo. Limite diário de gastos e poupança de rotinas.,"Trinkow – Põe as contas de casa a bater certo!
+Klassische Finanz-Apps zeigen nur vergangene Ausgaben. Trinkow blickt nach vorn. Gib Einkommen, Fixkosten (Miete, Strom, Abos, Raten) und Sparziel ein — Trinkow berechnet dein sicheres Tagesbudget bis zum nächsten Gehalt.
 
-Esqueça as folhas de cálculo complicadas e o stresse com as contas do mês. O Trinkow analisa o seu ordenado, despesas fixas e metas financeiras para calcular o limite diário seguro que pode gastar sem culpa.
+ALLE FUNKTIONEN IN EINER APP
 
-Gaste com tranquilidade hoje sabendo que as suas contas e o seu futuro estão salvaguardados.
+• Automatisches Sparglas (Münzglas)
+Bleibst du heute unter deinem Tageslimit, landet das Restbudget am nächsten Morgen automatisch in deinem Sparglas. Bei Überschreitung wird transparent ausgeglichen.
 
-PRINCIPAIS FUNCIONALIDADES:
+• Sicheres Tageslimit in Echtzeit
+Jede Ausgabe aktualisiert dein verfügbares Tagesbudget sofort — keine Überraschungen am Monatsende.
 
-• Limite diário seguro em tempo real: Saiba exatamente quanto pode gastar hoje após cada registo.
-• Registo rápido e por voz: Dite as suas despesas ou use atalhos inteligentes em poucos segundos.
-• Poupança com rotinas: Veja como abdicar de um café ou compras por impulso se transforma em poupança real.
-• Gestão de subscrições: Acompanhe as renovações de streaming e mensalidades antes de serem cobradas no cartão.
-• Gráficos financeiros detalhados: Descubra para onde vai o seu dinheiro com relatórios semanais e mensais claros.
-• Metas de poupança: Defina planos para férias ou fundo de emergência e atinja os seus objetivos.
-• 100 % privado e sem anúncios.
+• Spracheingabe, Startbildschirm-Widget & Schnelleinstellungen
+Erfasse Ausgaben in 2 Sekunden per Stimme (""14 Euro Mittagessen mit Karte"") direkt per Widget oder Android-Kachel.
 
-Ponha as suas finanças pessoais a bater certo com o Trinkow!"
-ru-RU,Trinkow: Бюджет и Расходы,"Сводит планы с реальностью. Дневной лимит трат, учёт расходов и накопления.","Trinkow – Сводит планы с реальностью!
+• Routinen-Ersparnis & No-Spend-Day-Serie
+Verwandle ausgelassenen Coffee-to-go oder Lieferdienst per Tipp in echte Ersparnisse und halte deine Serie.
 
-Забудьте о сложных таблицах, утомительных подсчётах и стрессе в конце месяца. Trinkow переводит ваши доходы, обязательные платежи и финансовые цели в понятный и безопасный дневной лимит расходов.
+• Auswertungen, Kategorielimits & Abo-Planer
+Wochen-, Monats- und Jahresgrafiken, Kategorielimits sowie Übersicht über Abos und Ratenzahlungen.
 
-Тратьте каждый день спокойно, точно зная, что все важные счета и накопления под контролем.
+100 % PRIVAT — OHNE BANKVERBINDUNG
 
-ГЛАВНЫЕ ВОЗМОЖНОСТИ:
+Keine Bankpasswörter oder Kartennummern. Spracherkennung auf dem Gerät, 11 Sprachen, mehrere Währungen und Datenexport.
 
-• Дневной лимит трат в реальном времени: Моментально узнавайте остаток на сегодня после каждой совершённой покупки.
-• Голосовой и быстрый ввод: Назовите трату голосом или добавьте в пару касаний за несколько секунд.
-• Копилка привычек: Наблюдайте, как пропущенная чашка кофе или отказ от мелочей превращается в реальные накопления.
-• Контроль подписок: Отслеживайте дату списания за кино, музыку и спортзал заранее и убирайте лишнее.
-• Наглядная аналитика расходов: Подробные графики по категориям и еженедельная динамика бюджета.
-• Цели накоплений: Ставьте финансовые цели на отпуск или подушку безопасности и уверенно идите к ним.
-• Полная конфиденциальность и отсутствие рекламы.
+Lade Trinkow jetzt kostenlos herunter und kenne dein sicheres Tagesbudget in 10 Sekunden!
 
-Возьмите личные финансы под уверенный контроль с Trinkow!"
-ro-RO,Trinkow: Buget și Cheltuieli,Potrivește socoteala de acasă cu cea din târg. Limită zilnică și economii.,"Trinkow – Potrivește socoteala de acasă cu cea din târg!
+Website: https://trinkow.app | Support: https://trinkow.app/support"
+es-ES,Trinkow: Control de Gastos,"Presupuesto diario, gestor de dinero y hucha automática. Sin conectar banco.","Con Trinkow lleva tu control de gastos, presupuesto diario, finanzas personales y hucha automática de ahorro: descubre en 10 segundos cuánto puedes gastar hoy sin banco.
 
-Uită de tabele complicate și calcule obositoare. Trinkow transformă venitul tău lunar, facturile fixe și obiectivele de economisire într-o limită zilnică sigură și limpede pentru cheltuieli.
+Introduce tus ingresos, gastos fijos (alquiler, facturas, suscripciones, cuotas) y objetivo de ahorro: Trinkow calcula tu límite diario seguro hasta tu próximo sueldo.
 
-Cheltuiește relaxat în fiecare zi știind că toate plățile importante și economiile tale sunt pe deplin asigurate.
+TODAS LAS FUNCIONES EN UNA APP
 
-FUNCȚIONALITĂȚI PRINCIPALE:
+• Hucha Automática de Monedas
+¿Gastaste menos de tu límite hoy? A la mañana siguiente el sobrante cae automáticamente en tu hucha de cristal hacia tu meta. Si te pasas, el saldo se ajusta con claridad.
 
-• Limită zilnică sigură în timp real: Vezi imediat după fiecare plată câți bani mai ai disponibili pentru restul zilei.
-• Notare vocală și comenzi rapide: Înregistrează cheltuielile prin comandă vocală sau comenzi rapide în doar câteva secunde.
-• Economii din obiceiuri: Urmărește cum renunțarea la o cafea sau mici impulsuri se transformă în bani puși deoparte.
-• Gestiune inteligentă a abonamentelor: Păstrează evidența plăților recurente (streaming, sală) înainte de a fi debitat cardul.
-• Grafice financiare intuitive: Descoperă exact unde se duc banii tăi prin statistici săptămânale și lunare pe categorii.
-• Obiective de economisire: Stabilește ținte pentru vacanțe sau fond de urgență și urmărește progresul pas cu pas.
-• Confidențialitate totală și fără reclame.
+• Límite Diario Seguro en Tiempo Real
+Cada gasto actualiza al instante cuánto puedes gastar hoy para llegar a fin de mes tranquilo.
 
-Preia controlul asupra finanțelor tale cu Trinkow!"
-pl-PL,Trinkow: Budżet i Wydatki,"Budżet, który zgadza się z życiem. Dzienny limit wydatków i oszczędzanie.","Trinkow – Budżet, który zgadza się z życiem!
+• Gastos por Voz, Widget y Ajuste Rápido
+Registra compras en 2 segundos hablando (""12 euros comida con tarjeta"") desde la app, el widget o el panel rápido de Android.
 
-Zapomnij o uciążliwych arkuszach kalkulacyjnych i stresie pod koniec miesiąca. Trinkow analizuje Twoje dochody, stałe opłaty i cele, wyliczając bezpieczny, czysty dzienny limit wydatków.
+• Ahorro en Rutinas y Racha Sin Gastos
+Convierte cafés o envíos evitados en ahorro real con un toque y mantén viva tu racha.
 
-Wydawaj każdego dnia ze spokojną głową, wiedząc, że rachunki i oszczędności są w pełni zabezpieczone.
+• Gráficos, Límites por Categoría y Suscripciones
+Estadísticas semanales, mensuales y anuales, límites por categoría y control de suscripciones y plazos.
 
-GŁÓWNE FUNKCJE:
+100 % PRIVADA — SIN CONEXIÓN BANCARIA
 
-• Dzienny limit wydatków na żywo: Sprawdzaj po każdym zakupie, ile pieniędzy zostało Ci do końca dnia.
-• Wprowadzanie głosem i szybkie skróty: Dyktuj wydatki lub dodawaj je w ułamku sekundy dzięki inteligentnym szablonom.
-• Oszczędzanie na nawykach: Przekonaj się, jak rezygnacja z kupnej kawy czy spontanicznych zakupów zamienia się w realny kapitał.
-• Kontrola subskrypcji: Zarządzaj wszystkimi opłatami cyklicznymi (streaming, karnety) i unikaj niespodziewanych obciążeń.
-• Przejrzysta analityka i wykresy: Sprawdź dokładnie, na które kategorie ucieka najwięcej pieniędzy w ujęciu tygodniowym i miesięcznym.
-• Konkretne cele oszczędnościowe: Twórz plany na wakacje lub poduszkę finansową i osiągaj je krok po kroku.
-• Bezpiecznie, prywatnie i bez reklam.
+Nunca pide claves bancarias ni tarjetas. Voz en el dispositivo, 11 idiomas, varias divisas y exportación de datos.
 
-Zapanuj nad swoim domowym budżetem dzięki Trinkow!"
+¡Descarga Trinkow gratis hoy y descubre tu límite diario seguro en 10 segundos!
+
+Web: https://trinkow.app | Soporte: https://trinkow.app/support"
+es-419,Trinkow: Control de Gastos,"Presupuesto diario, gestor de dinero y alcancía automática. Sin banco.","Organiza tus finanzas con Trinkow: control de gastos, presupuesto diario y alcancía automática de ahorro que muestra en 10 segundos cuánto puedes gastar hoy sin conectar banco.
+
+Ingresa tu sueldo o quincena, gastos fijos (renta, servicios, suscripciones, meses) y meta de ahorro: Trinkow calcula tu límite diario seguro hasta tu próximo pago.
+
+FUNCIONES PRINCIPALES
+
+• Alcancía Automática de Monedas
+Si hoy gastas menos de tu límite, a la mañana siguiente el sobrante cae solo en tu alcancía de cristal rumbo a tu meta. Si te pasas, el ajuste es transparente.
+
+• Límite Diario en Tiempo Real
+Cada gasto actualiza al momento tu saldo seguro del día para llegar sin apuros a la quincena.
+
+• Registro por Voz, Widget y Acceso Rápido
+Dicta tus gastos en 2 segundos (""180 pesos comida con tarjeta"") desde la app, widget o panel rápido de Android.
+
+• Ahorro de Rutinas y Racha Sin Gastos
+Convierte cafés o antojos evitados en ahorro visible con un toque y protege tu racha.
+
+• Gráficas, Límites por Categoría y Suscripciones
+Revisa reportes semanales, mensuales y anuales, suscripciones y pagos a meses en un solo lugar.
+
+100 % PRIVADA — SIN CLAVES BANCARIAS
+
+Sin acceso a tu banco ni números de tarjeta. Voz local en tu teléfono, 11 idiomas, varias monedas y exportación de datos.
+
+¡Descarga Trinkow gratis hoy y conoce tu límite diario seguro en 10 segundos!
+
+Web: https://trinkow.app | Soporte: https://trinkow.app/support"
+fr-FR,Trinkow: Budget & Dépenses,"Suivi des dépenses, budget quotidien et tirelire automatique. Sans banque.","Trinkow simplifie votre suivi des dépenses, budget quotidien et tirelire d'épargne automatique : découvrez en 10 secondes combien dépenser aujourd'hui sans banque !
+
+Indiquez vos revenus, charges fixes (loyer, factures, abonnements, mensualités) et objectif d'épargne : Trinkow calcule votre limite quotidienne sûre jusqu'à la prochaine paie.
+
+TOUTES LES FONCTIONS AU MÊME ENDROIT
+
+• Tirelire Automatique à Pièces
+Vous dépensez moins que votre limite aujourd'hui ? Le lendemain matin, le reste tombe automatiquement dans votre bocal vers votre objectif. En cas de dépassement, l'ajustement reste transparent.
+
+• Limite Quotidienne en Temps Réel
+Chaque dépense met à jour instantanément votre marge du jour pour finir le mois sans stress.
+
+• Saisie Vocale, Widget et Raccourci Rapide
+Dictez une dépense en 2 secondes (""15 euros déjeuner carte"") via l'app, le widget ou la tuile rapide Android.
+
+• Épargne sur Routines & Série Sans Dépense
+Transformez cafés ou livraisons évités en économies concrètes en un geste et préservez votre série.
+
+• Analyses, Plafonds par Catégorie et Abonnements
+Graphiques hebdomadaires, mensuels et annuels, plafonds personnalisés et suivi des abonnements.
+
+100 % PRIVÉ — SANS CONNEXION BANCAIRE
+
+Aucun mot de passe bancaire ni carte demandé. Voix sur l'appareil, 11 langues, multi-devises et export de données.
+
+Téléchargez Trinkow gratuitement aujourd'hui et découvrez votre limite du jour en 10 secondes !
+
+Site : https://trinkow.app | Support : https://trinkow.app/support"
+it-IT,Trinkow: Gestione Spese Budget,"Budget giornaliero, controllo spese e salvadanaio automatico senza banca.","Con Trinkow la gestione spese, il budget giornaliero e il salvadanaio automatico di risparmio sono semplicissimi: scopri in 10 secondi quanto puoi spendere oggi senza banca!
+
+Inserisci entrate, spese fisse (affitto, bollette, abbonamenti, rate) e obiettivo di risparmio: Trinkow calcola il tuo limite giornaliero sicuro fino al prossimo stipendio.
+
+TUTTE LE FUNZIONI IN UN'UNICA APP
+
+• Salvadanaio Automatico a Monete
+Resti sotto il limite oggi? La mattina seguente il residuo cade automaticamente nel tuo barattolo verso l'obiettivo. Se sfori, il saldo si bilancia con trasparenza.
+
+• Limite Giornaliero in Tempo Reale
+Ogni spesa aggiorna subito il budget residuo di oggi per evitare sorprese a fine mese.
+
+• Spese Vocali, Widget e Riquadro Rapido
+Aggiungi spese a voce in 2 secondi (""12 euro pranzo carta"") dall'app, dal widget o dai riquadri rapidi Android.
+
+• Risparmio Routine e Serie Senza Spese
+Trasforma caffè o consegne evitate in risparmi reali con un tocco e mantieni viva la serie.
+
+• Grafici, Limiti di Categoria e Abbonamenti
+Report settimanali, mensili e annuali, budget per categoria e gestione abbonamenti e rate.
+
+100 % PRIVATA — ZERO ACCESSO BANCARIO
+
+Nessuna password bancaria o carta di credito. Voce sul dispositivo, 11 lingue, multivaluta ed esportazione dati.
+
+Scarica Trinkow gratis ora e scopri il tuo limite giornaliero sicuro in 10 secondi!
+
+Sito: https://trinkow.app | Supporto: https://trinkow.app/support"
+pt-BR,Trinkow: Controle de Gastos,"Orçamento diário, controle financeiro e cofrinho automático. Sem banco.","Organize suas finanças com o Trinkow: controle de gastos, orçamento diário e cofrinho automático de economia que mostra em 10 segundos quanto gastar hoje sem banco!
+
+Informe renda mensal, contas fixas (aluguel, assinaturas, parcelas) e meta de economia: o Trinkow calcula automaticamente seu limite diário seguro até o próximo pagamento.
+
+RECURSOS COMPLETOS EM UM SÓ APP
+
+• Cofrinho Automático de Moedas
+Ficou abaixo do limite hoje? Na manhã seguinte a sobra cai automaticamente no seu pote de vidro rumo à sua meta. Se passar, o saldo ajusta com clareza.
+
+• Limite Diário em Tempo Real
+Cada gasto atualiza na hora quanto resta hoje, evitando sustos no fim do mês.
+
+• Registro por Voz, Widget e Bloco Rápido
+Fale seus gastos em 2 segundos (""35 reais almoço no cartão"") pelo app, widget ou painel rápido do Android.
+
+• Economia em Rotinas e Sequência Sem Gastos
+Transforme cafés ou delivery evitados em economia real com um toque e proteja sua sequência.
+
+• Gráficos, Limites por Categoria e Parcelas
+Análises semanais, mensais e anuais, assinaturas e parcelas do cartão no mesmo lugar.
+
+100 % PRIVADO — SEM SENHA DE BANCO
+
+Nunca pede login bancário nem número do cartão. Voz no aparelho, 11 idiomas, várias moedas e exportação de dados.
+
+Baixe o Trinkow grátis hoje e descubra seu limite diário seguro em 10 segundos!
+
+Site: https://trinkow.app | Suporte: https://trinkow.app/support"
+pt-PT,Trinkow: Orçamento e Despesas,"Controlo de gastos diários, gestor financeiro e mealheiro automático sem banco.","Com o Trinkow, o seu orçamento diário, controlo de despesas e mealheiro automático de poupança ficam claros em 10 segundos — sem ligar a conta bancária!
+
+Introduza o salário, despesas fixas (renda, faturas, subscrições, prestações) e objetivo de poupança: o Trinkow calcula automaticamente o seu limite diário seguro.
+
+TODAS AS FUNCIONALIDADES NUMA APP
+
+• Mealheiro Automático de Moedas
+Gastou menos do que o limite hoje? Na manhã seguinte a sobra cai automaticamente no seu mealheiro rumo à sua meta. Se ultrapassar, o equilíbrio é transparente.
+
+• Limite Diário em Tempo Real
+Cada despesa atualiza de imediato quanto pode gastar hoje sem apertos no fim do mês.
+
+• Registo por Voz, Widget e Atalho Rápido
+Registe despesas por voz em 2 segundos (""12 euros almoço cartão"") na app, widget ou painel rápido Android.
+
+• Poupança em Rotinas e Série Sem Gastos
+Transforme cafés ou entregas evitadas em poupança real num toque e mantenha a série.
+
+• Gráficos, Limites e Subscrições
+Consulte análises semanais, mensais e anuais e acompanhe subscrições e prestações.
+
+100 % PRIVADO — SEM ACESSO BANCÁRIO
+
+Sem palavras-passe bancárias nem cartões. Voz no dispositivo, 11 idiomas, várias moedas e exportação de dados.
+
+Descarregue o Trinkow grátis hoje e saiba o seu limite diário em 10 segundos!
+
+Site: https://trinkow.app | Suporte: https://trinkow.app/support"
+pl-PL,Trinkow: Budżet i Wydatki,"Dzienny limit wydatków, kontrola finansów i automatyczna skarbonka bez banku.","Z Trinkow domowy budżet, kontrola wydatków i automatyczna skarbonka do oszczędzania są proste: w 10 sekund zobaczysz, ile możesz dziś bezpiecznie wydać bez banku!
+
+Wpisz miesięczny dochód, stałe rachunki (czynsz, subskrypcje, raty) i cel oszczędnościowy, a Trinkow codziennie wyliczy Twój bezpieczny dzienny limit aż do wypłaty.
+
+WSZYSTKO W JEDNEJ APLIKACJI
+
+• Automatyczna Skarbonka (Słoik z Monetami)
+Zostało Ci coś z dzisiejszego limitu? Następnego ranka nadwyżka automatycznie wpada do skarbonki, przybliżając Cię do celu. Przy przekroczeniu saldo koryguje się przejrzyście.
+
+• Dzienny Limit Wydatków na Żywo
+Każdy wydatek natychmiast aktualizuje kwotę na dziś — koniec ze stresem pod koniec miesiąca.
+
+• Głosowe Dodawanie, Widżet i Kafelek Szybkich Ustawień
+Dodaj wydatek głosem w 2 sekundy (""45 zł zakupy kartą"") z aplikacji, widżetu lub panelu Androida.
+
+• Oszczędzanie na Nawykach i Seria Dni bez Wydatków
+Zamień pominiętą kawę lub dostawę w realne oszczędności jednym stuknięciem i chroń swoją serię.
+
+• Wykresy, Limity Kategorii i Subskrypcje
+Analizy tygodniowe, miesięczne i roczne oraz pełna kontrola nad rachunkami i ratami.
+
+100% PRYWATNOŚCI — BEZ LOGOWANIA DO BANKU
+
+Nigdy nie podajesz haseł bankowych ani numeru karty. Mowa działa lokalnie, 11 języków, wiele walut i eksport danych.
+
+Pobierz Trinkow za darmo i poznaj swój dzienny limit w 10 sekund!
+
+Strona: https://trinkow.app | Wsparcie: https://trinkow.app/support"
+cs-CZ,Trinkow: Rozpočet a Výdaje,"Denní limit útrat, sledování výdajů a automatická pokladnička bez banky.","S Trinkow máš denní rozpočet, sledování výdajů a automatickou pokladničku na spoření pod kontrolou: za 10 sekund víš, kolik můžeš dnes bezpečně utratit bez banky!
+
+Zadej měsíční příjem, pevné výdaje (nájem, účty, předplatné, splátky) a cíl spoření — Trinkow automaticky vypočítá bezpečný denní limit do další výplaty.
+
+VŠECHNY FUNKCE V JEDNÉ APLIKACI
+
+• Automatická Pokladnička (Sklenice na Mince)
+Zůstaneš dnes pod limitem? Příští ráno zbytek automaticky spadne do pokladničky a přiblíží tě k cíli. Při překročení se zůstatek transparentně upraví.
+
+• Denní Limit v Reálném Čase
+Každý výdaj ihned přepočítá zůstatek pro dnešek, aby tě konec měsíce nepřekvapil.
+
+• Hlasové Zadávání, Widget a Dlaždice Rychlého Nastavení
+Nadiktuj výdaj za 2 sekundy (""180 Kč oběd kartou"") z aplikace, widgetu nebo rychlého panelu Androidu.
+
+• Úspory z Rutin a Série Dnů bez Útrat
+Proměň vynechanou kávu nebo rozvoz ve skutečné úspory jedním klepnutím a chraň svou sérii.
+
+• Grafy, Limity Kategorií a Předplatné
+Týdenní, měsíční a roční přehledy i správa předplatného a splátek na jednom místě.
+
+100 % SOUKROMÍ — BEZ PŘIHLÁŠENÍ DO BANKY
+
+Nikdy nechce bankovní hesla ani čísla karet. Hlas běží v zařízení, 11 jazyků, více měn a export dat.
+
+Stáhni si Trinkow zdarma a zjisti svůj bezpečný denní limit během 10 sekund!
+
+Web: https://trinkow.app | Podpora: https://trinkow.app/support"
+ro-RO,Trinkow: Buget și Cheltuieli,"Evidența cheltuielilor, buget zilnic și pușculiță automată fără bancă.","Cu Trinkow îți gestionezi ușor bugetul zilnic, evidența cheltuielilor și pușculița automată de economii: afli în 10 secunde cât poți cheltui în siguranță azi fără bancă!
+
+Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și ținta de economii, iar Trinkow calculează automat limita zilnică sigură până la salariu.
+
+TOATE FUNCȚIILE ÎNTR-O SINGURĂ APLICAȚIE
+
+• Pușculiță Automată cu Monede
+Ai rămas sub limita zilnică? Dimineața următoare diferența intră automat în borcanul tău de economii spre obiectiv. Dacă depășești, soldul se reglează transparent.
+
+• Limită Zilnică Sigură în Timp Real
+Fiecare cheltuială actualizează imediat suma rămasă pentru azi, fără surprize la final de lună.
+
+• Adăugare Vocală, Widget și Setări Rapide
+Dictează cheltuieli în 2 secunde (""45 lei prânz cu cardul"") din aplicație, widget sau panoul rapid Android.
+
+• Economii din Rutine și Serie Zile Fără Cheltuieli
+Transformă cafelele sau comenzile evitate în economii reale dintr-o atingere și menține seria.
+
+• Grafice, Limite pe Categorii și Abonamente
+Rapoarte săptămânale, lunare și anuale și evidența abonamentelor și ratelor într-un singur ecran.
+
+100% PRIVAT — FĂRĂ CONECTARE LA BANCĂ
+
+Niciodată parole bancare sau numere de card. Voce pe dispozitiv, 11 limbi, mai multe valute și export de date.
+
+Descarcă Trinkow gratuit acum și află limita ta zilnică sigură în 10 secunde!
+
+Site: https://trinkow.app | Suport: https://trinkow.app/support"
+ru-RU,Trinkow: Бюджет и Расходы,"Учёт расходов, дневной лимит бюджета и автокопилка. Финансы без банка.","Trinkow — удобный учёт расходов, дневной бюджет и автоматическая копилка накоплений: узнайте за 10 секунд, сколько можно безопасно потратить сегодня без банка!
+
+Укажите доход, обязательные платежи (аренда, счета, подписки, рассрочки) и цель накоплений — Trinkow рассчитает безопасный дневной лимит до следующей зарплаты.
+
+ВСЕ ФУНКЦИИ В ОДНОМ ПРИЛОЖЕНИИ
+
+• Автоматическая Копилка с Монетами
+Потратили меньше лимита сегодня? Следующим утром остаток сам упадёт в вашу стеклянную копилку на пути к цели. При перерасходе баланс прозрачно обновится.
+
+• Дневной Лимит в Реальном Времени
+Каждая трата сразу обновляет остаток на сегодня — без стресса в конце месяца.
+
+• Голосовой Ввод, Виджет и Быстрая Плитка Android
+Добавляйте траты голосом за 2 секунды («450 обед картой») из приложения, виджета или шторки Android.
+
+• Экономия на Привычках и Серия Дней без Трат
+Превращайте пропущенный кофе или доставку в реальные накопления одним касанием и сохраняйте серию.
+
+• Аналитика, Лимиты Категорий и Подписки
+Графики за неделю, месяц и год, лимиты по категориям и контроль подписок и рассрочек.
+
+100% ПРИВАТНО — БЕЗ ПОДКЛЮЧЕНИЯ БАНКА
+
+Без банковских паролей и номеров карт. Распознавание речи на устройстве, 11 языков, разные валюты и экспорт данных.
+
+Скачайте Trinkow бесплатно и узнайте свой безопасный дневной лимит за 10 секунд!
+
+Сайт: https://trinkow.app | Поддержка: https://trinkow.app/support"

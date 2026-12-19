@@ -2,12 +2,14 @@ import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
 import { bildirimAksamOzetOku, bildirimSaatiOku } from '@/db/ayarTercihleri';
+import { ayarOku, ayarYaz } from '@/db/harcama';
 import { metin } from '@/i18n/cekirdek';
 import { abonelikTarihBilgisi } from '@/lib/abonelik';
 import { ozetPanoGetir, ozetSeriGetir } from '@/lib/api';
 import {
   KANAL_KIMLIKLERI,
   androidBildirimKanallariniHazirla,
+  bildirimIzniIste,
   bildirimIzniVarMi,
 } from '@/lib/bildirimIzni';
 import {
@@ -147,6 +149,36 @@ async function senkronizeEtIc(): Promise<void> {
 export function bildirimleriSenkronizeEt(): Promise<void> {
   senkronSira = senkronSira.then(senkronizeEtIc, senkronizeEtIc).catch(() => {});
   return senkronSira;
+}
+
+const BILDIRIM_IZNI_SORULDU_ANAHTAR = 'bildirim_izni_soruldu';
+let izinIstemiCalisiyor = false;
+
+/**
+ * Kullanıcı ilk harcamasını kaydedip değeri gördükten sonra yalnızca bir kez
+ * bildirim izni ister; izin verilirse akşam ve seri bildirimlerini anında planlar.
+ */
+export async function ilkHarcamaSonrasiBildirimIzniSor(): Promise<void> {
+  if (Platform.OS === 'web' || izinIstemiCalisiyor) return;
+  izinIstemiCalisiyor = true;
+  try {
+    const soruldu = await ayarOku(BILDIRIM_IZNI_SORULDU_ANAHTAR);
+    if (soruldu === '1') return;
+    await ayarYaz(BILDIRIM_IZNI_SORULDU_ANAHTAR, '1');
+    const izinVar = await bildirimIzniVarMi();
+    if (izinVar) {
+      await bildirimleriSenkronizeEt();
+      return;
+    }
+    const verildi = await bildirimIzniIste();
+    if (verildi) {
+      await bildirimleriSenkronizeEt();
+    }
+  } catch {
+    // İzin istemi akışı ana harcama kaydını asla engellemez.
+  } finally {
+    izinIstemiCalisiyor = false;
+  }
 }
 
 /** Bildirime tıklandığında hedef ekrana yönlendirir (uygulama açık veya soğuk açılış). */

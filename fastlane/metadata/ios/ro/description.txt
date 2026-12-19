@@ -1,27 +1,30 @@
-Preia controlul banilor tăi fără stres! Trinkow este asistentul pentru buget zilnic, evidența cheltuielilor și economii care îți arată în 10 secunde cât poți cheltui astăzi în siguranță, fără tabele complicate și fără să îți conectezi banca.
+Preia controlul banilor tăi cu Trinkow — aplicația de buget zilnic, evidența cheltuielilor și economii automate care îți arată în 10 secunde cât poți cheltui în siguranță azi, fără conectare la bancă.
 
-Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și obiectivul de economii, iar Trinkow calculează automat limita ta zilnică sigură până la salariu.
+Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și ținta de economii, iar Trinkow calculează automat limita zilnică sigură până la următorul salariu.
 
-FUNCȚIONALITĂȚI PRINCIPALE
+FUNCȚII PRINCIPALE
 
-• Limită zilnică sigură în timp real
-De fiecare dată când adaugi o cheltuială, bugetul rămas pentru azi se actualizează instant.
+• Pușculiță Automată cu Monede
+Ai rămas sub limita de azi? Dimineața următoare diferența se adaugă automat în borcanul tău de economii. Dacă depășești, soldul se ajustează transparent.
 
-• Adăugare prin voce și widget rapid
-Apasă microfonul în aplicație sau folosește widgetul vocal pe ecranul principal ori blocat și spune «45 lei supermarket cu cardul»: suma, metoda de plată și categoria se completează automat.
+• Limită Zilnică Sigură în Timp Real
+Fiecare cheltuială actualizează imediat bugetul rămas pentru azi, fără stres la final de lună.
 
-• Economii din rutine zilnice
-Definește obiceiuri precum cafeaua zilnică sau mâncarea comandată. În zilele în care renunți la ele, marchează cu o atingere și transformă suma în economii reale.
+• Cheltuieli prin Voce cu Siri și Widgeturi
+Spune-i lui Siri sau atinge widgetul și dictează natural ("45 lei prânz cu cardul"). Suma, metoda de plată și categoria se completează în 2 secunde.
 
-• Abonamente, facturi și rate
-Adună toate plățile recurente și ratele într-un singur ecran pentru a evita surprizele.
+• Economii din Rutine și Serie Zile Fără Cheltuieli
+Transformă cafelele sau comenzile evitate în economii reale dintr-o atingere și păstrează-ți seria.
 
-• Rapoarte pe categorii și serie zilnică
-Vezi exact unde se duc banii tăi, setează limite pe categorii și păstrează-ți seria zilnică activă.
+• Grafice, Limite pe Categorii și Abonamente
+Urmărește rapoarte săptămânale, lunare și anuale și ține abonamentele și ratele într-un singur loc.
 
-• 100% privat — fără parole bancare
-Trinkow nu cere niciodată date bancare sau numere de card.
+• 100% Privat — Fără Parole Bancare
+Fără conectare la contul bancar sau numere de card. Recunoaștere vocală pe dispozitiv, 11 limbi, mai multe valute și export de date.
 
-Termeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Politica de confidențialitate: https://trinkow.app/privacy
-Asistență: https://trinkow.app/support
+Descarcă Trinkow gratuit acum și află limita ta zilnică sigură în 10 secunde!
+
+Site: https://trinkow.app
+Termeni (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Confidențialitate: https://trinkow.app/privacy
+Suport: https://trinkow.app/support

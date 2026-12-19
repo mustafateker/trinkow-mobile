@@ -1,1 +1,1 @@
-quotidien,finances,gestion,abonnements,factures,revenus,salaire,portefeuille,tracker,plan,voix,but
+quotidien,tirelire,finances,gestion,abonnements,factures,revenus,salaire,portefeuille,voix,plan,but

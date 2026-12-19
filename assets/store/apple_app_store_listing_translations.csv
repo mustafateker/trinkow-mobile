@@ -1,331 +1,421 @@
 locale,title,subtitle,promotional_text,keywords,description,support_url,privacy_url,eula_url
-tr,Trinkow: Günlük Bütçe Takibi,Harcama Takibi ve Tasarruf,"Gelirini, sabit giderlerini ve birikim hedefini günlük net harcama limitine dönüştür. Sesle harcama ekle, rutinlerinden tasarruf et ve aboneliklerini tek ekranda yönet!","harcama,para,birikim,finans,hesap,gelir,abonelik,maaş,fatura,taksit,cüzdan,ekonomi,kumbara,borç,plan","Evdeki hesabı çarşıya uydur! Trinkow; karmaşık muhasebe tabloları veya banka hesaplarına bağlanma zorunluluğu olmadan, bugün güvenle ne kadar harcayabileceğini 10 saniyede gösteren akıllı kişisel bütçe, harcama ve tasarruf asistanıdır.
+tr,"Trinkow: Günlük Bütçe, Birikim","Harcama, Gelir Gider & Kumbara","Günlük bütçenden artan para sabah otomatik kavanozuna düşsün! Siri ile 2 saniyede harcama ekle, bugünkü net limitini gör — banka şifresi yok.","tasarruf,para,finans,hesap,abonelik,maaş,fatura,taksit,cüzdan,limit,planlama,rutin,sesli,kontrol,ay","Trinkow; günlük bütçe planlama, harcama takip, gelir gider kontrolü ve otomatik birikim kumbarasını tek yerde sunan bankasız finans uygulamasıdır. Bugün güvenle ne kadar harcayabileceğini 10 saniyede gör!
 
-Aylık net gelirini, sabit giderlerini (kira, faturalar, ulaşım, kredi/taksit) ve aylık birikim hedefini gir; Trinkow maaş gününe kadar her gün harcayabileceğin net limiti otomatik hesaplasın.
+Klasik bütçe uygulamaları sadece geçmişi gösterir. Trinkow ise bugüne ve birikimine odaklanır. Aylık gelirini, sabit giderlerini (kira, fatura, abonelik, taksit) ve birikim hedefini gir; Trinkow maaş gününe kadar her gün güvenle harcayabileceğin net günlük bütçe limitini otomatik hesaplasın.
 
 ÖNE ÇIKAN ÖZELLİKLER
 
-• Anlık Günlük Harcama Limiti:
-“Ay sonu nasıl gelecek?” stresine son ver. Gün içinde harcama ekledikçe kalan günlük bütçeni halka göstergede anlık olarak takip et.
+• Otomatik Bozuk Para Kavanozu (Kumbara)
+Bugün limitinin altında mı kaldın? Ertesi sabah uygulamayı açtığında artan tutar bozuk paralarla kavanozuna otomatik eklenir ve hedefine doğru birikir. Bütçeni aştığında ise fark kavanozdan düşülerek gerçek birikimin şeffaf biçimde korunur.
 
-• Sesli ve Tek Dokunuşla Harcama Girişi:
-Uzun formlarla vakit kaybetme! Mikrofona dokunup “Markette kartla 450 lira” veya “Öğle menüsü 265 lira” gibi doğal bir cümle söyle; Trinkow tutarı, kategoriyi, ürünü ve ödeme yöntemini saniyeler içinde otomatik doldursun.
+• Anlık Günlük Güvenli Harcama Limiti
+""Ay sonu nasıl gelecek?"" stresine son ver. Her harcamada bugünün kalan limiti anında güncellenir; sürpriz açıklarla karşılaşmazsın.
 
-• Rutin Tasarrufu ve Gerçek Birikim:
-Kahve, dışarıda yemek veya atıştırmalık gibi günlük rutinlerini tanımla. Rutinlerinden vazgeçtiğin günlerde harcamadığın tutarın “Rutin Tasarrufu” olarak birikimine nasıl dönüştüğünü somut olarak gör.
+• Siri ve Sesli Harcama Takibi + Widget
+""Hey Siri, Trinkow ile harcama ekle"" de ya da Ana Ekran / Kilit Ekranı widget'ından mikrofona dokunup ""Markette kartla 450 lira"" söyle. Tutar, ödeme yöntemi ve kategori 2 saniyede otomatik dolsun.
 
-• Abonelik ve Sabit Ödeme Takibi:
-Netflix, Spotify, iCloud, YouTube ve tüm aylık aboneliklerini tek listede topla. Aylık toplam abonelik yükünü ve yaklaşan yenilenme günlerini önceden görerek sürpriz ödemelerden kurtul.
+• Rutin Tasarrufu ve Harcamasız Gün Serisi
+Kahve, yemek siparişi veya taksi gibi günlük rutinlerini tanımla; almadığın günlerde tek dokunuşla birikime dönüştür. Suçluluk hissettirmeyen hatırlatmalarla Harcamasız Gün serini koru.
 
-• Akıllı Kategori Tahmini ve Harcama Analizleri:
-Haftalık, aylık ve yıllık harcama grafiklerini incele. En çok hangi kategoride (Market, Restoran, Kafe, Ulaşım vb.) harcama yaptığını ve gelirinin yüzde kaçını kullandığını net pasta grafiklerle analiz et.
+• Kategori Limitleri, Abonelik ve Taksit Takibi
+Netflix, Spotify, faturalar ve kredi kartı taksitlerini tek ekranda takip et. Haftalık, aylık ve yıllık grafiklerle paranı nereye harcadığını net gör.
 
-• Taksit ve Seri Takibi:
-Kredi kartı taksitlerini aylara göre izle, her gün düzenli kayıt girerek finansal farkındalık serini koru.
+• %100 Gizli — Banka Hesabı Bağlama Yok
+Trinkow asla banka şifresi veya kart numarası istemez. Sesli giriş cihaz içinde çalışır, verilerin asla satılmaz. 11 dil, çoklu para birimi, özel gün dönümü (00:00/03:00/06:00) ve veri dışa aktarma desteği sunar.
 
-• Gizlilik ve Güvenlik Öncelikli:
-Trinkow banka hesap şifreni veya kart numaranı asla istemez. Tüm verilerin güvenli bulut altyapısında korunur ve dilediğin an Ayarlar menüsünden dışa aktarılabilir veya tamamen silinebilir.
+Trinkow'u hemen ücretsiz indir, bugünün net limitini öğren ve kavanozunu doldurmaya başla!
 
-Kullanım Şartları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Gizlilik Politikası: https://trinkow-backend.triworkster.com/gizlilik
-Destek: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-en-US,Trinkow: Daily Budget Tracker,Expense Manager & Savings,"Turn your income and fixed bills into a clear daily spending limit. Add expenses by voice, save from daily habits, and track all your subscriptions in one place!","budget,expense,tracker,spending,money,finance,savings,daily,wallet,bills,subscription,income,planner","Take control of your money with confidence! Trinkow is the smart daily budget, expense tracker, and savings assistant that tells you in 10 seconds exactly how much you can spend today—without tedious spreadsheets or connecting your bank accounts.
+Web Sitesi: https://trinkow.app
+Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Gizlilik Politikası: https://trinkow.app/gizlilik
+Destek: https://trinkow.app/destek",https://trinkow.app/destek,https://trinkow.app/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+en-US,Trinkow: Budget & Expense Jar,Daily Money Tracker & Savings,Unspent daily budget drops into your Coin Jar every morning! Log expenses hands-free with Siri in 2 seconds and see your safe daily limit — zero bank login.,"spending,finance,planner,bills,wallet,income,payday,limit,subscription,habit,voice,cash,goal,coin","Take calm control of your money with Trinkow — the daily budget planner, expense tracker, and automatic savings jar that shows in 10 seconds how much you can safely spend today, with zero bank logins.
 
-Enter your monthly income, fixed expenses (rent, bills, utilities, loan installments), and savings goal; Trinkow automatically calculates your safe daily spending limit until next payday.
+Most finance apps only look backward at past receipts. Trinkow looks forward. Enter your monthly income, fixed bills (rent, utilities, subscriptions, installments), and savings goal — Trinkow calculates your real-time safe daily spending limit until payday.
 
 KEY FEATURES
 
-• Real-Time Daily Spending Limit:
-End the end-of-month stress. Watch your daily limit adjust in real time on an intuitive circular gauge with every expense you log.
+• Automatic Coin Jar (Visual Savings)
+Spend under your daily limit and watch your leftover money automatically drop into your glass Coin Jar the next morning toward your target. Overspend a bit and Trinkow transparently adjusts your jar so your real savings stay honest.
 
-• Voice-Powered & One-Tap Expense Logging:
-No more manual forms! Tap the microphone and say “$35 groceries by card” or “$12 lunch”—Trinkow instantly identifies the amount, category, item, and payment method.
+• Real-Time Safe Daily Spending Limit
+Stop guessing whether you can afford lunch or weekend plans. Every expense updates today's remaining budget instantly so month-end surprises disappear.
 
-• Routine Savings & Real Accumulation:
-Set up recurring daily habits like coffee, takeout, or snacks. When you skip a habit, see your unspent money turn into real savings right away.
+• Hands-Free Siri & Voice Expense Logging + Widgets
+Say ""Add expense in Trinkow"" with Siri or tap the Home / Lock Screen widget and speak naturally (""$18 lunch by card""). Amount, payment method, and category fill automatically in 2 seconds.
 
-• Subscription & Bill Management:
-Keep track of Netflix, Spotify, iCloud, YouTube, and all recurring payments. Avoid surprise renewals with clear payment schedules and monthly totals.
+• Routine Savings & No-Spend Day Streaks
+Track takeaway coffee, delivery, or rideshare habits. Skip one and tap once to see unspent money grow into measurable savings while keeping your No-Spend Day streak alive.
 
-• Smart Analytics & Visual Breakdown:
-Explore interactive weekly, monthly, and annual charts. See which categories take the biggest share of your income with beautiful breakdown graphs.
+• Analytics, Category Limits & Subscription Tracker
+See weekly, monthly, and yearly breakdowns, set optional category budgets, and track Netflix, Spotify, rent, and credit card installments in one clean view.
 
-• Installments & Daily Streak Tracking:
-Plan future credit card payments and build lifelong healthy financial habits with daily awareness streaks.
+• 100% Private — Zero Bank Connection Required
+No bank passwords, open-banking logins, or card numbers ever. On-device speech recognition, 11 languages, multi-currency support, custom day rollover (00:00/03:00/06:00), and full data export.
 
-• Privacy & Security First:
-Trinkow never asks for your bank credentials or card numbers. Your financial data is securely protected, never sold, and easily exportable or deletable anytime.
+Download Trinkow free today — know your safe daily limit in 10 seconds and watch your Coin Jar fill up!
 
+Website: https://trinkow.app
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy Policy: https://trinkow-backend.triworkster.com/gizlilik
-Support: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-de-DE,Trinkow: Budget & Ausgaben,Ausgabenmanager & Sparen,"Verwandle dein Einkommen in ein klares Tagesausgabenlimit. Erfasse Ausgaben per Sprache, spare mit Routinen und behalte alle Abonnements auf einem Bildschirm im Blick!","budget,ausgaben,sparen,geld,finanzen,rechnungen,haushalt,sparplan,abo,konto,sparbuch,einnahmen","Volle Kontrolle über deine Finanzen! Trinkow ist dein smarter Assistent für Tagesbudget, Ausgaben und Sparen. Erfahre in 10 Sekunden genau, wie viel du heute sicher ausgeben kannst – ganz ohne Tabellen oder Bankkontoverbindung.
+Privacy Policy: https://trinkow.app/privacy
+Support: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+en-GB,Trinkow: Daily Budget Planner,Spending Tracker & Saving Jar,Unspent daily budget drops into your Coin Jar every morning! Log spending hands-free with Siri in 2 seconds and know your safe daily limit — no bank login.,"expense,money,manager,bills,wallet,income,payday,limit,subscriptions,cash,finance,coin,piggy,bank,no","Take calm control of your finances with Trinkow — the daily budget planner, spending tracker, and automatic saving jar that shows in 10 seconds how much you can safely spend today, without linking your bank.
 
-Gib dein monatliches Einkommen, feste Fixkosten (Miete, Rechnungen, Kredite) und Sparziel ein. Trinkow berechnet automatisch dein tägliches Limit bis zum nächsten Gehaltstag.
+Unlike traditional money apps that only review past spending, Trinkow looks ahead. Enter your monthly income, fixed bills (rent, utilities, subscriptions, instalments), and saving goal — Trinkow works out your safe daily spending limit until payday.
 
-HAUPTFUNKTIONEN
+KEY FEATURES
 
-• Echtzeit-Tagesausgabenlimit:
-Schluss mit Geldsorgen am Monatsende. Behalte dein Restbudget mit der intuitiven Ringanzeige bei jeder Ausgabe im Blick.
+• Automatic Coin Jar
+Finish the day under budget and watch your leftover money automatically drop into your glass Coin Jar the next morning. If you overspend, Trinkow transparently adjusts the balance so your savings always reflect reality.
 
-• Sprachgestützte Schnellerfassung:
-Keine langen Formulare mehr! Tippe aufs Mikrofon und sprich natürlich wie „30 Euro im Supermarkt mit Karte“. Betrag, Kategorie und Zahlungsart werden sofort ausgefüllt.
+• Real-Time Safe Daily Spending Limit
+Every expense updates today's remaining allowance immediately, keeping month-end stress out of sight.
 
-• Routine-Ersparnis & echtes Sparen:
-Erfasse Gewohnheiten wie Kaffee oder Lieferessen. Wenn du darauf verzichtest, siehst du sofort, wie dein gespartes Geld zu echtem Vermögen wird.
+• Siri & Voice Spending Log + Home/Lock Screen Widgets
+Say ""Add expense in Trinkow"" or tap the Voice widget and speak naturally (""£12 lunch by card""). Amount, payment type, and smart category fill in 2 seconds.
 
-• Abo- und Fixkostenverwaltung:
-Verwalte Netflix, Spotify, iCloud und wiederkehrende Zahlungen übersichtlich. Vermeide böse Überraschungen durch vorausschauende Terminerinnerungen.
+• Routine Savings & No-Spend Day Streaks
+Track daily habits like takeaway coffee or delivery and turn skipped purchases into real savings while protecting your streak.
 
-• Intelligente Ausgabenanalysen:
-Detaillierte Wochen-, Monats- und Jahresdiagramme zeigen dir genau, welche Kategorien den größten Teil deines Einkommens beanspruchen.
+• Clear Analytics, Category Limits & Bill Reminders
+Review weekly, monthly, and yearly charts, set category caps, and keep subscriptions and instalments organised in one place.
 
-• Ratenzahlungen & Gewohnheits-Streaks:
-Behalte Kreditkartenzahlungen im Auge und stärke dein Finanzbewusstsein durch tägliche Serien.
+• 100% Private — Zero Bank Login Required
+Never share bank passwords or card numbers. On-device voice recognition, 11 languages, multi-currency support, custom day rollover, and easy data export.
 
-• Datenschutz an erster Stelle:
-Trinkow verlangt weder Bankpasswörter noch Kartennummern. Deine Daten bleiben stets geschützt, sicher und jederzeit löschbar.
+Download Trinkow free today and see your safe daily limit in 10 seconds!
 
+Website: https://trinkow.app
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://trinkow.app/privacy
+Support: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+de-DE,"Trinkow: Haushaltsbuch, Sparen",Ausgaben Tracker & Tagesbudget,Restbudget landet morgens automatisch in deinem Sparglas! Ausgaben per Siri in 2 Sek. erfassen und sicheres Tageslimit sehen — ganz ohne Bank-Login.,"budget,geld,finanzen,spardose,limit,fixkosten,abo,rechnungen,einnahmen,sparplan,konto,kasse,planer","Trinkow ist dein modernes Haushaltsbuch, Ausgaben Tracker und automatisches Sparglas: In 10 Sekunden siehst du, wie viel Geld du heute sicher ausgeben kannst — komplett ohne Bankverbindung.
+
+Klassische Finanz-Apps zeigen nur die Vergangenheit. Trinkow blickt nach vorn. Gib Einkommen, Fixkosten (Miete, Strom, Abos, Raten) und Sparziel ein — Trinkow berechnet automatisch dein sicheres Tagesbudget bis zum nächsten Gehalt.
+
+ALLE FUNKTIONEN AUF EINEN BLICK
+
+• Automatisches Sparglas (Münzglas)
+Bleibst du heute unter deinem Tageslimit, wandert der Rest am nächsten Morgen automatisch in dein Sparglas und füllt dein Sparziel. Bei Überschreitung wird transparent gegengerechnet.
+
+• Sicheres Tagesbudget in Echtzeit
+Jede Ausgabe aktualisiert dein verbleibendes Tageslimit sofort — Schluss mit Überraschungen am Monatsende.
+
+• Siri, Spracheingabe & Home-/Sperrbildschirm-Widget
+Sag ""Hey Siri, Ausgabe in Trinkow hinzufügen"" oder tippe aufs Widget und sprich natürlich (""14 Euro Mittagessen mit Karte""). Betrag, Zahlungsart und Kategorie werden in 2 Sekunden automatisch erkannt.
+
+• Routinen-Ersparnis & No-Spend-Day-Serie
+Erfasse kleine Alltagsroutinen wie Coffee-to-go oder Lieferdienst, spare mit einem Tipp und schütze deine Serie.
+
+• Analysen, Kategorielimits & Abo-Übersicht
+Behalte Wochen-, Monats- und Jahresauswertungen, Kategorielimits, Abos und Ratenzahlungen entspannt im Blick.
+
+• 100 % Privat — Ohne Bank-Login
+Keine Bankpasswörter, keine Kontoverknüpfung. Spracherkennung auf dem Gerät, 11 Sprachen, mehrere Währungen, individueller Tageswechsel und Datenexport.
+
+Lade Trinkow jetzt kostenlos herunter, kenne dein Tageslimit in 10 Sekunden und fülle dein Sparglas!
+
+Website: https://trinkow.app
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Datenschutzrichtlinie: https://trinkow-backend.triworkster.com/gizlilik
-Support: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-fr-FR,Trinkow: Budget Quotidien,Gestion Dépenses & Épargne,"Transformez vos revenus en limite de dépense quotidienne. Ajoutez des dépenses à la voix, épargnez sur vos routines et gérez tous vos abonnements en un coup d'œil !","budget,depenses,argent,epargne,finance,gestion,abonnements,factures,compte,salaire,economies","Maîtrisez votre budget sans stress ! Trinkow est l'assistant intelligent de budget quotidien, suivi des dépenses et épargne qui vous indique en 10 secondes combien vous pouvez dépenser aujourd'hui, sans feuilles de calcul ni connexion bancaire.
+Datenschutz: https://trinkow.app/privacy
+Support: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+es-ES,Trinkow: Control de Gastos,Presupuesto Diario y Hucha,¡Lo que te sobra hoy cae mañana en tu Hucha automática! Añade gastos con Siri en 2 s y ve tu límite diario seguro sin conectar tu banco.,"ahorro,dinero,finanzas,gestor,suscripciones,facturas,ingresos,cartera,cuotas,limite,metas,voz,app","Toma el control de tu dinero con Trinkow: app de control de gastos, presupuesto diario y hucha automática de ahorro que te muestra en 10 segundos cuánto puedes gastar hoy con tranquilidad y sin conectar tu banco.
 
-Renseignez vos revenus, vos charges fixes (loyer, factures, crédits) et votre objectif d'épargne. Trinkow calcule automatiquement votre limite quotidienne sécurisée jusqu'à la prochaine paie.
+Otras apps solo miran al pasado. Trinkow mira al presente. Introduce tus ingresos, gastos fijos (alquiler, facturas, suscripciones, cuotas) y objetivo de ahorro: Trinkow calcula tu límite diario real hasta tu próximo sueldo.
 
-FONCTIONNALITÉS CLÉS
+FUNCIONES PRINCIPALES
 
-• Limite de dépense quotidienne en temps réel :
-Fini l'angoisse des fins de mois difficiles. Suivez l'évolution de votre budget restant sur une jauge circulaire intuitive à chaque dépense enregistrée.
+• Hucha Automática de Monedas
+¿Gastaste menos de tu límite hoy? A la mañana siguiente el sobrante cae automáticamente en tu hucha de cristal para acercarte a tu meta. Si te pasas, el ajuste es transparente y real.
 
-• Saisie vocale et instantanée :
-Gagnez du temps ! Appuyez sur le micro et dites simplement « 25 euros courses par carte » : Trinkow détecte automatiquement le montant, la catégorie et le moyen de paiement.
+• Límite Diario Seguro en Tiempo Real
+Cada gasto actualiza al instante tu saldo seguro del día para llegar a fin de mes sin sobresaltos.
 
-• Épargne sur vos routines quotidiennes :
-Définissez vos habitudes (café, repas à emporter, snacks). Chaque fois que vous y renoncez, voyez concrètement ces sommes non dépensées alimenter votre épargne.
+• Gastos por Voz con Siri y Widgets
+Di ""Añadir gasto en Trinkow"" a Siri o toca el widget y habla con naturalidad (""12 euros comida con tarjeta""). Importe, método de pago y categoría se rellenan en 2 segundos.
 
-• Gestion des abonnements et charges récurrentes :
-Centralisez Netflix, Spotify, iCloud et tous vos prélèvements mensuels. Anticipez les renouvellements et évitez les frais imprévus.
+• Ahorro en Rutinas y Racha de Días Sin Gasto
+Convierte cafés o envíos evitados en ahorro real con un toque y mantén viva tu racha con recordatorios positivos.
 
-• Analyses détaillées et graphiques clairs :
-Consultez vos graphiques hebdomadaires, mensuels et annuels pour découvrir les postes de dépenses qui pèsent le plus lourd sur vos revenus.
+• Gráficos Claros, Límites por Categoría y Suscripciones
+Revisa estadísticas semanales, mensuales y anuales y controla suscripciones y pagos a plazos en un solo lugar.
 
-• Suivi des paiements échelonnés et séries de suivi :
-Gérez vos échéances de cartes et renforcez votre discipline financière grâce aux séries d'enregistrement quotidiennes.
+• 100 % Privada — Sin Contraseñas Bancarias
+Nunca pedimos acceso bancario ni tarjetas. Reconocimiento de voz local, 11 idiomas, varias divisas y exportación de datos.
 
-• Confidentialité et sécurité totales :
-Trinkow ne demande aucun identifiant bancaire ni numéro de carte. Vos données sont sécurisées et restent entièrement sous votre contrôle.
+¡Descarga Trinkow gratis ahora, descubre tu límite diario en 10 segundos y llena tu hucha!
 
-Conditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Politique de confidentialité : https://trinkow-backend.triworkster.com/gizlilik
-Assistance : https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-es-ES,Trinkow: Control de Gastos,Gestor de Gastos y Ahorro,"Convierte tus ingresos en un límite de gasto diario neto. Añade gastos por voz, ahorra en tus rutinas diarias y gestiona todas tus suscripciones en una sola pantalla.","presupuesto,gastos,dinero,ahorro,finanzas,suscripciones,facturas,cuenta,ingresos,cartera,plan","¡Lleva el control de tu dinero sin complicaciones! Trinkow es el asistente inteligente de presupuesto diario, registro de gastos y ahorro personal que te dice en 10 segundos cuánto puedes gastar hoy con seguridad, sin tablas complejas ni conectar tu banco.
-
-Introduce tus ingresos mensuales, gastos fijos (alquiler, facturas, préstamos) y meta de ahorro; Trinkow calcula al instante tu límite diario disponible hasta el próximo cobro.
-
-CARACTERÍSTICAS DESTACADAS
-
-• Límite de gasto diario en tiempo real:
-Olvídate del estrés de final de mes. Observa cómo se ajusta tu límite en un indicador circular claro con cada compra que registres.
-
-• Registro por voz y en un toque:
-¡Ahorra tiempo! Toca el micrófono y di frases naturales como «45 euros en el súper con tarjeta» o «12 euros almuerzo»: Trinkow completa el importe, categoría y método de pago al instante.
-
-• Ahorro en rutinas y metas reales:
-Define tus hábitos diarios como café o comida fuera. Cuando decidas no gastar, comprueba de forma tangible cómo ese dinero se suma directamente a tus ahorros.
-
-• Control de suscripciones y pagos fijos:
-Reúne Netflix, Spotify, iCloud y todos tus pagos periódicos en una sola lista. Conoce tus fechas de renovación y evita cobros inesperados.
-
-• Análisis inteligentes de gastos:
-Explora gráficos semanales, mensuales y anuales interactivos. Descubre qué categorías consumen mayor porcentaje de tus ingresos.
-
-• Seguimiento de cuotas y rachas de control:
-Controla compras a plazos con tarjeta y consolida buenos hábitos financieros manteniendo tu racha diaria activa.
-
-• Privacidad y seguridad garantizadas:
-Trinkow nunca te pedirá contraseñas bancarias ni números de tarjeta. Tu información financiera está protegida y bajo tu control total.
-
+Web: https://trinkow.app
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Política de privacidad: https://trinkow-backend.triworkster.com/gizlilik
-Soporte: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-it,Trinkow: Spese e Budget,Gestore Spese e Risparmio,"Trasforma il tuo stipendio in un limite di spesa giornaliero. Aggiungi spese a voce, risparmia sulle tue routine e tieni sotto controllo tutti i tuoi abbonamenti!","budget,spese,risparmio,soldi,finanza,abbonamenti,bollette,conto,stipendio,entrate,portafoglio","Gestisci il tuo denaro con serenità! Trinkow è l'assistente smart per il budget giornaliero, il tracciamento delle spese e il risparmio che ti mostra in 10 secondi quanto puoi spendere oggi, senza fogli di calcolo né connessione al conto bancario.
+Privacidad: https://trinkow.app/privacy
+Soporte: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+es-MX,Trinkow: Control de Gastos,"Presupuesto, Dinero y Alcancía",¡Lo que te sobra hoy cae mañana en tu Alcancía automática! Registra gastos con Siri en 2 s y ve tu límite diario sin ligar tu banco.,"ahorro,diario,gestor,finanzas,quincena,billetera,suscripciones,facturas,ingresos,meses,limite,meta","Organiza tu quincena con Trinkow: la app de control de gastos, presupuesto diario y alcancía automática que te dice en 10 segundos cuánto puedes gastar hoy con calma y sin conectar cuentas bancarias.
 
-Inserisci stipendio, spese fisse (affitto, bollette, finanziamenti) e obiettivo di risparmio; Trinkow calcola in automatico il tuo limite sicuro per ogni giorno fino al prossimo stipendio.
+Ingresa tus ingresos, gastos fijos (renta, servicios, suscripciones, meses sin intereses) y tu meta de ahorro: Trinkow calcula tu límite diario seguro hasta tu próximo pago.
 
-CARATTERISTICHE PRINCIPALI
+FUNCIONES CLAVE
 
-• Limite di spesa giornaliero in tempo reale:
-Dì addio all'ansia di fine mese. Tieni d'occhio il budget rimanente grazie a un indicatore ad anello chiaro e immediato.
+• Alcancía Automática de Monedas
+Si hoy gastas menos de tu límite, a la mañana siguiente el sobrante entra solo a tu alcancía hacia tu objetivo. Si excedes el límite, se ajusta con claridad.
 
-• Registrazione vocale rapida:
-Basta moduli infiniti! Tocca il microfono e dì semplicemente «45 euro al supermercato con carta»: Trinkow compila importo, categoria e metodo di pagamento in pochi istanti.
+• Límite Diario en Tiempo Real
+Cada gasto actualiza al momento tu margen del día para evitar apuros antes de la quincena.
 
-• Risparmio da routine e accumulo reale:
-Imposta le tue abitudini quotidiane (caffè al bar, pranzi fuori). Quando vi rinunci, osserva il denaro non speso trasformarsi subito in risparmio concreto.
+• Registro por Voz con Siri y Widgets
+Di ""Agregar gasto en Trinkow"" o usa el widget y habla normal (""180 pesos comida con tarjeta""). Todo se clasifica en 2 segundos.
 
-• Gestione abbonamenti e costi ricorrenti:
-Raggruppa Netflix, Spotify, iCloud e tutte le tue scadenze mensili in un'unica schermata ed evita rinnovi imprevisti.
+• Ahorro de Rutinas y Racha Sin Gastos
+Registra cafés o antojos que decidiste evitar y ve crecer tu ahorro real mientras cuidas tu racha.
 
-• Statistiche e analisi dettagliate:
-Grafici settimanali, mensili e annuali per capire quali categorie incidono maggiormente sulle tue entrate.
+• Gráficas, Límites por Categoría y Suscripciones
+Controla gastos semanales, mensuales y anuales, suscripciones y pagos a meses en un solo lugar.
 
-• Tracciamento rate e serie quotidiane:
-Monitora gli acquisti a rate e costruisci solide abitudini finanziarie registrando le spese ogni giorno.
+• 100 % Privada — Sin Claves Bancarias
+Sin acceso a tu banco ni números de tarjeta. Voz en el dispositivo, 11 idiomas, varias monedas y exportación de datos.
 
-• Privacy e sicurezza al primo posto:
-Trinkow non richiede credenziali bancarie né numeri di carta. I tuoi dati restano sempre al sicuro e completamente sotto il tuo controllo.
+¡Descarga Trinkow gratis hoy y descubre cuánto puedes gastar seguro en 10 segundos!
 
-Condizioni d'uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Informativa sulla privacy: https://trinkow-backend.triworkster.com/gizlilik
-Assistenza: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-pt-BR,Trinkow: Orçamento Diário,Gestão de Gastos e Poupança,"Transforma o teu rendimento num limite diário claro. Adiciona despesas por voz, poupa com as tuas rotinas e gere todas as tuas assinaturas num único ecrã!","orcamento,gastos,poupanca,dinheiro,financas,assinaturas,contas,salario,despesas,carteira,plano","Tenha controle total do seu dinheiro! O Trinkow é o assistente inteligente de orçamento diário, controle de gastos e poupança que mostra em 10 segundos quanto você pode gastar hoje, sem planilhas complicadas nem conexão com contas bancárias.
+Web: https://trinkow.app
+Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacidad: https://trinkow.app/privacy
+Soporte: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+fr-FR,Trinkow: Budget & Dépenses,"Suivi Argent, Épargne & Limite",Votre budget non dépensé tombe chaque matin dans votre Tirelire ! Ajoutez vos dépenses avec Siri en 2 s et voyez votre limite du jour sans banque.,"quotidien,tirelire,finances,gestion,abonnements,factures,revenus,salaire,portefeuille,voix,plan,but","Prenez le contrôle de votre argent avec Trinkow : suivi des dépenses, budget quotidien et tirelire d'épargne automatique qui indique en 10 secondes combien vous pouvez dépenser aujourd'hui sans relier votre banque.
 
-Informe sua renda líquida, despesas fixas (aluguel, contas, parcelas) e meta de poupança; o Trinkow calcula automaticamente o seu limite diário seguro até o próximo pagamento.
+Contrairement aux apps qui regardent uniquement le passé, Trinkow éclaire votre journée. Indiquez vos revenus, charges fixes (loyer, factures, abonnements, mensualités) et objectif d'épargne : Trinkow calcule votre limite quotidienne sûre jusqu'à la prochaine paie.
 
-RECURSOS PRINCIPAIS
+FONCTIONNALITÉS PRINCIPALES
 
-• Limite diário em tempo real:
-Acabe com o estresse do fim do mês. Acompanhe seu saldo diário em um medidor circular intuitivo a cada compra registrada.
+• Tirelire Automatique à Pièces
+Restez sous votre limite du jour et regardez l'excédent tomber automatiquement dans votre bocal le lendemain matin vers votre objectif. En cas de dépassement, le solde s'ajuste en toute transparence.
 
-• Registro por voz e com um toque:
-Não perca tempo preenchendo formulários! Toque no microfone e diga «R$ 45 no mercado no cartão»: o Trinkow preenche valor, categoria e forma de pagamento instantaneamente.
+• Limite Quotidienne en Temps Réel
+Chaque dépense met à jour instantanément votre reste à dépenser du jour pour finir le mois sereinement.
 
-• Economia de rotinas e poupança real:
-Cadastre hábitos diários como café na rua ou delivery. Nos dias em que decidir economizar, veja esse valor se transformar diretamente em dinheiro poupado.
+• Ajout Vocal avec Siri & Widgets
+Dites ""Ajouter une dépense dans Trinkow"" ou touchez le widget (""15 euros déjeuner carte""). Montant, paiement et catégorie se remplissent en 2 secondes.
 
-• Gestão de assinaturas e pagamentos fixos:
-Reúna Netflix, Spotify, iCloud e todas as suas contas em um só lugar. Acompanhe as datas de renovação e evite surpresas.
+• Épargne sur Routines & Série Sans Dépense
+Transformez les cafés ou livraisons évités en économies concrètes en un geste et protégez votre série.
 
-• Análises inteligentes e gráficos detalhados:
-Gráficos semanais, mensais e anuais claros para você saber exatamente quais categorias consomem a maior parte da sua renda.
+• Analyses Claires, Plafonds & Abonnements
+Suivez vos graphiques hebdomadaires, mensuels et annuels, vos plafonds par catégorie et vos abonnements au même endroit.
 
-• Controle de parcelas e ofensivas diárias:
-Acompanhe compras parceladas no cartão e fortaleça sua disciplina financeira registrando seus gastos todos os dias.
+• 100 % Privé — Aucune Connexion Bancaire
+Jamais de mot de passe bancaire ni de carte. Voix traitée sur l'appareil, 11 langues, multi-devises et export des données.
 
-• Privacidade e segurança em primeiro lugar:
-O Trinkow nunca pede senhas bancárias ou dados de cartão. Suas informações ficam protegidas e você pode exportá-las ou apagá-las quando desejar.
+Téléchargez Trinkow gratuitement dès maintenant et découvrez votre limite du jour en 10 secondes !
 
+Site : https://trinkow.app
+Conditions d'utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Confidentialité : https://trinkow.app/privacy
+Support : https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+it,Trinkow: Budget & Spese,Gestione Soldi e Risparmio,Il budget non speso finisce ogni mattina nel tuo Salvadanaio automatico! Registra spese con Siri in 2 s e scopri il limite di oggi senza banca.,"giornaliero,salvadanaio,finanze,conto,abbonamenti,bollette,stipendio,entrate,portafoglio,rate,limite","Gestisci i tuoi soldi con serenità grazie a Trinkow: gestione spese, budget giornaliero e salvadanaio automatico di risparmio che ti mostra in 10 secondi quanto puoi spendere oggi senza collegare la banca.
+
+Inserisci entrate, spese fisse (affitto, bollette, abbonamenti, rate) e obiettivo di risparmio: Trinkow calcola in automatico il tuo limite giornaliero sicuro fino al prossimo stipendio.
+
+FUNZIONI PRINCIPALI
+
+• Salvadanaio Automatico a Monete
+Resta sotto il limite di oggi e la mattina seguente il residuo si aggiunge da solo al tuo salvadanaio di vetro verso l'obiettivo. Se sfori, il saldo si riequilibra in modo trasparente.
+
+• Limite Giornaliero in Tempo Reale
+Ogni spesa aggiorna subito il budget residuo della giornata per arrivare a fine mese senza stress.
+
+• Spese con Siri, Voce e Widget
+Di' ""Aggiungi spesa su Trinkow"" o usa il widget (""12 euro pranzo carta""). Importo, pagamento e categoria si compilano in 2 secondi.
+
+• Risparmio sulle Routine e Serie Giorni Senza Spese
+Trasforma caffè o consegne evitate in risparmi concreti con un tocco e proteggi la tua serie.
+
+• Grafici, Limiti per Categoria e Abbonamenti
+Analizza spese settimanali, mensili e annuali e tieni sotto controllo abbonamenti e rate in un'unica schermata.
+
+• 100 % Privata — Senza Accesso Bancario
+Nessuna password bancaria o numero di carta. Voce elaborata sul dispositivo, 11 lingue, multivaluta ed esportazione dati.
+
+Scarica Trinkow gratis ora e scopri il tuo limite sicuro di oggi in 10 secondi!
+
+Sito web: https://trinkow.app
+Termini d'uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://trinkow.app/privacy
+Supporto: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+pt-BR,Trinkow: Controle de Gastos,Orçamento Diário e Cofrinho,O que sobra do seu limite diário cai amanhã no seu Cofrinho automático! Registre gastos com a Siri em 2 s sem conectar banco.,"economia,dinheiro,financas,poupanca,despesas,assinaturas,contas,salario,parcelas,carteira,limite,voz","Organize sua vida financeira com o Trinkow: controle de gastos, orçamento diário e cofrinho automático de economia que mostra em 10 segundos quanto você pode gastar hoje com segurança, sem conectar banco.
+
+Informe sua renda mensal, contas fixas (aluguel, luz, assinaturas, parcelas) e meta de economia: o Trinkow calcula automaticamente seu limite diário seguro até o próximo pagamento.
+
+PRINCIPAIS RECURSOS
+
+• Cofrinho Automático de Moedas
+Gastou menos que o limite hoje? Na manhã seguinte a sobra cai automaticamente no seu pote de vidro rumo à sua meta. Se passar do limite, o ajuste é transparente.
+
+• Limite Diário Seguro em Tempo Real
+Cada gasto atualiza na hora quanto ainda resta hoje, evitando apertos no fim do mês.
+
+• Registro por Voz com Siri e Widgets
+Diga ""Adicionar gasto no Trinkow"" ou toque no widget (""35 reais almoço no cartão""). Valor, pagamento e categoria preenchem em 2 segundos.
+
+• Economia em Rotinas e Sequência Sem Gastos
+Transforme cafés ou delivery evitados em economia real com um toque e proteja sua sequência.
+
+• Gráficos, Limites por Categoria e Parcelas
+Acompanhe análises semanais, mensais e anuais, assinaturas e compras parceladas em um só lugar.
+
+• 100 % Privado — Sem Senha Bancária
+Nunca pedimos acesso ao banco ou número do cartão. Voz processada no aparelho, 11 idiomas, várias moedas e exportação de dados.
+
+Baixe o Trinkow grátis agora e descubra seu limite diário seguro em 10 segundos!
+
+Site: https://trinkow.app
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Política de Privacidade: https://trinkow-backend.triworkster.com/gizlilik
-Suporte: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-ru,Trinkow: Дневной Бюджет,Учет расходов и накопления,"Преврати доход в понятный дневной лимит расходов. Вноси траты голосом, копи на привычках и держи все подписки под контролем на одном удобном экране!","бюджет,расходы,деньги,финансы,экономия,подписки,счета,доходы,кошелек,учет,накопления,план","Управляй личными финансами легко и без стресса! Trinkow — это умный помощник для ведения дневного бюджета, учета расходов и накоплений. За 10 секунд узнай, сколько можно потратить сегодня, без сложных таблиц и привязки банковских карт.
+Privacidade: https://trinkow.app/privacy
+Suporte: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+pt-PT,Trinkow: Orçamento e Despesas,Controlo Gastos & Mealheiro,O que poupa do limite diário cai amanhã no seu Mealheiro automático! Registe despesas com a Siri em 2 s sem ligar o banco.,"poupanca,dinheiro,financas,diario,subscricoes,contas,salario,prestacoes,carteira,limite,meta,voz,app","Controle as suas finanças com o Trinkow: gestão de despesas, orçamento diário e mealheiro automático de poupança que mostra em 10 segundos quanto pode gastar hoje com tranquilidade, sem ligar a conta bancária.
 
-Укажи ежемесячный доход, обязательные траты (аренда, счета, кредиты) и цель накоплений. Trinkow автоматически рассчитает безопасный дневной лимит расходов до следующей зарплаты.
+Introduza o rendimento mensal, despesas fixas (renda, faturas, subscrições, prestações) e objetivo de poupança: o Trinkow calcula automaticamente o seu limite diário seguro até ao próximo salário.
 
-ГЛАВНЫЕ ВОЗМОЖНОСТИ
+FUNCIONALIDADES PRINCIPAIS
 
-• Дневной лимит расходов в реальном времени:
-Забудь о тревоге перед концом месяца. Следи за остатком дневного бюджета на наглядной круговой шкале с каждой внесенной тратой.
+• Mealheiro Automático de Moedas
+Ficou abaixo do limite hoje? Na manhã seguinte a sobra cai automaticamente no seu mealheiro rumo à sua meta. Se exceder, o saldo ajusta-se com transparência.
 
-• Голосовой ввод расходов за секунды:
-Не трать время на ручной ввод! Нажми на микрофон и скажи «450 рублей в магазине картой» — Trinkow мгновенно определит сумму, категорию и способ оплаты.
+• Limite Diário em Tempo Real
+Cada despesa atualiza de imediato o orçamento disponível do dia para evitar surpresas no fim do mês.
 
-• Экономия на привычках и реальные накопления:
-Отслеживай ежедневные рутины: кофе навынос, фастфуд или перекусы. Отказавшись от привычки, сразу увидишь, как сэкономленные деньги превращаются в накопления.
+• Registo por Voz com Siri e Widgets
+Diga ""Adicionar despesa no Trinkow"" ou use o widget (""12 euros almoço cartão""). Montante, pagamento e categoria ficam prontos em 2 segundos.
 
-• Учет регулярных подписок и платежей:
-Собери Netflix, Spotify, iCloud, YouTube и все ежемесячные сервисы в едином списке. Контролируй даты списаний и избегай непредвиденных расходов.
+• Poupança em Rotinas e Série Sem Gastos
+Transforme cafés ou entregas evitadas em poupança visível num toque e mantenha a sua série.
 
-• Умная аналитика и наглядные графики:
-Изучай понятные отчеты за неделю, месяц и год. Узнай, какие категории отнимают наибольшую долю твоего бюджета.
+• Análises, Limites por Categoria e Subscrições
+Consulte gráficos semanais, mensais e anuais e organize subscrições e prestações num só ecrã.
 
-• Рассрочки и ежедневные серии осознанности:
-Планируй кредитные платежи и закрепляй полезные финансовые привычки, ежедневно отмечая расходы.
+• 100 % Privado — Sem Acesso Bancário
+Nunca pede palavras-passe bancárias nem cartões. Reconhecimento de voz no dispositivo, 11 idiomas, várias moedas e exportação de dados.
 
-• Приоритет безопасности и приватности:
-Trinkow никогда не запрашивает пароли от банков или номера карт. Все данные надежно защищены и могут быть выгружены или удалены в любой момент.
+Descarregue o Trinkow grátis hoje e conheça o seu limite diário em 10 segundos!
 
-Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Политика конфиденциальности: https://trinkow-backend.triworkster.com/gizlilik
-Поддержка: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-pl,Trinkow: Dzienny Budżet,Wydatki i Oszczędności,"Zamień dochód w dzienny limit wydatków. Dodawaj wydatki głosem, oszczędzaj na codziennych nawykach i zarządzaj wszystkimi subskrypcjami na jednym ekranie!","budzet,wydatki,oszczedzanie,pieniadze,finanse,subskrypcje,rachunki,portfel,dochody,skarbonka","Kontroluj swoje finanse z łatwością! Trinkow to inteligentny asystent budżetu dziennego, śledzenia wydatków i oszczędzania, który w 10 sekund pokaże Ci, ile możesz dziś bezpiecznie wydać – bez skomplikowanych tabel i podpinania kont bankowych.
+Site: https://trinkow.app
+Termos de Utilização (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacidade: https://trinkow.app/privacy
+Suporte: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+pl,Trinkow: Budżet i Wydatki,Dzienny Limit i Skarbonka,Niewydany budżet codziennie rano sam wpada do Twojej Skarbonki! Dodawaj wydatki przez Siri w 2 s i sprawdź dzienny limit bez logowania do banku.,"oszczedzanie,pieniadze,finanse,kontrola,subskrypcje,rachunki,portfel,dochody,raty,plan,cel,glos,app","Zapanuj nad finansami z Trinkow — aplikacją do budżetu domowego, kontroli wydatków i automatycznego oszczędzania, która w 10 sekund pokazuje, ile możesz dziś bezpiecznie wydać bez łączenia banku.
 
-Wprowadź miesięczny dochód, koszty stałe (czynsz, rachunki, raty) oraz cel oszczędnościowy; Trinkow automatycznie wyliczy Twój bezpieczny dzienny limit wydatków do kolejnej wypłaty.
+Wpisz miesięczny dochód, stałe rachunki (czynsz, subskrypcje, raty) i cel oszczędnościowy, a Trinkow codziennie obliczy bezpieczny dzienny limit aż do kolejnej wypłaty.
 
 NAJWAŻNIEJSZE FUNKCJE
 
-• Dzienny limit wydatków w czasie rzeczywistym:
-Koniec ze stresem pod koniec miesiąca. Śledź pozostały budżet na intuicyjnym wskaźniku pierścieniowym przy każdym wydatku.
+• Automatyczna Skarbonka (Słoik z Monetami)
+Wydasz dziś mniej niż limit? Następnego ranka reszta automatycznie wpada do Twojej skarbonki i przybliża Cię do celu. Przy przekroczeniu limitu saldo koryguje się przejrzyście.
 
-• Błyskawiczne dodawanie wydatków głosem:
-Nie trać czasu na formularze! Dotknij mikrofonu i powiedz naturalnie: „45 zł w sklepie kartą” – Trinkow automatycznie uzupełni kwotę, kategorię i metodę płatności.
+• Dzienny Limit Wydatków na Żywo
+Każdy wpis od razu aktualizuje kwotę na dziś, dzięki czemu koniec miesiąca przestaje stresować.
 
-• Oszczędzanie na nawykach i realne oszczędności:
-Zdefiniuj codzienne rutyny (kawa na mieście, jedzenie na wynos). Rezygnując z nich w danym dniu, zobaczysz, jak zaoszczędzone pieniądze zasilają Twoje konto oszczędnościowe.
+• Dodawanie Głosem przez Siri i Widżety
+Powiedz Siri lub stuknij widżet i dodaj wydatek w 2 sekundy (""45 zł zakupy kartą""). Kwota, płatność i kategoria uzupełniają się automatycznie.
 
-• Śledzenie subskrypcji i płatności stałych:
-Zbierz Netflix, Spotify, iCloud i wszystkie stałe opłaty w jednym miejscu. Kontroluj terminy odnowień i unikaj nieprzyjemnych niespodzianek.
+• Oszczędzanie na Nawykach i Seria Dni bez Wydatków
+Zamieniaj pominiętą kawę czy dostawę w realne oszczędności jednym kliknięciem i chroń swoją serię.
 
-• Inteligentna analiza wydatków:
-Przeglądaj interaktywne wykresy tygodniowe, miesięczne i roczne. Sprawdź, które kategorie pochłaniają największą część Twoich dochodów.
+• Wykresy, Limity Kategorii i Subskrypcje
+Przeglądaj podsumowania tygodniowe, miesięczne i roczne oraz pilnuj rachunków i rat w jednym miejscu.
 
-• Śledzenie rat i codzienna passa świadomości:
-Planuj spłaty kart kredytowych i buduj zdrowe nawyki finansowe dzięki codziennej passie wpisów.
+• 100% Prywatności — Bez Logowania do Banku
+Nigdy nie podajesz haseł bankowych ani numeru karty. Rozpoznawanie mowy na urządzeniu, 11 języków, wiele walut i eksport danych.
 
-• Pełna prywatność i bezpieczeństwo:
-Trinkow nigdy nie pyta o hasła bankowe ani numery kart. Twoje dane finansowe są w pełni chronione i możesz je w każdej chwili wyeksportować lub usunąć.
+Pobierz Trinkow za darmo i poznaj swój bezpieczny limit na dziś w 10 sekund!
 
-Warunki użytkowania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Polityka prywatności: https://trinkow-backend.triworkster.com/gizlilik
-Wsparcie: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-cs,Trinkow: Denní Rozpočet,Správce výdajů a úspor,"Přeměň své příjmy na jasný denní limit výdajů. Zadávej výdaje hlasem, šetři na svých návycích a spravuj všechna předplatná přehledně na jedné obrazovce!","rozpocet,vydaje,uspory,penize,finance,predplatne,ucty,prijmy,penezenka,sporici,naklady,sporeni","Měj své peníze pevně pod kontrolou! Trinkow je chytrý asistent pro denní rozpočet, sledování výdajů a úspory, který ti za 10 sekund ukáže, kolik můžeš dnes bezpečně utratit – bez tabulek a připojování bankovních účtů.
+Strona: https://trinkow.app
+Warunki (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Prywatność: https://trinkow.app/privacy
+Wsparcie: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+cs,Trinkow: Rozpočet a Výdaje,Denní Limit a Spoření Peněz,Ušetřený denní limit spadne ráno sám do tvé Pokladničky! Zadávej výdaje přes Siri za 2 s a zjisti dnešní bezpečný limit bez napojení na banku.,"sledovani,pokladnicka,finance,ucet,predplatne,faktury,prijmy,penezenka,splatky,plan,cil,uspory,hlas","Měj své finance v klidu pod kontrolou s Trinkow — aplikací pro denní rozpočet, sledování výdajů a automatické spoření, která během 10 sekund ukáže, kolik můžeš dnes bezpečně utratit bez připojení banky.
 
-Zadej svůj měsíční příjem, fixní výdaje (nájem, účty, splátky) a cíl úspor; Trinkow automaticky spočítá tvůj bezpečný denní limit až do další výplaty.
+Zadej měsíční příjem, pevné výdaje (nájem, účty, předplatné, splátky) a cíl spoření — Trinkow automaticky vypočítá bezpečný denní limit až do další výplaty.
 
 HLAVNÍ FUNKCE
 
-• Denní limit výdajů v reálném čase:
-Konec stresu na konci měsíce. Sleduj zbývající denní rozpočet na přehledném kruhovém ukazateli s každou zaznamenanou platbou.
+• Automatická Pokladnička (Sklenice na Mince)
+Zůstaneš dnes pod limitem? Další ráno se zbytek automaticky přidá do tvé pokladničky a přiblíží tě k cíli. Při překročení se zůstatek férově dorovná.
 
-• Rychlé hlasové zadávání výdajů:
-Neztrácej čas formuláři! Klepni na mikrofon a řekni: „350 Kč v obchodě kartou“ – Trinkow okamžitě rozpozná částku, kategorii i platební metodu.
+• Denní Bezpečný Limit v Reálném Čase
+Každý výdaj okamžitě upraví dnešní zůstatek, takže konec měsíce tě nepřekvapí.
 
-• Úspory z rutin a reálné šetření:
-Nastav si každodenní návyky, jako je káva s sebou nebo obědy venku. Když rutinu vynecháš, uvidíš, jak neutracené peníze okamžitě rostou ve tvých úsporách.
+• Hlasové Zadávání přes Siri a Widgety
+Řekni Siri nebo klepni na widget a nadiktuj výdaj za 2 sekundy (""180 Kč oběd kartou""). Částka, platba i kategorie se doplní samy.
 
-• Přehled předplatných a stálých plateb:
-Měj Netflix, Spotify, iCloud i všechny pravidelné platby na jednom místě. Předejdi nečekaným platbám díky přehlednému kalendáři obnovení.
+• Úspory z Rutin a Série Dnů bez Útrat
+Proměň vynechanou kávu nebo rozvoz ve skutečné úspory jedním klepnutím a drž si sérii.
 
-• Chytré analýzy a přehledné grafy:
-Prohlížej si týdenní, měsíční a roční statistiky. Zjisti, které kategorie odčerpávají největší podíl z tvých příjmów.
+• Přehledné Grafy, Limity Kategorií a Předplatné
+Sleduj týdenní, měsíční i roční přehledy a měj předplatné a splátky na jednom místě.
 
-• Splátky a denní série finančního přehledu:
-Sleduj nákupy na splátky a posiluj své finanční návyky díky pravidelným denním záznamům.
+• 100 % Soukromí — Bez Přihlášení do Banky
+Žádná bankovní hesla ani čísla karet. Rozpoznávání hlasu v zařízení, 11 jazyků, více měn a export dat.
 
-• Důraz na soukromí a bezpečí:
-Trinkow nikdy nevyžaduje hesla k bankovním účtům ani čísla karet. Tvá data jsou v bezpečí a můžeš je kdykoli exportovat nebo smazat.
+Stáhni si Trinkow zdarma a zjisti svůj bezpečný denní limit během 10 sekund!
 
-Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Zásady ochrany osobních údajů: https://trinkow-backend.triworkster.com/gizlilik
-Podpora: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-ro,Trinkow: Buget Zilnic,Cheltuieli și Economii,"Transformă venitul într-o limită zilnică de cheltuieli. Adaugă cheltuieli prin voce, economisește din rutine și gestionează toate abonamentele pe un singur ecran!","buget,cheltuieli,economii,bani,finante,abonamente,facturi,portofel,venituri,salariu,plan","Preia controlul banilor tăi fără stres! Trinkow este asistentul inteligent pentru buget zilnic, evidența cheltuielilor și economii care îți arată în 10 secunde exact cât poți cheltui astăzi în siguranță, fără tabele complicate și fără conectarea conturilor bancare.
+Web: https://trinkow.app
+Podmínky (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Soukromí: https://trinkow.app/privacy
+Podpora: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+ro,Trinkow: Buget și Cheltuieli,Limită Zilnică & Economii,Ce rămâne din bugetul zilnic intră dimineața automat în Pușculița ta! Adaugă cheltuieli cu Siri în 2 s și vezi limita sigură fără bancă.,"bani,pusculita,finante,evidenta,abonamente,facturi,venituri,salariu,portofel,rate,plan,obiectiv,voce","Preia controlul banilor tăi cu Trinkow — aplicația de buget zilnic, evidența cheltuielilor și economii automate care îți arată în 10 secunde cât poți cheltui în siguranță azi, fără conectare la bancă.
 
-Introdu venitul lunar, cheltuielile fixe (chirie, facturi, rate) și obiectivul de economisire; Trinkow îți calculează automat limita zilnică sigură până la următorul salariu.
+Introdu venitul lunar, cheltuielile fixe (chirie, facturi, abonamente, rate) și ținta de economii, iar Trinkow calculează automat limita zilnică sigură până la următorul salariu.
 
-FUNCȚIONALITĂȚI PRINCIPALE
+FUNCȚII PRINCIPALE
 
-• Limită zilnică de cheltuieli în timp real:
-Scapă de grija sfârșitului de lună. Urmărește bugetul rămas pe un indicator circular intuitiv la fiecare cheltuială adăugată.
+• Pușculiță Automată cu Monede
+Ai rămas sub limita de azi? Dimineața următoare diferența se adaugă automat în borcanul tău de economii. Dacă depășești, soldul se ajustează transparent.
 
-• Înregistrare vocală rapidă:
-Nu mai pierde timpul completând formulare! Apasă microfonul și spune simplu: „65 lei la supermarket cu cardul” – Trinkow completează suma, categoria și metoda de plată instantaneu.
+• Limită Zilnică Sigură în Timp Real
+Fiecare cheltuială actualizează imediat bugetul rămas pentru azi, fără stres la final de lună.
 
-• Economii din rutine și economisire reală:
-Setează-ți obiceiurile zilnice (cafea în oraș, comenzi de mâncare). Când renunți la o cheltuială, vezi direct cum banii necheltuiți se transformă în economii reale.
+• Cheltuieli prin Voce cu Siri și Widgeturi
+Spune-i lui Siri sau atinge widgetul și dictează natural (""45 lei prânz cu cardul""). Suma, metoda de plată și categoria se completează în 2 secunde.
 
-• Gestionarea abonamentelor și plăților recurente:
-Adună Netflix, Spotify, iCloud și toate plățile lunare într-o singură listă. Vezi din timp datele de reînnoire și evită surprizele neplăcute.
+• Economii din Rutine și Serie Zile Fără Cheltuieli
+Transformă cafelele sau comenzile evitate în economii reale dintr-o atingere și păstrează-ți seria.
 
-• Statistici inteligente și grafice detaliate:
-Consultă graficele săptămânale, lunare și anuale pentru a afla ce categorii consumă cea mai mare parte din venitul tău.
+• Grafice, Limite pe Categorii și Abonamente
+Urmărește rapoarte săptămânale, lunare și anuale și ține abonamentele și ratele într-un singur loc.
 
-• Monitorizare rate și serie zilnică de conștientizare:
-Ține evidența ratelor la card și creează-ți obiceiuri financiare sănătoase înregistrând tranzacțiile în fiecare zi.
+• 100% Privat — Fără Parole Bancare
+Fără conectare la contul bancar sau numere de card. Recunoaștere vocală pe dispozitiv, 11 limbi, mai multe valute și export de date.
 
-• Confidențialitate și securitate înainte de toate:
-Trinkow nu solicită niciodată parole bancare sau datele cardurilor tale. Informațiile tale rămân protejate și pot fi descărcate sau șterse oricând dorești.
+Descarcă Trinkow gratuit acum și află limita ta zilnică sigură în 10 secunde!
 
-Termeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Politica de confidențialitate: https://trinkow-backend.triworkster.com/gizlilik
-Asistență: https://trinkow-backend.triworkster.com/hesap-silme",https://trinkow-backend.triworkster.com/hesap-silme,https://trinkow-backend.triworkster.com/gizlilik,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Site: https://trinkow.app
+Termeni (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Confidențialitate: https://trinkow.app/privacy
+Suport: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+ru,Trinkow: Бюджет и Расходы,Дневной Лимит и Копилка,Остаток дневного лимита утром сам попадает в Копилку! Добавляйте траты через Siri за 2 с и знайте безопасный лимит на сегодня без банка.,"учет,деньги,финансы,накопления,экономия,подписки,счета,доходы,кошелек,рассрочка,цель,траты,голос","Управляйте деньгами спокойно с Trinkow — приложением для учёта расходов, дневного бюджета и автоматической копилки, которое за 10 секунд показывает, сколько можно безопасно потратить сегодня без подключения банка.
+
+Укажите ежемесячный доход, обязательные платежи (аренда, счета, подписки, рассрочки) и цель накоплений — Trinkow автоматически рассчитает безопасный дневной лимит до следующей зарплаты.
+
+ГЛАВНЫЕ ВОЗМОЖНОСТИ
+
+• Автоматическая Копилка с Монетами
+Уложились в лимит сегодня? Следующим утром остаток сам упадёт в вашу стеклянную копилку, приближая цель. При перерасходе баланс прозрачно корректируется.
+
+• Безопасный Дневной Лимит в Реальном Времени
+Каждая трата сразу обновляет остаток на сегодня — без неприятных сюрпризов в конце месяца.
+
+• Голосовой Ввод через Siri и Виджеты
+Попросите Siri или нажмите виджет и продиктуйте трату за 2 секунды («450 обед картой»). Сумма, способ оплаты и категория определятся сами.
+
+• Экономия на Привычках и Серия Дней без Трат
+Превращайте пропущенный кофе или доставку в реальные накопления одним касанием и берегите серию.
+
+• Аналитика, Лимиты по Категориям и Подписки
+Изучайте графики за неделю, месяц и год и держите все подписки и рассрочки на одном экране.
+
+• 100% Приватность — Без Доступа к Банку
+Никаких банковских паролей и номеров карт. Распознавание речи на устройстве, 11 языков, мультивалютность и экспорт данных.
+
+Скачайте Trinkow бесплатно и узнайте свой безопасный лимит на сегодня за 10 секунд!
+
+Сайт: https://trinkow.app
+Условия (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Конфиденциальность: https://trinkow.app/privacy
+Поддержка: https://trinkow.app/support",https://trinkow.app/support,https://trinkow.app/privacy,https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

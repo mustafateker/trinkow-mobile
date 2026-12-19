@@ -1,0 +1,1 @@
+poupanca,dinheiro,financas,diario,subscricoes,contas,salario,prestacoes,carteira,limite,meta,voz,app

@@ -1,30 +1,30 @@
-Behalte deine Finanzen entspannt im Griff! Trinkow ist dein smartes Haushaltsbuch für Tagesbudget, Ausgaben-Tracking und Sparen – es zeigt dir in 10 Sekunden genau, wie viel du heute sicher ausgeben kannst, ganz ohne Tabellen oder Bankverbindung.
+Trinkow ist dein modernes Haushaltsbuch, Ausgaben Tracker und automatisches Sparglas: In 10 Sekunden siehst du, wie viel Geld du heute sicher ausgeben kannst — komplett ohne Bankverbindung.
 
-Gib dein monatliches Einkommen, feste Fixkosten (Miete, Rechnungen, Abos, Raten) und dein Sparziel ein. Trinkow berechnet automatisch dein sicheres Tagesbudget bis zum nächsten Gehaltstag.
+Klassische Finanz-Apps zeigen nur die Vergangenheit. Trinkow blickt nach vorn. Gib Einkommen, Fixkosten (Miete, Strom, Abos, Raten) und Sparziel ein — Trinkow berechnet automatisch dein sicheres Tagesbudget bis zum nächsten Gehalt.
 
-HAUPTFUNKTIONEN
+ALLE FUNKTIONEN AUF EINEN BLICK
 
-• Echtzeit-Tagesbudget
-Schluss mit Geldsorgen am Monatsende. Mit jeder Ausgabe aktualisiert sich dein verfügbares Restbudget für heute sofort.
+• Automatisches Sparglas (Münzglas)
+Bleibst du heute unter deinem Tageslimit, wandert der Rest am nächsten Morgen automatisch in dein Sparglas und füllt dein Sparziel. Bei Überschreitung wird transparent gegengerechnet.
 
-• Sprachgestützte Erfassung & Homescreen-Widget
-Keine langen Formulare mehr! Tippe aufs Mikrofon in der App oder nutze das Sprach-Widget auf dem Home- oder Sperrbildschirm und sag einfach „30 Euro Supermarkt mit Karte“ – Betrag, Zahlungsart und Kategorie werden automatisch erkannt.
+• Sicheres Tagesbudget in Echtzeit
+Jede Ausgabe aktualisiert dein verbleibendes Tageslimit sofort — Schluss mit Überraschungen am Monatsende.
 
-• Routine-Ersparnis & echte Sparziele
-Lege Alltagsgewohnheiten wie Kaffee oder Lieferessen fest. Wenn du heute darauf verzichtest, tippe einmal und sieh sofort, wie aus kleinen Entscheidungen echte Ersparnisse werden.
+• Siri, Spracheingabe & Home-/Sperrbildschirm-Widget
+Sag "Hey Siri, Ausgabe in Trinkow hinzufügen" oder tippe aufs Widget und sprich natürlich ("14 Euro Mittagessen mit Karte"). Betrag, Zahlungsart und Kategorie werden in 2 Sekunden automatisch erkannt.
 
-• Abo- und Fixkostenverwaltung
-Verwalte Netflix, Spotify, iCloud, Miete und alle wiederkehrenden Zahlungen an einem Ort und vermeide überraschende Abbuchungen.
+• Routinen-Ersparnis & No-Spend-Day-Serie
+Erfasse kleine Alltagsroutinen wie Coffee-to-go oder Lieferdienst, spare mit einem Tipp und schütze deine Serie.
 
-• Klare Ausgabenanalysen & Kategorielimits
-Entdecke sofort, welche Kategorien den größten Anteil deines Budgets ausmachen, und setze bei Bedarf monatliche Kategorielimits.
+• Analysen, Kategorielimits & Abo-Übersicht
+Behalte Wochen-, Monats- und Jahresauswertungen, Kategorielimits, Abos und Ratenzahlungen entspannt im Blick.
 
-• Ratenzahlungen & Gewohnheits-Streaks
-Behalte laufende Raten im Blick und stärke dein Finanzbewusstsein durch tägliche Tracking-Serien ohne schlechtes Gewissen.
+• 100 % Privat — Ohne Bank-Login
+Keine Bankpasswörter, keine Kontoverknüpfung. Spracherkennung auf dem Gerät, 11 Sprachen, mehrere Währungen, individueller Tageswechsel und Datenexport.
 
-• 100 % Datenschutz – ohne Bank-Login
-Trinkow verlangt weder Bankpasswörter noch Kartennummern. Deine Daten bleiben sicher, werbefrei und jederzeit löschbar.
+Lade Trinkow jetzt kostenlos herunter, kenne dein Tageslimit in 10 Sekunden und fülle dein Sparglas!
 
+Website: https://trinkow.app
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Datenschutzrichtlinie: https://trinkow.app/privacy
+Datenschutz: https://trinkow.app/privacy
 Support: https://trinkow.app/support

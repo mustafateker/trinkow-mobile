@@ -5,6 +5,8 @@ import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { routinesGet, yeniId } from '@/lib/revApi';
+import { ilkHarcamaSonrasiBildirimIzniSor } from '@/lib/bildirimMotoru';
+import { harcamaSonrasiDegerlendirmeDene } from '@/lib/magazaDegerlendirme';
 import { AmountWell, type AmountWellGunButonu } from '@/components/AmountWell';
 import { Button } from '@/components/Button';
 import { CategoryPicker } from '@/components/CategoryPicker';
@@ -360,6 +362,8 @@ export default function HarcamaEkleEkrani() {
             : toastKaydedildi(paraYaz(tutarKurus)),
       });
       router.back();
+      void ilkHarcamaSonrasiBildirimIzniSor();
+      void harcamaSonrasiDegerlendirmeDene({ limitDisi: limitDisiFarkKurus > 0 });
       void harcamaSonrasiGecisReklamiDene();
     } catch {
       setYazmaHata(t['ekle.hata.yazilamadi']);

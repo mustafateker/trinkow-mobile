@@ -1,7 +1,4 @@
-Trinkow makes budget and expense tracking faster and more reliable!
-
-What's New:
-• Performance improvements for daily budget and expense calculations.
-• Enhanced speed and accuracy for voice expense entry.
-• Updated subscription management and recurring payment reminders.
-• UI polish and bug fixes for a smoother experience.
+Meet the new Automatic Coin Jar!
+• Leftover daily budget automatically drops into your Coin Jar the next morning, filling steadily toward your goal.
+• Tap the sleek left-edge jar tab on Today to inspect your savings anytime.
+• Removed early onboarding paywalls plus speed and stability improvements.
