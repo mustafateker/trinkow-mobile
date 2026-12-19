@@ -2,7 +2,7 @@
   "expo": {
     "name": "Trinkow",
     "slug": "trinkow",
-    "version": "0.1.21",
+    "version": "0.1.22",
     "orientation": "default",
     "scheme": "trinkow",
     "userInterfaceStyle": "light",
@@ -34,7 +34,7 @@
     },
     "android": {
       "package": "com.triworkster.trinkow",
-      "versionCode": 27,
+      "versionCode": 28,
       "backgroundColor": "#171C42",
       "adaptiveIcon": {
         "backgroundColor": "#E7F2F4",
