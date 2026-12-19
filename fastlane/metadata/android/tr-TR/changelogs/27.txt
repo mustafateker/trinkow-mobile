@@ -1,0 +1,4 @@
+Yeni Otomatik Bozuk Para Kavanozu geldi!
+• Günlük bütçenden artan tutar ertesi sabah kavanozuna otomatik düşer, aşımlarda şeffafça dengelenir.
+• Sol kenardaki zarif kavanoz çıkıntısı ile hedefini ve birikimini tek dokunuşla gör.
+• İlk günden özgür kullanım: Onboarding paywall duvarı kaldırıldı ve hız iyileştirmeleri yapıldı.

@@ -22,7 +22,7 @@ IOS_META = ROOT / "fastlane" / "metadata" / "ios"
 ANDROID_META = ROOT / "fastlane" / "metadata" / "android"
 ASSETS_STORE = ROOT / "assets" / "store"
 EULA_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
-ANDROID_VERSION_CODE = "26"
+ANDROID_VERSION_CODE = "27"
 
 
 def tokenize_words(text: str) -> set[str]:

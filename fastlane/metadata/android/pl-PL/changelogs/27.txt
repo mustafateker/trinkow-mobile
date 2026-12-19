@@ -1,0 +1,4 @@
+Nowość: Automatyczna Skarbonka z monetami!
+• Niewydany dzienny limit następnego ranka sam wpada do Twojej skarbonki.
+• Otwórz skarbonkę jednym kliknięciem z dyskretnej zakładki po lewej stronie.
+• Swobodny start bez wczesnego paywalla i poprawki wydajności.
